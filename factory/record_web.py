@@ -48,6 +48,10 @@ class H(BaseHTTPRequestHandler):
             if u.path == "/api/episodes":
                 eps = sorted(e.stem for e in EPIS.glob("tk[0-9][0-9][0-9].json"))
                 dflt = next((e for e in eps if not ((READY / e).exists() and list((READY / e).glob("*.mp4")))), eps[-1] if eps else "")
+                pf = EPIS.parent / "RECORD_FIRST.txt"                      # one line, e.g. tk010 = open this episode first (if not rendered yet)
+                if pf.exists():
+                    want = pf.read_text(encoding="utf-8").strip().split()[0] if pf.read_text(encoding="utf-8").strip() else ""
+                    if want in eps and not ((READY / want).exists() and list((READY / want).glob("*.mp4"))): dflt = want
                 return self.send(200, {"episodes": eps, "default": dflt})
             if u.path == "/api/episode":
                 ep = q.get("ep", [""])[0]
