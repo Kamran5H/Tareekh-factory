@@ -1,0 +1,70 @@
+TK010 - UPLOAD DETAILS  (topic: new order #1 - First Anglo-Afghan War, 1839-1842)
+===========================================================
+
+TITLE (best, already used as the file name)
+The First Anglo-Afghan War – पहली एंग्लो-अफ़ग़ान जंग – پہلی اینگلو افغان جنگ
+
+OTHER TITLE OPTIONS
+2. The Army That Vanished in the Snow – बर्फ़ में ग़ायब हुई फ़ौज – برف میں غائب ہونے والی فوج
+3. Dr Brydon: The Man Who Reached Jalalabad – जलालाबाद पहुँचने वाला इकलौता – جلال آباد پہنچنے والا واحد انگریز
+4. Mehrab Khan, Kalat and the Bolan Pass, 1839 – मेहराब ख़ान और क़लात – مہراب خان، کلات اور درہ بولان
+5. Why Britain Invaded Afghanistan in 1839 – अंग्रेज़ों ने अफ़ग़ानिस्तान पर हमला क्यों किया – انگریزوں نے افغانستان پر حملہ کیوں کیا
+
+THUMBNAIL
+Made by RENDER.bat: big Urdu words پہلی اینگلو افغان جنگ + "FIRST ANGLO-AFGHAN WAR" + "Kabul · Gandamak · Jalalabad".
+(Neutral picture only: Hindu Kush pass, Jalalabad, old Kabul map or the 1898 painting Remnants of an Army. No flags, no fighters, no banned-group imagery.)
+
+DESCRIPTION  (paste; replace the CHAPTERS block with the file tk010_chapters.txt made by RENDER.bat)
+-----------------------------------------------------------
+In 1839 the British East India Company marched through the Bolan Pass and Quetta, took Kandahar, Ghazni and Kabul, and put Shah Shuja on the throne. Two years later the Kabul uprising began, and the army that retreated in January 1842 was destroyed in the snow. Why did Britain invade, what happened at Kalat to Mehrab Khan, who killed the envoy, and was Dr Brydon really the only survivor? British and Afghan accounts kept apart, with the debates marked.
+1839 में ईस्ट इंडिया कंपनी की फ़ौज बोलान दर्रे और क्वेटा से गुज़र कर क़ंधार, ग़ज़नी और काबुल पहुँची और शाह शुजा को तख़्त पर बिठाया। दो साल बाद काबुल में बग़ावत हुई और जनवरी 1842 में लौटती फ़ौज बर्फ़ में तबाह हो गई। अंग्रेज़ों ने हमला क्यों किया, क़लात में मेहराब ख़ान के साथ क्या हुआ, और क्या डॉ. ब्राइडन सच में अकेले बचे थे?
+اٹھارہ سو انتالیس میں ایسٹ انڈیا کمپنی کی فوج درہ بولان اور کوئٹہ سے گزر کر قندھار، غزنی اور کابل پہنچی اور شاہ شجاع کو تخت پر بٹھایا۔ دو سال بعد کابل میں بغاوت ہوئی اور جنوری اٹھارہ سو بیالیس میں لوٹتی فوج برف میں تباہ ہو گئی۔ انگریزوں نے حملہ کیوں کیا، کلات میں مہراب خان کے ساتھ کیا ہوا، اور کیا ڈاکٹر برائیڈن واقعی اکیلے بچے تھے؟ انگریز اور افغان بیانات الگ الگ، اور بحثیں صاف بتائی گئی ہیں۔
+
+CHAPTERS
+(paste from tk010_chapters.txt)
+
+SOURCES (main)
+- National Army Museum, "First Afghan War": https://www.nam.ac.uk/explore/first-afghan-war
+- Mark Cartwright, World History Encyclopedia, "Retreat from Kabul in 1842": https://www.worldhistory.org/article/2143/retreat-from-kabul-in-1842
+- J. W. Kaye, History of the War in Afghanistan (Project Gutenberg); Lady Florentia Sale, A Journal of the Disasters in Affghanistan
+- J. C. Marshman, History of India (the march through the Bolan Pass)
+- Mohan Lal, Life of the Amir Dost Mohammed Khan of Kabul
+- Faiz Muhammad Katib, Siraj al-Tawarikh (Afghan account, early 20th century)
+- FIBIS wiki: "Invasion of the HEIC Army", "Capture of Kalat 1839", "Affairs in Beloochistan" (dates and itinerary)
+- Wikipedia: First Anglo-Afghan War; 1842 retreat from Kabul; William Brydon; Kabul Expedition (1842); Siege of Khelat; Mehrab Khan; Dost Mohammad Khan; Shah Shuja Durrani; Alexander Burnes; Jan Vitkevich; Wazir Akbar Khan
+
+#Afghanistan #AngloAfghanWar #Quetta #TareekhKiKahani #History
+
+TAGS (15)
+first anglo afghan war, retreat from kabul 1842, dr brydon jalalabad, gandamak 1842, dost mohammad khan, shah shuja, akbar khan, mehrab khan kalat, bolan pass 1839, quetta history, great game, british in afghanistan, afghanistan history, tareekh ki kahani, urdu documentary
+
+PINNED COMMENT
+آپ کے خیال میں اس جنگ کا سب سے بڑا سبق کیا ہے؟ احترام کے ساتھ لکھیں، اور کسی قوم یا مذہب کی توہین سے بچیں۔
+Main sources: National Army Museum, Kaye, Lady Sale, Mohan Lal, Siraj al-Tawarikh, World History Encyclopedia. Full list in the description.
+
+SUBTITLES TO UPLOAD (YouTube Studio > Subtitles > Add language)
+- Urdu: tk010_subtitles_Urdu.srt
+- English: tk010_subtitles_English.srt
+
+FACT-CHECK TABLE
+Claim | Source | Confidence
+Burnes reached Kabul Sept 1837; Vitkevich Dec 1837; Burnes left April 1838 | Wikipedia; Warfare History Network | high
+Persian siege of Herat 1837-38, British feared Russia | Historic UK; Wikipedia | high (fear largely British judgement, said so)
+Simla Manifesto Oct 1838; Tripartite Treaty | World History Encyclopedia | high
+Army of the Indus about 20,000, left Ferozepore 10 Dec 1838 | NAM; FIBIS | high
+Bengal army: Bolan Pass mid-March, Quetta 26 March, Kandahar 25-30 April 1839 | FIBIS itinerary | high
+Losses of baggage and cattle in the Bolan Pass | Marshman | medium-high
+Ghazni stormed 23 July 1839; Shah Shuja entered Kabul 7 Aug 1839 | FIBIS; Wikipedia | high
+Kalat stormed 13 Nov 1839; Mehrab Khan killed; son Nasir Khan retook Kalat; Nott reoccupied Nov 1840 | FIBIS (Capture of Kalat; Affairs in Beloochistan) | high on dates; cause (raids) is the British account, said so
+Mehrab Khan remembered as a hero in Baloch tradition | Baloch tradition (said as tradition) | medium
+Cantonment about 2.5 km from Kabul, not in the Bala Hissar | Wikipedia (retreat) | high
+Dost Mohammad surrendered early Nov 1840 (2 or 4 Nov in sources); exiled to India | Wikipedia; Historic UK | high (said "early November")
+Kabul uprising 2 Nov 1841; Burnes killed | Wikipedia; NAM | high
+4,500 soldiers (about 690 European) and about 12,000 civilians | Wikipedia; NAM | high
+Macnaghten killed by Akbar Khan 23 Dec 1841; claim he was plotting among chiefs | Wikipedia (Kabul Expedition); NAM | high on killing; plot claim medium (said "some histories")
+Retreat began 6 Jan 1842; about 3,000 died at Khord Kabul 8 Jan; women and children taken 9 Jan; Elphinstone taken 12 Jan | World History Encyclopedia; ArcGIS StoryMap | medium-high (numbers vary)
+Gandamak 13 Jan; about 20 infantry left; Brydon reached Jalalabad; other survivors (sepoys, a merchant) and captives | StoryMap; Wikipedia (Brydon) | high
+Jalalabad besieged Nov 1841 to April 1842 under Sale | NAM | high
+Shah Shuja killed April 1842; Pollock and Nott reached Kabul Sept 1842; Great Bazaar destroyed; British left 12 Oct | Wikipedia; Kaye; World History Encyclopedia | high
+Dost Mohammad restored April 1843 | World History Encyclopedia; Wikipedia | high
+The "40,000 British dead" figure appears on Wikipedia | not used in the video | low

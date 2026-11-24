@@ -1,0 +1,1986 @@
+{
+ "id": "tk010",
+ "format": 2,
+ "title": "The First Anglo-Afghan War – पहली एंग्लो-अफ़ग़ान जंग – پہلی اینگلو افغان جنگ",
+ "thumb_text": "First Anglo-Afghan War",
+ "thumb_ur": "پہلی اینگلو افغان جنگ",
+ "thumb_sub": "Kabul · Gandamak · Jalalabad",
+ "scenes": [
+  {
+   "text_on_screen": "One man at the gate",
+   "narration_ur": "تیرہ جنوری اٹھارہ سو بیالیس کو جلال آباد کے قلعے کی دیوار سے انگریز فوج نے ایک اکیلے گھڑ سوار کو آتے دیکھا۔ وہ زخمی ڈاکٹر ولیم برائیڈن تھا، اور اس کا گھوڑا بھی مرنے کے قریب تھا۔ وہ کابل سے نکلنے والے لگ بھگ سولہ ہزار لوگوں کے قافلے میں سے پہنچنے والا واحد انگریز تھا۔ یہ برطانوی سلطنت کی اس صدی کی سب سے بڑی شکستوں میں سے ایک تھی۔ مگر انگریز افغانستان آئے ہی کیوں تھے، اور کابل میں ان کے ساتھ کیا ہوا؟ آج ہم بولان کے درے اور کوئٹہ سے لے کر کابل، گندمک اور جلال آباد تک پوری کہانی دیکھیں گے۔ اور یہ بھی کہ امیر دوست محمد خان اور افغانوں نے اس جنگ کو کیسے دیکھا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "On the thirteenth of January 1842, from the walls of Jalalabad fort, British soldiers saw a lone horseman coming.",
+    "He was the wounded Dr William Brydon, and his horse was close to death too.",
+    "He was the only Briton to arrive out of a column of about sixteen thousand people that left Kabul.",
+    "This was one of the biggest defeats of the British Empire in that century.",
+    "But why did the British come to Afghanistan at all, and what happened to them in Kabul?",
+    "Today we follow the whole story from the Bolan Pass and Quetta to Kabul, Gandamak and Jalalabad.",
+    "And also how Amir Dost Mohammad Khan and the Afghans saw this war."
+   ],
+   "shots": [
+    {
+     "search": "Jalalabad",
+     "at": 1
+    },
+    {
+     "search": "William Brydon",
+     "at": 2
+    },
+    {
+     "search": "1842 retreat from Kabul",
+     "at": 3
+    },
+    {
+     "card": {
+      "ur": "سولہ ہزار میں سے ایک؟",
+      "en": "One out of sixteen thousand?"
+     },
+     "at": 4
+    },
+    {
+     "search": "Hindu Kush",
+     "at": 5
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Quetta",
+        30.18,
+        67.0,
+        "Pakistan"
+       ],
+       [
+        "Kandahar",
+        31.6,
+        65.7,
+        "Afghanistan"
+       ],
+       [
+        "Kabul",
+        34.53,
+        69.17,
+        "Afghanistan"
+       ],
+       [
+        "Jalalabad",
+        34.43,
+        70.45,
+        "Afghanistan"
+       ]
+      ],
+      "title": "The First Anglo-Afghan War",
+      "routes": "none"
+     },
+     "at": 6
+    },
+    {
+     "search": "Dost Mohammad Khan",
+     "at": 7
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "The First Anglo-Afghan War",
+    "ur": "پہلی اینگلو افغان جنگ"
+   },
+   "sfx": "hit",
+   "feel": "دھیمی اور پراسرار آواز۔ پہلے جملے پر ٹھہر کر بات شروع کریں، جیسے کوئی بھولی ہوئی کہانی سنا رہے ہوں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اکیلے"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "برائیڈن"
+    },
+    {
+     "m": [
+      "stress",
+      "pause"
+     ],
+     "w": "واحد"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بڑی"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "کیوں"
+    },
+    {
+     "m": [
+      "warm",
+      "slow"
+     ],
+     "w": "بولان"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "دوست"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Who tells us this story?",
+   "narration_ur": "اس جنگ کی کہانی کے بارے میں سب سے پہلے یہ پوچھنا چاہیے کہ لکھنے والا کون ہے۔ سب سے مشہور بیانات انگریز افسروں اور ان کے گھر والوں کے ہیں، جیسے لیڈی فلورنٹیا سیل کی ڈائری۔ جان کے نے بعد میں تین جلدوں میں جنگ کی تاریخ لکھی، اور وہ بھی زیادہ تر انگریز کاغذات پر مبنی تھی۔ موہن لال کشمیری نے، جو برنز کا منشی تھا، دوست محمد خان کی سوانح لکھی، جس میں افغان رخ بھی آتا ہے۔ افغان نقطۂ نظر کی بڑی کتاب سراج التواریخ بہت بعد میں، بیسویں صدی کے شروع میں لکھی گئی۔ اس لیے یاد رکھیں کہ ہاتھ سے لکھے ہوئے بہت سے افغان بیانات ہمارے پاس کم ہیں۔ ہم ہر دعوے کے ساتھ بتائیں گے کہ وہ کس کا بیان ہے، اور جہاں اختلاف ہے وہاں دونوں رخ رکھیں گے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "About the story of this war the first thing to ask is who the writer is.",
+    "The most famous accounts are by British officers and their families, such as the diary of Lady Florentia Sale.",
+    "John Kaye later wrote a history of the war in volumes, and that too was mostly based on British papers.",
+    "Mohan Lal Kashmiri, who was Burnes's secretary, wrote a biography of Dost Mohammad Khan, which also gives the Afghan side.",
+    "The big book of the Afghan viewpoint, Siraj al-Tawarikh, was written much later, at the start of the twentieth century.",
+    "So keep in mind that we have few contemporary written Afghan accounts.",
+    "With every claim we will say whose account it is, and where there is disagreement we will give both sides."
+   ],
+   "shots": [
+    {
+     "card": {
+      "ur": "ذرائع کا مسئلہ",
+      "en": "The problem of sources"
+     },
+     "at": 1
+    },
+    {
+     "search": "Florentia Sale",
+     "at": 2
+    },
+    {
+     "search": "John William Kaye",
+     "at": 3
+    },
+    {
+     "search": "Mohan Lal Kashmiri",
+     "at": 4
+    },
+    {
+     "search": "Siraj al-tawarikh",
+     "at": 5
+    },
+    {
+     "search": "Wazir Akbar Khan",
+     "at": 6
+    },
+    {
+     "search": "Kabul",
+     "at": 7
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Whose account?",
+    "ur": "یہ بات کس کی ہے؟"
+   },
+   "feel": "سادہ اور ایماندار آواز، جیسے استاد سبق سے پہلے اصول بتا رہا ہو۔",
+   "delivery": [
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "لکھنے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "فلورنٹیا"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تاریخ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "منشی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "بعد"
+    },
+    {
+     "m": [
+      "soft",
+      "slow"
+     ],
+     "w": "کم"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "اختلاف"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Russia, Persia and the Great Game",
+   "narration_ur": "انیسویں صدی کے شروع میں ایک نیا کھیل شروع ہوا، جسے بعد میں گریٹ گیم کہا گیا۔ ایک طرف روس تھا جو وسطی ایشیا میں آگے بڑھ رہا تھا۔ دوسری طرف ایسٹ انڈیا کمپنی تھی، جو ہندوستان پر حکومت کرتی تھی اور ڈرتی تھی کہ روس افغانستان کے راستے آ سکتا ہے۔ اٹھارہ سو سینتیس میں ایران نے ہرات کا محاصرہ کیا، اور انگریز یہ سمجھتے تھے کہ اس کے پیچھے روس ہے۔ ہرات بچ گیا، مگر کلکتے میں گورنر جنرل لارڈ آکلینڈ کے لیے خطرے کی گھنٹی بج چکی تھی۔ یاد رکھیں کہ یہ ڈر بڑی حد تک انگریزوں کا اپنا اندازہ تھا، اور کئی مؤرخ کہتے ہیں کہ روسی خطرہ بڑھا چڑھا کر پیش کیا گیا۔ اسی خوف نے انگریزوں کو افغانستان کی طرف دیکھنے پر مجبور کیا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In the early nineteenth century a new game began, later called the Great Game.",
+    "On one side was Russia, advancing in Central Asia.",
+    "On the other side was the East India Company, which ruled India and feared that Russia could come by way of Afghanistan.",
+    "In 1837 Persia besieged Herat, and the British believed Russia was behind it.",
+    "Herat held, but for the Governor-General Lord Auckland in Calcutta the alarm bell had rung.",
+    "Note that this fear was largely the British's own estimate, and many historians say the Russian threat was exaggerated.",
+    "This same fear made the British look toward Afghanistan."
+   ],
+   "shots": [
+    {
+     "search": "The Great Game",
+     "at": 1
+    },
+    {
+     "search": "Russian Empire",
+     "at": 2
+    },
+    {
+     "search": "Qajar Iran",
+     "at": 3
+    },
+    {
+     "search": "Siege of Herat (1838)",
+     "at": 4
+    },
+    {
+     "search": "East India Company",
+     "at": 5
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Herat",
+        34.35,
+        62.2,
+        "Afghanistan"
+       ],
+       [
+        "Kandahar",
+        31.6,
+        65.7,
+        "Afghanistan"
+       ],
+       [
+        "Kabul",
+        34.53,
+        69.17,
+        "Afghanistan"
+       ],
+       [
+        "Peshawar",
+        34.01,
+        71.58,
+        "Pakistan"
+       ],
+       [
+        "Ferozepore",
+        30.92,
+        74.62,
+        "India"
+       ]
+      ],
+      "title": "Herat and the road to India",
+      "routes": "none"
+     },
+     "at": 6
+    },
+    {
+     "search": "Lord Auckland",
+     "at": 7
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "The fear of Russia",
+    "ur": "روس کا خوف"
+   },
+   "feel": "سنجیدہ، تجزیاتی آواز۔ خوف والے جملوں میں دھیمی رفتار، پھر بات صاف رکھیں۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "کھیل"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "روس"
+    },
+    {
+     "m": [
+      "stress",
+      "slow"
+     ],
+     "w": "ڈرتی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ہرات"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "بچ"
+    },
+    {
+     "m": [
+      "soft",
+      "slow"
+     ],
+     "w": "اندازہ"
+    },
+    {
+     "m": [
+      "stress",
+      "slow"
+     ],
+     "w": "خوف"
+    }
+   ],
+   "chapter": {
+    "n": 1,
+    "ur": "روس کا خوف",
+    "en": "The Fear of Russia"
+   }
+  },
+  {
+   "text_on_screen": "Dost Mohammad, Burnes and the Russian",
+   "narration_ur": "اس وقت کابل کا امیر دوست محمد خان تھا، جو بارکزئی خاندان سے تھا۔ اسے سب سے بڑی شکایت یہ تھی کہ پشاور سکھوں کے قبضے میں چلا گیا تھا، اور وہ اسے واپس چاہتا تھا۔ اٹھارہ سو سینتیس میں انگریزوں نے الیگزینڈر برنز کو کابل بھیجا، جو ستمبر میں وہاں پہنچا اور اس کا گرم جوشی سے استقبال ہوا۔ مگر برنز پشاور کے بارے میں کوئی وعدہ نہیں کر سکتا تھا، کیونکہ رنجیت سنگھ انگریزوں کا دوست تھا۔ دسمبر میں ایک روسی ایلچی ویٹکیوچ بھی کابل پہنچ گیا، اور دوست محمد نے اسے بھی سنا۔ انگریزوں کے لیے یہی کافی تھا، اور برنز اپریل اٹھارہ سو اڑتیس میں خالی ہاتھ واپس چلا گیا۔ حیران کن بات یہ ہے کہ برنز خود دوست محمد کو برقرار رکھنے کے حق میں تھا، مگر اس کی بات نہیں سنی گئی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "At that time the Amir of Kabul was Dost Mohammad Khan, of the Barakzai family.",
+    "His biggest complaint was that Peshawar had gone under Sikh control, and he wanted it back.",
+    "In 1837 the British sent Alexander Burnes to Kabul, who arrived in September and was warmly welcomed.",
+    "But Burnes could make no promise about Peshawar, because Ranjit Singh was a friend of the British.",
+    "In December a Russian envoy, Vitkevich, also reached Kabul, and Dost Mohammad listened to him as well.",
+    "For the British this was enough, and Burnes went back empty-handed in April 1838.",
+    "The surprising thing is that Burnes himself favoured keeping Dost Mohammad, but his advice was not heard."
+   ],
+   "shots": [
+    {
+     "search": "Dost Mohammad Khan",
+     "at": 1
+    },
+    {
+     "search": "Alexander Burnes",
+     "at": 2
+    },
+    {
+     "search": "Peshawar",
+     "at": 3
+    },
+    {
+     "search": "Maharaja Ranjit Singh",
+     "at": 4
+    },
+    {
+     "search": "Jan Vitkevich",
+     "at": 5
+    },
+    {
+     "search": "Bala Hissar, Kabul",
+     "at": 6
+    },
+    {
+     "search": "Lord Auckland",
+     "at": 7
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "The failed alliance",
+    "ur": "ناکام اتحاد"
+   },
+   "feel": "کہانی سنانے والی آواز۔ ویٹکیوچ کے آنے والے جملے پر ہلکی سی حیرت۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "دوست"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "پشاور"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "برنز"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "وعدہ"
+    },
+    {
+     "m": [
+      "stress",
+      "pause"
+     ],
+     "w": "روسی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کافی"
+    },
+    {
+     "m": [
+      "stress",
+      "slow"
+     ],
+     "w": "برقرار"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The Simla Manifesto",
+   "narration_ur": "اکتوبر اٹھارہ سو اڑتیس میں شملہ سے ایک اعلان جاری ہوا، جسے شملہ منشور کہتے ہیں۔ اس میں کہا گیا کہ ہندوستان کی مغربی سرحد پر ایک قابل اعتماد دوست حکومت ضروری ہے۔ انگریزوں نے دوست محمد کو ہٹا کر شاہ شجاع کو لانے کا فیصلہ کیا، جو سابق بادشاہ تھا اور برسوں سے ہندوستان میں پناہ گزین تھا۔ شاہ شجاع، رنجیت سنگھ اور کمپنی کے درمیان ایک سہ فریقی معاہدہ بھی ہوا۔ دسمبر میں تقریباً بیس ہزار کی فوج، جسے سندھ کی فوج کہا گیا، فیروز پور سے روانہ ہوئی۔ اس کے ساتھ ہزاروں اونٹ، نوکر اور سامان تھا، اور یہی سامان بعد میں اس کی سب سے بڑی کمزوری بنا۔ افغانوں سے پوچھا نہیں گیا، اور اکثر مؤرخ کہتے ہیں کہ یہی اس جنگ کی سب سے بڑی بھول تھی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In October 1838 a declaration was issued from Simla, called the Simla Manifesto.",
+    "It said that a trustworthy friendly government was necessary on India's western frontier.",
+    "The British decided to remove Dost Mohammad and bring Shah Shuja, a former king who had lived as a refugee in India for years.",
+    "A three-party treaty was also made between Shah Shuja, Ranjit Singh and the Company.",
+    "In December an army of about twenty thousand, called the Army of the Indus, set out from Ferozepore.",
+    "With it came thousands of camels, servants and baggage, and this baggage later became its greatest weakness.",
+    "The Afghans were not asked, and most historians say this was the biggest mistake of the war."
+   ],
+   "shots": [
+    {
+     "search": "Simla",
+     "at": 1
+    },
+    {
+     "search": "Simla Manifesto",
+     "at": 2
+    },
+    {
+     "search": "Shah Shuja Durrani",
+     "at": 3
+    },
+    {
+     "search": "Tripartite Treaty of 1838",
+     "at": 4
+    },
+    {
+     "search": "Maharaja Ranjit Singh",
+     "at": 5
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Ferozepore",
+        30.92,
+        74.62,
+        "India"
+       ],
+       [
+        "Shikarpur",
+        27.95,
+        68.64,
+        "Pakistan"
+       ],
+       [
+        "Dadur (Bolan Pass)",
+        29.47,
+        67.64,
+        "Pakistan"
+       ],
+       [
+        "Quetta",
+        30.18,
+        67.0,
+        "Pakistan"
+       ],
+       [
+        "Kandahar",
+        31.6,
+        65.7,
+        "Afghanistan"
+       ]
+      ],
+      "title": "The Army of the Indus, 1838-39",
+      "routes": "none"
+     },
+     "at": 6
+    },
+    {
+     "search": "Army of the Indus",
+     "at": 7
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "The decision to invade",
+    "ur": "حملے کا فیصلہ"
+   },
+   "feel": "مضبوط اور باوقار آواز۔ فیصلے والے جملے پر ٹھہراؤ۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "اعلان"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "قابل"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "شجاع"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "سہ"
+    },
+    {
+     "m": [
+      "stress",
+      "slow"
+     ],
+     "w": "بیس"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کمزوری"
+    },
+    {
+     "m": [
+      "soft",
+      "slow"
+     ],
+     "w": "پوچھا"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Through the Bolan Pass and Quetta",
+   "narration_ur": "فوج سندھ سے گزر کر شکارپور پہنچی، اور وہاں سے درہ بولان کی طرف بڑھی۔ بولان کا درہ پتھریلا اور تنگ ہے، اور راستے میں بہت سے جانور مر چکے تھے۔ ایک انگریز مؤرخ لکھتا ہے کہ درے میں بہت سا سامان اور مویشی ضائع ہوئے، اور فوج کو فاقے کا خطرہ پیدا ہو گیا۔ مارچ کے آخر میں فوج کوئٹہ پہنچی۔ وہاں سے کوژک کا درہ پار کر کے پچیس اپریل اٹھارہ سو انتالیس کو قندھار پہنچی، اور یہاں کوئی لڑائی نہ ہوئی۔ قندھار کا حاکم، دوست محمد کا بھائی، شہر چھوڑ کر کابل کی طرف نکل گیا۔ شاہ شجاع شہر میں داخل ہوا، مگر مؤرخین لکھتے ہیں کہ لوگوں کا جوش بہت کم تھا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The army passed through Sindh to Shikarpur, and from there advanced toward the Bolan Pass.",
+    "The Bolan Pass is rocky and narrow, and many animals died along the way.",
+    "A British historian writes that much baggage and many cattle were lost in the pass, and the army faced the danger of starvation.",
+    "At the end of March the army reached Quetta.",
+    "From there it crossed the Khojak Pass and reached Kandahar on 25 April 1839, and there was no fight here.",
+    "The ruler of Kandahar, Dost Mohammad's brother, left the city and went toward Kabul.",
+    "Shah Shuja entered the city, but historians write that the people's enthusiasm was very small."
+   ],
+   "shots": [
+    {
+     "search": "Sindh",
+     "at": 1
+    },
+    {
+     "search": "Shikarpur",
+     "at": 2
+    },
+    {
+     "search": "Bolan Pass",
+     "at": 3
+    },
+    {
+     "search": "Quetta",
+     "at": 4
+    },
+    {
+     "search": "Khojak Pass",
+     "at": 5
+    },
+    {
+     "search": "Kandahar",
+     "at": 6
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Shikarpur",
+        27.95,
+        68.64,
+        "Pakistan"
+       ],
+       [
+        "Dadur (Bolan Pass)",
+        29.47,
+        67.64,
+        "Pakistan"
+       ],
+       [
+        "Quetta",
+        30.18,
+        67.0,
+        "Pakistan"
+       ],
+       [
+        "Kandahar",
+        31.6,
+        65.7,
+        "Afghanistan"
+       ]
+      ],
+      "title": "Through the Bolan Pass to Kandahar",
+      "routes": "none"
+     },
+     "at": 7
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Through Balochistan",
+    "ur": "بلوچستان سے گزر"
+   },
+   "feel": "پُرجوش، سفر والی آواز۔ کوئٹہ کے نام پر ذرا ٹھہر کر، اپنائیت کے ساتھ۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "شکارپور"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تنگ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "فاقے"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "کوئٹہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کوژک"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "بھائی"
+    },
+    {
+     "m": [
+      "soft",
+      "slow"
+     ],
+     "w": "جوش"
+    }
+   ],
+   "chapter": {
+    "n": 2,
+    "ur": "بولان سے قندھار",
+    "en": "From Bolan to Kandahar"
+   }
+  },
+  {
+   "text_on_screen": "Ghazni and the fall of Kabul",
+   "narration_ur": "جون میں فوج قندھار سے غزنی کی طرف روانہ ہوئی۔ غزنی کا مضبوط قلعہ کابل کے راستے کی کنجی سمجھا جاتا تھا۔ تئیس جولائی اٹھارہ سو انتالیس کو انگریزوں نے بارود سے قلعے کا کابل دروازہ اڑایا اور اندر گھس گئے۔ دوست محمد کی فوج بکھرنے لگی، اور اس کے کئی ساتھی اسے چھوڑ گئے۔ سات اگست کو شاہ شجاع کابل میں داخل ہوا۔ دوست محمد شمال کی طرف پہاڑوں میں نکل گیا۔ اور یوں مہینوں میں اور بہت کم لڑائی کے ساتھ انگریز کابل پہنچ گئے، مگر یہ کامیابی دھوکا ثابت ہوئی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In June the army set out from Kandahar for Ghazni.",
+    "The strong fort of Ghazni was considered the key to the road to Kabul.",
+    "On 23 July 1839 the British blew up the Kabul gate of the fort with gunpowder and rushed in.",
+    "Dost Mohammad's army began to scatter, and many of his companions left him.",
+    "On 7 August Shah Shuja entered Kabul.",
+    "Dost Mohammad went north into the mountains.",
+    "And so in a few months and with very little fighting the British reached Kabul, but this success proved to be an illusion."
+   ],
+   "shots": [
+    {
+     "search": "Ghazni",
+     "at": 1
+    },
+    {
+     "search": "Ghazni Citadel",
+     "at": 2
+    },
+    {
+     "search": "Battle of Ghazni (1839)",
+     "at": 3
+    },
+    {
+     "search": "Kabul",
+     "at": 4
+    },
+    {
+     "search": "Bala Hissar, Kabul",
+     "at": 5
+    },
+    {
+     "search": "Dost Mohammad Khan",
+     "at": 6
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Kandahar",
+        31.6,
+        65.7,
+        "Afghanistan"
+       ],
+       [
+        "Ghazni",
+        33.55,
+        68.42,
+        "Afghanistan"
+       ],
+       [
+        "Kabul",
+        34.53,
+        69.17,
+        "Afghanistan"
+       ]
+      ],
+      "title": "Kandahar, Ghazni, Kabul, 1839",
+      "routes": "none"
+     },
+     "at": 7
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Ghazni and Kabul",
+    "ur": "غزنی اور کابل"
+   },
+   "feel": "تیز رفتار اور جاندار آواز۔ غزنی کے جملے میں شدت، پھر دوست محمد کے بھاگنے پر ہلکی اداسی۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "غزنی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "کنجی"
+    },
+    {
+     "m": [
+      "stress",
+      "slow"
+     ],
+     "w": "بارود"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بکھرنے"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "داخل"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "پہاڑوں"
+    },
+    {
+     "m": [
+      "warm",
+      "slow"
+     ],
+     "w": "دھوکا"
+    }
+   ],
+   "chapter": {
+    "n": 3,
+    "ur": "غزنی سے کابل",
+    "en": "From Ghazni to Kabul"
+   }
+  },
+  {
+   "text_on_screen": "Kalat 1839",
+   "narration_ur": "اب ایک بات جو ہمارے علاقے سے براہ راست جڑی ہے۔ بولان اور کوئٹہ کا علاقہ کلات کے خان میر مہراب خان کی ریاست میں آتا تھا۔ انگریز مصنفین لکھتے ہیں کہ مہراب خان کے لوگوں نے گزرتی ہوئی فوج پر چھاپے مارے اور سامان لوٹا۔ اس لیے فوج کی ایک ٹکڑی کو، جو کابل سے لوٹ رہی تھی، کلات پر قبضے کا حکم دیا گیا۔ تیرہ نومبر اٹھارہ سو انتالیس کو انگریزوں نے کلات کا قلعہ فتح کیا، اور مہراب خان مارے گئے۔ بعد میں ان کے بیٹے نصیر خان نے کلات واپس لیا، اور انگریزوں کو مہینوں تک یہاں لڑنا پڑا۔ بلوچ روایت میں مہراب خان کو ایک شہید اور ہیرو کے طور پر یاد کیا جاتا ہے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Now something directly connected with our region.",
+    "The Bolan and Quetta area belonged to the state of the Khan of Kalat, Mir Mehrab Khan.",
+    "British authors write that Mehrab Khan's people raided the passing army and looted supplies.",
+    "So a column returning from Kabul was ordered to take Kalat.",
+    "On 13 November 1839 the British took the fort of Kalat, and Mehrab Khan was killed.",
+    "Later his son Nasir Khan took Kalat back, and the British had to keep fighting here for months.",
+    "In Baloch tradition Mehrab Khan is remembered as a martyr and a hero."
+   ],
+   "shots": [
+    {
+     "search": "Kalat",
+     "at": 1
+    },
+    {
+     "search": "Mehrab Khan",
+     "at": 2
+    },
+    {
+     "search": "Khanate of Kalat",
+     "at": 3
+    },
+    {
+     "search": "Quetta",
+     "at": 4
+    },
+    {
+     "search": "Bolan Pass",
+     "at": 5
+    },
+    {
+     "search": "Balochistan",
+     "at": 6
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Quetta",
+        30.18,
+        67.0,
+        "Pakistan"
+       ],
+       [
+        "Kalat",
+        29.03,
+        66.59,
+        "Pakistan"
+       ],
+       [
+        "Dadur (Bolan Pass)",
+        29.47,
+        67.64,
+        "Pakistan"
+       ]
+      ],
+      "title": "Quetta, Kalat and the Bolan route",
+      "routes": "none"
+     },
+     "at": 7
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "The fall of Kalat",
+    "ur": "کلات کا انجام"
+   },
+   "feel": "سنجیدہ اور محتاط آواز۔ مہراب خان کے ذکر میں احترام، اور دونوں بیانات الگ الگ صاف رکھیں۔",
+   "delivery": [
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "علاقے"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "مہراب"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "چھاپے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ٹکڑی"
+    },
+    {
+     "m": [
+      "stress",
+      "pause"
+     ],
+     "w": "قلعہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "نصیر"
+    },
+    {
+     "m": [
+      "soft",
+      "slow"
+     ],
+     "w": "شہید"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The occupation",
+   "narration_ur": "کابل میں شاہ شجاع تخت پر بیٹھا، مگر اصل حکومت انگریز سیاسی افسر ولیم میکناٹن کے ہاتھ میں تھی۔ انگریز فوج شہر کے قلعے میں نہیں بلکہ اس سے ڈھائی کلومیٹر دور چھاؤنی میں رہی، جو دفاع کے لحاظ سے کمزور جگہ تھی۔ فوج کے ساتھ ان کے خاندان اور نوکر بھی آ گئے، اور کابل میں چیزیں مہنگی ہو گئیں۔ بہت سے لوگ اس بات پر ناراض تھے کہ ایک غیر ملکی فوج ان کی حکومت چلا رہی ہے۔ دوست محمد نے مزاحمت جاری رکھی، پروان درہ میں اس کی فوج نے انگریز گھڑ سواروں کو پیچھے ہٹا دیا۔ پھر بھی نومبر اٹھارہ سو چالیس کے شروع میں اس نے انگریزوں کے سامنے ہتھیار ڈال دیے، اور اسے ہندوستان بھیج دیا گیا۔ انگریزوں نے سمجھا کہ جنگ جیت لی گئی، اور کچھ فوج واپس بھیج دی گئی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In Kabul Shah Shuja sat on the throne, but the real rule was in the hands of the British political officer William Macnaghten.",
+    "The British army stayed not in the city's fort but in a cantonment two and a half kilometres away, which was a weak place for defence.",
+    "Their families and servants came with the army, and things in Kabul became expensive.",
+    "Many people were angry that a foreign army was running their government.",
+    "Dost Mohammad continued resistance, and at Parwan Darra his force pushed back British cavalry.",
+    "Yet in early November 1840 he gave himself up to the British, and was sent to India.",
+    "The British thought the war was won, and some troops were sent back."
+   ],
+   "shots": [
+    {
+     "search": "Kabul",
+     "at": 1
+    },
+    {
+     "search": "Shah Shuja Durrani",
+     "at": 2
+    },
+    {
+     "search": "William Hay Macnaghten",
+     "at": 3
+    },
+    {
+     "search": "Ghilzai",
+     "at": 4
+    },
+    {
+     "search": "Bamiyan",
+     "at": 5
+    },
+    {
+     "search": "Parwan Darra",
+     "at": 6
+    },
+    {
+     "search": "Dost Mohammad Khan",
+     "at": 7
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Life under occupation",
+    "ur": "قبضے کے دن"
+   },
+   "feel": "تفصیل سنانے والی آواز۔ لوگوں کی ناراضی والے جملوں میں نرمی اور وضاحت۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "اصل"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "چھاؤنی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مہنگی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ناراض"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مزاحمت"
+    },
+    {
+     "m": [
+      "stress",
+      "slow"
+     ],
+     "w": "ہتھیار"
+    },
+    {
+     "m": [
+      "soft",
+      "slow"
+     ],
+     "w": "جیت"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The Kabul uprising",
+   "narration_ur": "خرچ بچانے کے لیے انگریزوں نے کچھ قبائلی سرداروں کی رقم کم کر دی، جس سے ناراضی اور بڑھ گئی۔ دو نومبر اٹھارہ سو اکتالیس کو کابل میں بغاوت پھوٹ پڑی۔ ایک ہجوم نے الیگزینڈر برنز کے گھر پر دھاوا بولا، اور وہ اپنے ساتھیوں سمیت مارا گیا۔ انگریز فوج کا سربراہ جنرل ولیم ایلفنسٹن بیمار اور فیصلے کرنے میں ہچکچانے والا تھا۔ ان کے پاس کابل کے آس پاس صرف ساڑھے چار ہزار سپاہی تھے، جن میں تقریباً سات سو یورپی تھے۔ ان کے ساتھ تقریباً بارہ ہزار عام لوگ بھی تھے، یعنی نوکر، تاجر، عورتیں اور بچے۔ بغاوت کی قیادت کرنے والوں میں دوست محمد کا بیٹا وزیر اکبر خان بھی سامنے آیا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "To save money the British cut the payments to some tribal chiefs, and this raised anger further.",
+    "On 2 November 1841 an uprising broke out in Kabul.",
+    "A crowd stormed the house of Alexander Burnes, and he was killed along with his companions.",
+    "The head of the British army, General William Elphinstone, was ill and hesitant in making decisions.",
+    "They had only four and a half thousand soldiers around Kabul, of whom about seven hundred were Europeans.",
+    "With them were about twelve thousand civilians as well, servants, traders, women and children.",
+    "Among the leaders of the uprising, Dost Mohammad's son Wazir Akbar Khan also came forward."
+   ],
+   "shots": [
+    {
+     "search": "Kabul",
+     "at": 1
+    },
+    {
+     "search": "Alexander Burnes",
+     "at": 2
+    },
+    {
+     "card": {
+      "ur": "دو نومبر، اٹھارہ سو اکتالیس",
+      "en": "2 November 1841"
+     },
+     "at": 3
+    },
+    {
+     "search": "William George Keith Elphinstone",
+     "at": 4
+    },
+    {
+     "search": "Wazir Akbar Khan",
+     "at": 5
+    },
+    {
+     "search": "Bala Hissar, Kabul",
+     "at": 6
+    },
+    {
+     "search": "Jezail",
+     "at": 7
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "November 1841",
+    "ur": "نومبر اٹھارہ سو اکتالیس"
+   },
+   "sfx": "hit",
+   "feel": "تناؤ بھری آواز۔ برنز کے واقعے پر آہستہ، پھر ایلفنسٹن کی ہچکچاہٹ پر ہلکی تلخی۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "رقم"
+    },
+    {
+     "m": [
+      "stress",
+      "pause"
+     ],
+     "w": "بغاوت"
+    },
+    {
+     "m": [
+      "stress",
+      "slow"
+     ],
+     "w": "ہجوم"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ہچکچانے"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ساڑھے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بارہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "اکبر"
+    }
+   ],
+   "chapter": {
+    "n": 4,
+    "ur": "کابل کی بغاوت",
+    "en": "The Kabul Uprising"
+   }
+  },
+  {
+   "text_on_screen": "The envoy's death",
+   "narration_ur": "سردیاں آ گئیں، راشن کم ہوا، اور چھاؤنی گھیرے میں آ چکی تھی۔ میکناٹن نے اکبر خان اور دوسرے سرداروں سے صلح کی بات چیت شروع کی۔ تئیس دسمبر کو ایک ملاقات میں اکبر خان نے میکناٹن کو قتل کر دیا۔ کچھ تاریخوں میں لکھا ہے کہ میکناٹن خود سرداروں میں پھوٹ ڈالنے کی خفیہ کوشش کر رہا تھا، اور اکبر خان کو اس کی خبر ہو گئی تھی۔ اس لیے اس واقعے کو انگریز دھوکا کہتے ہیں، اور افغان اسے ایک قابض افسر کا انجام سمجھتے ہیں۔ اب انگریز فوج کے پاس نکلنے کے سوا کوئی راستہ نہیں تھا۔ ایلفنسٹن نے اکبر خان سے معاہدہ کیا کہ فوج ہتھیاروں کے بڑے حصے چھوڑ کر جلال آباد تک محفوظ راستہ لے گی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Winter came, rations fell, and the cantonment was surrounded.",
+    "Macnaghten began peace talks with Akbar Khan and other chiefs.",
+    "At a meeting on 23 December Akbar Khan killed Macnaghten.",
+    "Some histories write that Macnaghten himself was secretly trying to split the chiefs, and Akbar Khan had learned of it.",
+    "So the British call this event treachery, and Afghans see it as the end of an occupying officer.",
+    "Now the British army had no way left except to leave.",
+    "Elphinstone made an agreement with Akbar Khan that the army would leave a large part of its weapons and take safe passage to Jalalabad."
+   ],
+   "shots": [
+    {
+     "search": "William Hay Macnaghten",
+     "at": 1
+    },
+    {
+     "search": "Wazir Akbar Khan",
+     "at": 2
+    },
+    {
+     "card": {
+      "ur": "تئیس دسمبر",
+      "en": "23 December 1841"
+     },
+     "at": 3
+    },
+    {
+     "search": "Kabul",
+     "at": 4
+    },
+    {
+     "search": "Florentia Sale",
+     "at": 5
+    },
+    {
+     "search": "Jalalabad",
+     "at": 6
+    },
+    {
+     "search": "Bala Hissar, Kabul",
+     "at": 7
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "The meeting of December",
+    "ur": "دسمبر کی ملاقات"
+   },
+   "feel": "سنجیدہ اور دھیمی آواز۔ ملاقات کے منظر کو سادگی سے بیان کریں، بغیر مبالغے کے۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "راشن"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "صلح"
+    },
+    {
+     "m": [
+      "stress",
+      "pause"
+     ],
+     "w": "قتل"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "خفیہ"
+    },
+    {
+     "m": [
+      "soft",
+      "slow"
+     ],
+     "w": "دھوکا"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "نکلنے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "معاہدہ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The retreat from Kabul",
+   "narration_ur": "چھ جنوری اٹھارہ سو بیالیس کو فوج برف میں کابل سے نکلی۔ ساڑھے چار ہزار سپاہیوں کے ساتھ بارہ ہزار عام لوگ تھے، اور منزل جلال آباد تھی، جو تقریباً ایک سو چالیس کلومیٹر دور تھا۔ پہلے دن صرف چند میل کا فاصلہ طے ہوا، اور پہلی رات کھلے آسمان تلے گزری۔ آٹھ جنوری کو خورد کابل کے تنگ درے میں حملہ ہوا، اور تقریباً تین ہزار لوگ مارے گئے۔ اگلے دن اکبر خان نے کئی انگریز خواتین اور بچوں کو اپنی حفاظت میں لے لیا، اور کہا کہ یہ ان کی اپنی سلامتی کے لیے ہے۔ بارہ جنوری کو ایلفنسٹن بات چیت کے لیے گیا اور خود یرغمال بنا لیا گیا۔ بعد میں وہ قید ہی میں پیچش سے فوت ہوا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "On 6 January 1842 the army left Kabul in the snow.",
+    "Twelve thousand civilians were with the four and a half thousand soldiers, and the destination was Jalalabad, about a hundred and forty kilometres away.",
+    "The first day covered only a few miles, and the first night passed under the open sky.",
+    "On 8 January there was an assault in the narrow Khord Kabul Pass, and about three thousand people were killed.",
+    "The next day Akbar Khan took several British women and children into his custody, and said it was for their own safety.",
+    "On 12 January Elphinstone went for talks and was himself taken hostage.",
+    "Later he died in captivity of dysentery."
+   ],
+   "shots": [
+    {
+     "search": "1842 retreat from Kabul",
+     "at": 1
+    },
+    {
+     "search": "Khord Kabul",
+     "at": 2
+    },
+    {
+     "search": "Hindu Kush",
+     "at": 3
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Kabul",
+        34.53,
+        69.17,
+        "Afghanistan"
+       ],
+       [
+        "Khord Kabul Pass",
+        34.4,
+        69.4,
+        "Afghanistan"
+       ],
+       [
+        "Gandamak",
+        34.3,
+        70.7,
+        "Afghanistan"
+       ],
+       [
+        "Jalalabad",
+        34.43,
+        70.45,
+        "Afghanistan"
+       ]
+      ],
+      "title": "The retreat, 6-13 January 1842",
+      "routes": "none"
+     },
+     "at": 4
+    },
+    {
+     "search": "Florentia Sale",
+     "at": 5
+    },
+    {
+     "search": "Remnants of an Army",
+     "at": 6
+    },
+    {
+     "search": "Wazir Akbar Khan",
+     "at": 7
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "The retreat",
+    "ur": "کابل سے واپسی"
+   },
+   "sfx": "hit",
+   "feel": "بھاری، دھیمی آواز۔ برف اور سردی کے جملوں میں آہستہ، تعداد والے جملوں میں وزن۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "برف"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "منزل"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "چند"
+    },
+    {
+     "m": [
+      "stress",
+      "pause"
+     ],
+     "w": "تنگ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "حفاظت"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "یرغمال"
+    },
+    {
+     "m": [
+      "soft",
+      "slow"
+     ],
+     "w": "پیچش"
+    }
+   ],
+   "chapter": {
+    "n": 5,
+    "ur": "کابل سے واپسی",
+    "en": "The Retreat"
+   }
+  },
+  {
+   "text_on_screen": "Gandamak and Dr Brydon",
+   "narration_ur": "تیرہ جنوری کی صبح گندمک کی پہاڑی پر بچی کھچی انگریز فوج میں تقریباً بیس پیدل سپاہی رہ گئے تھے۔ انہوں نے وہیں مقابلہ کیا، اور ان میں سے بیشتر مارے گئے یا قید ہو گئے۔ اسی دن چند گھڑ سوار آگے نکل گئے، اور آخر میں صرف ڈاکٹر برائیڈن جلال آباد پہنچا۔ یہ کہنا کہ پوری فوج میں صرف ایک شخص بچا، پوری طرح درست نہیں۔ کئی ہندوستانی سپاہی اور عام لوگ بھی بچ نکلے، اور کئی قید میں زندہ رہے، جن میں عورتیں اور بچے بھی تھے۔ برائیڈن بس اس مارچ کا واحد یورپی افسر تھا جو آزاد ہو کر جلال آباد پہنچا۔ جلال آباد کے قلعے میں جنرل رابرٹ سیل پانچ مہینے تک گھرا رہا، مگر قلعہ نہیں گرا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "On the morning of 13 January on the hill of Gandamak only about twenty infantrymen were left of the surviving British force.",
+    "They made a stand there, and most of them were killed or captured.",
+    "The same day a few horsemen got ahead, and in the end only Dr Brydon reached Jalalabad.",
+    "To say that only one person survived from the whole army is not fully correct.",
+    "Many Indian soldiers and civilians also escaped, and many survived in captivity, including women and children.",
+    "Brydon was simply the only European officer of this march who reached Jalalabad free.",
+    "In the fort of Jalalabad General Robert Sale was besieged for five months, but the fort did not fall."
+   ],
+   "shots": [
+    {
+     "search": "Battle of Gandamak",
+     "at": 1
+    },
+    {
+     "search": "44th Regiment of Foot",
+     "at": 2
+    },
+    {
+     "search": "William Brydon",
+     "at": 3
+    },
+    {
+     "search": "Jalalabad",
+     "at": 4
+    },
+    {
+     "search": "Siege of Jalalabad (1841–1842)",
+     "at": 5
+    },
+    {
+     "search": "Remnants of an Army",
+     "at": 6
+    },
+    {
+     "search": "Robert Sale",
+     "at": 7
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "The last stand at Gandamak",
+    "ur": "گندمک کا آخری معرکہ"
+   },
+   "feel": "دھیمی اور اداس آواز۔ آخری جملوں میں سچائی کے ساتھ ٹھہراؤ، مبالغے سے بچیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "گندمک"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "مقابلہ"
+    },
+    {
+     "m": [
+      "stress",
+      "pause"
+     ],
+     "w": "برائیڈن"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "درست"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ہندوستانی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "یورپی"
+    },
+    {
+     "m": [
+      "soft",
+      "slow"
+     ],
+     "w": "گھرا"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The Army of Retribution",
+   "narration_ur": "اپریل اٹھارہ سو بیالیس میں شاہ شجاع کابل میں قتل ہو گیا، اور اس کی حکومت ختم ہو گئی۔ انگریز حکومت نے ایک اور فوج بھیجی، جسے انتقامی فوج کہا جاتا ہے، جس کی قیادت جنرل جارج پولاک اور جنرل ولیم ناٹ نے کی۔ پولاک جلال آباد سے اور ناٹ قندھار سے کابل کی طرف بڑھے۔ ستمبر میں دونوں کابل پہنچے، اور وہاں قید انگریز قیدی چھڑا لیے گئے۔ پھر کابل کا بڑا بازار تباہ کیا گیا، اور شہر میں لوٹ مار بھی ہوئی۔ بارہ اکتوبر کو انگریز فوج کابل چھوڑ کر پشاور کے راستے ہندوستان لوٹ گئی۔ اور اپریل اٹھارہ سو تینتالیس میں دوست محمد خان ہندوستان سے لوٹ کر دوبارہ کابل کا امیر بن گیا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In April 1842 Shah Shuja was killed in Kabul, and his rule ended.",
+    "The British government sent another army, called the Army of Retribution, led by General George Pollock and General William Nott.",
+    "Pollock advanced from Jalalabad and Nott from Kandahar toward Kabul.",
+    "In September both reached Kabul, and the British captives held there were freed.",
+    "Then the great bazaar of Kabul was destroyed, and there was looting in the city too.",
+    "On 12 October the British army left Kabul and went back to India by way of Peshawar.",
+    "And in April 1843 Dost Mohammad Khan returned from India and became Amir of Kabul again."
+   ],
+   "shots": [
+    {
+     "search": "Shah Shuja Durrani",
+     "at": 1
+    },
+    {
+     "search": "George Pollock",
+     "at": 2
+    },
+    {
+     "search": "William Nott",
+     "at": 3
+    },
+    {
+     "search": "Kabul Expedition (1842)",
+     "at": 4
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Kandahar",
+        31.6,
+        65.7,
+        "Afghanistan"
+       ],
+       [
+        "Ghazni",
+        33.55,
+        68.42,
+        "Afghanistan"
+       ],
+       [
+        "Kabul",
+        34.53,
+        69.17,
+        "Afghanistan"
+       ],
+       [
+        "Jalalabad",
+        34.43,
+        70.45,
+        "Afghanistan"
+       ],
+       [
+        "Peshawar",
+        34.01,
+        71.58,
+        "Pakistan"
+       ]
+      ],
+      "title": "The Army of Retribution, 1842",
+      "routes": "none"
+     },
+     "at": 5
+    },
+    {
+     "search": "Kabul",
+     "at": 6
+    },
+    {
+     "search": "Dost Mohammad Khan",
+     "at": 7
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "The return",
+    "ur": "انتقام کی مہم"
+   },
+   "feel": "سنجیدہ اور متوازن آواز۔ کابل کے بازار والے جملوں میں افسوس کا لہجہ۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "شجاع"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "انتقامی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پولاک"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "قیدی"
+    },
+    {
+     "m": [
+      "stress",
+      "pause"
+     ],
+     "w": "بازار"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "پشاور"
+    },
+    {
+     "m": [
+      "warm",
+      "slow"
+     ],
+     "w": "دوبارہ"
+    }
+   ],
+   "chapter": {
+    "n": 6,
+    "ur": "انتقامی فوج",
+    "en": "The Army of Retribution"
+   }
+  },
+  {
+   "text_on_screen": "What did it mean?",
+   "narration_ur": "اس جنگ کا آخر میں نتیجہ کیا نکلا؟ انگریزوں نے ایک وفادار بادشاہ بٹھانے کی کوشش کی، اور آخر میں وہی دوست محمد کابل میں لوٹ آیا جسے انہوں نے ہٹایا تھا۔ افغان اسے اپنی آزادی کی جنگ کہتے ہیں، اور انگریز اسے ایک مہنگی غلطی کہتے ہیں۔ اس جنگ کے بعد بھی کابل کا مسئلہ ختم نہیں ہوا، اور انگریز بعد میں دو اور جنگیں لڑنے آئے۔ ہمارے علاقے کے لیے اس کا ایک نتیجہ یہ نکلا کہ بولان، کوئٹہ اور خیبر کے راستے انگریزوں کی فوجی منصوبہ بندی کا مرکز بن گئے۔ اور کچھ مؤرخ کہتے ہیں کہ اس شکست نے برطانوی سلطنت کی ساکھ کو بہت نقصان پہنچایا۔ مگر یہ بھی سچ ہے کہ انگریز چند برسوں میں دوبارہ سندھ اور پنجاب پر قابض ہو گئے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "So what was the result of this war in the end?",
+    "The British tried to seat a loyal king, and in the end the same Dost Mohammad returned to Kabul whom they had removed.",
+    "Afghans call it their war of independence, and the British call it an expensive mistake.",
+    "Even after this war the question of Kabul did not end, and the British later came to fight two more wars.",
+    "For our region one result was that the Bolan, Quetta and Khyber routes became central to British military planning.",
+    "And some historians say this defeat badly hurt the reputation of the British Empire.",
+    "But it is also true that within a few years the British took Sindh and Punjab."
+   ],
+   "shots": [
+    {
+     "search": "First Anglo-Afghan War",
+     "at": 1
+    },
+    {
+     "search": "Great Game",
+     "at": 2
+    },
+    {
+     "search": "Dost Mohammad Khan",
+     "at": 3
+    },
+    {
+     "search": "Quetta",
+     "at": 4
+    },
+    {
+     "search": "Khyber Pass",
+     "at": 5
+    },
+    {
+     "search": "Kabul",
+     "at": 6
+    },
+    {
+     "search": "East India Company",
+     "at": 7
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "What it left behind",
+    "ur": "اس جنگ کا نتیجہ"
+   },
+   "feel": "سوچنے والی اور متوازن آواز۔ دونوں نقطۂ نظر بتاتے وقت برابر لہجہ رکھیں۔",
+   "delivery": [
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "نتیجہ"
+    },
+    {
+     "m": [
+      "stress",
+      "slow"
+     ],
+     "w": "وفادار"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "آزادی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "مسئلہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بولان"
+    },
+    {
+     "m": [
+      "soft",
+      "slow"
+     ],
+     "w": "ساکھ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "سندھ"
+    }
+   ],
+   "chapter": {
+    "n": 7,
+    "ur": "اس کا نتیجہ",
+    "en": "The Result"
+   }
+  },
+  {
+   "text_on_screen": "Invader or defender?",
+   "narration_ur": "تو اس جنگ کو ہمیں کیسے یاد رکھنا چاہیے؟ انگریز مصنفین اسے ایک تباہ کن غلط فیصلے کی کہانی کہتے ہیں۔ افغان اور بلوچ روایت اسے اپنی سرزمین کے دفاع کی کہانی کہتی ہے، جس میں اکبر خان اور مہراب خان جیسے نام ہیں۔ آج کا خلاصہ: انگریزوں نے روس کے ڈر سے شاہ شجاع کو بٹھانے کے لیے کابل پر قبضہ کیا۔ قبضہ دو سال سے کچھ زیادہ چلا، پھر بغاوت ہوئی اور واپسی کی راہ میں پوری فوج برف میں ختم ہو گئی۔ آپ کے خیال میں اس کا سب سے بڑا سبق کیا ہے؟ کمنٹ میں احترام کے ساتھ لکھیں، اور کسی قوم یا مذہب کی توہین سے بچیں۔ اگلی ویڈیو میں دیکھیں گے کہ اسلامی تاریخ کے عظیم سپہ سالار خالد بن ولید کی زندگی کیسی تھی۔ ویڈیو پسند آئی ہو تو چینل کو سبسکرائب کریں، بیل کا نشان دبائیں، اور اگلی ویڈیو تک خدا حافظ۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "So how should we remember this war?",
+    "British authors call it a story of a disastrous wrong decision.",
+    "Afghan and Baloch tradition tells it as a story of defending their land, with names like Akbar Khan and Mehrab Khan.",
+    "Today's summary: out of fear of Russia the British took Kabul to seat Shah Shuja.",
+    "The occupation lasted a little over two years, then came an uprising and on the way back the army was finished in the snow.",
+    "In your view, what is its biggest lesson?",
+    "Write in the comments respectfully, and avoid insulting any people or religion.",
+    "In the next video we will see what the life of Khalid bin Walid, a great commander of Islamic history, was like.",
+    "If you liked the video, subscribe to the channel, press the bell, and goodbye until the next video."
+   ],
+   "shots": [
+    {
+     "card": {
+      "ur": "دو نقطۂ نظر",
+      "en": "Two views"
+     },
+     "at": 1
+    },
+    {
+     "search": "Dost Mohammad Khan",
+     "at": 2
+    },
+    {
+     "search": "Wazir Akbar Khan",
+     "at": 3
+    },
+    {
+     "search": "Mehrab Khan",
+     "at": 4
+    },
+    {
+     "search": "Kabul",
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "آپ کی رائے؟",
+      "en": "What do you think?"
+     },
+     "at": 6
+    },
+    {
+     "search": "Khalid ibn al-Walid Mosque",
+     "at": 8
+    },
+    {
+     "card": {
+      "ur": "سبسکرائب کریں",
+      "en": "Subscribe"
+     },
+     "at": 9
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Two views",
+    "ur": "دو نقطۂ نظر"
+   },
+   "feel": "دوستانہ اور نرم آواز۔ سوال سننے والے سے براہِ راست پوچھیں۔ آخر میں گرم جوشی سے خدا حافظ۔",
+   "delivery": [
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "جنگ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "تباہ"
+    },
+    {
+     "m": [
+      "stress",
+      "slow"
+     ],
+     "w": "دفاع"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "خلاصہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "بغاوت"
+    },
+    {
+     "m": [
+      "rise",
+      "pause"
+     ],
+     "w": "سبق"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "احترام"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "خالد"
+    },
+    {
+     "m": [
+      "warm",
+      "slow"
+     ],
+     "w": "سبسکرائب"
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "title": "The One Man Who Reached Jalalabad #Shorts",
+   "scenes": [
+    {
+     "image": "01a",
+     "text_on_screen": "Jalalabad, 13 January 1842",
+     "narration_ur": "تیرہ جنوری اٹھارہ سو بیالیس کو جلال آباد کے قلعے سے انگریزوں نے ایک اکیلے گھڑ سوار کو آتے دیکھا۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "01b",
+     "text_on_screen": "Dr William Brydon",
+     "narration_ur": "وہ زخمی ڈاکٹر ولیم برائیڈن تھا۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "01c",
+     "text_on_screen": "About 16,000 left Kabul",
+     "narration_ur": "وہ کابل سے نکلنے والے لگ بھگ سولہ ہزار لوگوں کے قافلے میں سے پہنچنے والا واحد انگریز تھا۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "13a",
+     "text_on_screen": "Gandamak",
+     "narration_ur": "باقی لوگ گندمک کی پہاڑی پر مارے گئے یا قید ہو گئے۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "13e",
+     "text_on_screen": "Jalalabad held for five months",
+     "narration_ur": "جلال آباد کا قلعہ پانچ مہینے گھرا رہنے کے بعد بھی نہیں گرا۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "13f",
+     "text_on_screen": "Not the only survivor",
+     "narration_ur": "اور سچ یہ ہے کہ کئی ہندوستانی سپاہی اور عام لوگ بھی بچ نکلے۔ مکمل کہانی ویڈیو میں دیکھیں۔",
+     "narration_roman": ""
+    }
+   ]
+  },
+  {
+   "title": "Mehrab Khan and the Fall of Kalat, 1839 #Shorts",
+   "scenes": [
+    {
+     "image": "06c",
+     "text_on_screen": "The Bolan Pass, 1839",
+     "narration_ur": "اٹھارہ سو انتالیس میں انگریز فوج درہ بولان سے گزر کر افغانستان گئی۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "06d",
+     "text_on_screen": "Quetta, March 1839",
+     "narration_ur": "مارچ کے آخر میں فوج کوئٹہ پہنچی۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "08b",
+     "text_on_screen": "Mir Mehrab Khan",
+     "narration_ur": "یہ علاقہ کلات کے خان میر مہراب خان کی ریاست میں تھا۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "08a",
+     "text_on_screen": "Kalat, 13 November 1839",
+     "narration_ur": "تیرہ نومبر اٹھارہ سو انتالیس کو انگریزوں نے کلات کا قلعہ فتح کیا، اور مہراب خان مارے گئے۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "08c",
+     "text_on_screen": "His son retook Kalat",
+     "narration_ur": "بعد میں ان کے بیٹے نصیر خان نے کلات واپس لے لیا۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "08f",
+     "text_on_screen": "A hero in Baloch memory",
+     "narration_ur": "بلوچ روایت میں مہراب خان کو شہید اور ہیرو کے طور پر یاد کیا جاتا ہے۔ مکمل کہانی ویڈیو میں دیکھیں۔",
+     "narration_roman": ""
+    }
+   ]
+  },
+  {
+   "title": "A Russian in Kabul: Why Britain Invaded #Shorts",
+   "scenes": [
+    {
+     "image": "04b",
+     "text_on_screen": "Alexander Burnes, 1837",
+     "narration_ur": "اٹھارہ سو سینتیس میں انگریزوں نے الیگزینڈر برنز کو کابل بھیجا۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "04a",
+     "text_on_screen": "Amir Dost Mohammad Khan",
+     "narration_ur": "امیر دوست محمد خان پشاور واپس چاہتا تھا، جو سکھوں کے قبضے میں تھا۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "04d",
+     "text_on_screen": "A friend of the British",
+     "narration_ur": "مگر رنجیت سنگھ انگریزوں کا دوست تھا، اس لیے برنز کوئی وعدہ نہیں کر سکا۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "04e",
+     "text_on_screen": "Vitkevich, December 1837",
+     "narration_ur": "دسمبر میں ایک روسی ایلچی ویٹکیوچ کابل پہنچ گیا۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "04g",
+     "text_on_screen": "Lord Auckland",
+     "narration_ur": "انگریزوں کے لیے یہی کافی تھا، اور انہوں نے دوست محمد کو ہٹانے کا فیصلہ کیا۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "04b",
+     "text_on_screen": "Burnes disagreed",
+     "narration_ur": "حیران کن بات یہ ہے کہ برنز خود دوست محمد کے حق میں تھا۔ مکمل کہانی ویڈیو میں دیکھیں۔",
+     "narration_roman": ""
+    }
+   ]
+  }
+ ]
+}
