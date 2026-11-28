@@ -19,3 +19,4 @@ factory/schedule_state.json
 factory/client_secret*.json
 factory/yt_token.json
 **/meta_done.json
+Phone recordings/
