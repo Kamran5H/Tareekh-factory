@@ -25,28 +25,63 @@ def parts(d):
     return out
 
 
+PAGE = r"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>__EP__ phone recorder</title><style>
+body{background:#14110d;color:#f3e6c8;font:16px sans-serif;margin:0;padding:10px 10px 90px}
+h1{color:#e8c15a;font-size:18px;margin:6px 0}.tabs{display:flex;gap:6px;position:sticky;top:0;background:#14110d;padding:6px 0;z-index:5;flex-wrap:wrap}
+.tabs button{flex:1;min-width:70px;padding:10px 4px;border-radius:8px;border:1px solid #3b3124;background:#2c241a;color:#f3e6c8;font-size:15px}
+.tabs button.on{border-color:#e8c15a;background:#3a2f1f}.sc{background:#211b14;border:2px solid #3b3124;border-radius:12px;padding:12px;margin:12px 0}
+.sc.rec{border-color:#d9482f}.sc.ok{border-color:#3d7a41}.n{font-weight:bold;color:#6fbf73}.feel{font-size:14px;color:#a8997a;direction:rtl;margin:4px 0}
+.ur{direction:rtl;text-align:right;font:26px/2.3 'Noto Nastaliq Urdu','Jameel Noori Nastaleeq','Noto Naskh Arabic',serif;margin:6px 0}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.bar button,.bar label{padding:14px 18px;border-radius:10px;border:0;font-size:18px;font-weight:bold}
+.r{background:#d9482f;color:#fff;flex:2}.r.stop{background:#fff;color:#d9482f}.p,.d{background:#2c241a;color:#f3e6c8;border:1px solid #3b3124!important;flex:1}
+.alt{font-size:13px;color:#a8997a;margin-top:8px}.alt label{padding:6px 10px!important;font-size:13px!important;background:#2c241a;border:1px solid #3b3124;border-radius:8px;color:#f3e6c8}
+.msg{background:#2c241a;padding:10px;border-radius:8px;font-size:14px;margin:8px 0}.foot{position:fixed;left:0;right:0;bottom:0;background:#211b14;padding:10px;border-top:1px solid #3b3124;display:flex;gap:8px}
+.foot button{flex:1;padding:14px;border-radius:10px;border:0;background:#e8c15a;color:#14110d;font-size:16px;font-weight:bold}</style></head><body>
+<h1>__TITLE__</h1><div class="msg">Tap <b>Record</b>, read the box, tap <b>Stop</b>. Each take is saved to your Downloads automatically (name like __EP___long_01). Quiet room, phone 15 cm away. Not happy? Tap Record again.</div>
+<div class="tabs" id="tabs"></div><div id="list"></div>
+<div class="foot"><button onclick="saveAll()">Save all takes again</button></div>
+<script>
+const EP="__EP__",PARTS=__DATA__;let cur=0,stream=null,mr=null,chunks=[],recKey=null,takes={},db=null;
+const $=i=>document.getElementById(i);
+function idb(){return new Promise(r=>{try{const q=indexedDB.open("rec_"+EP,1);q.onupgradeneeded=()=>q.result.createObjectStore("t");q.onsuccess=()=>{db=q.result;r()};q.onerror=()=>r()}catch(e){r()}})}
+function put(k,b){try{db.transaction("t","readwrite").objectStore("t").put(b,k)}catch(e){}}
+function loadAll(){return new Promise(r=>{if(!db)return r();const q=db.transaction("t").objectStore("t").openCursor();q.onsuccess=()=>{const c=q.result;if(c){takes[c.key]=c.value;c.continue()}else r()};q.onerror=()=>r()})}
+function ext(b){const t=(b.type||"").toLowerCase();return t.includes("webm")?"webm":t.includes("mp4")||t.includes("m4a")||t.includes("aac")?"m4a":t.includes("ogg")?"ogg":t.includes("wav")?"wav":t.includes("mpeg")?"mp3":"m4a"}
+function fname(pid,n,b){return EP+"_"+pid+"_"+String(n).padStart(2,"0")+"."+ext(b)}
+function dl(pid,n,b){const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=fname(pid,n,b);document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000)}
+function saveAll(){const ks=Object.keys(takes);let i=0;(function nx(){if(i>=ks.length)return;const[k,n]=ks[i++].split("|");dl(k,+n,takes[ks[i-1]]);setTimeout(nx,900)})()}
+function draw(){
+ $("tabs").innerHTML=PARTS.map((p,i)=>{const done=p.scenes.filter((_,j)=>takes[p.id+"|"+(j+1)]).length;return `<button class="${i==cur?'on':''}" onclick="cur=${i};draw()">${p.short}<br><small>${done}/${p.scenes.length}</small></button>`}).join("");
+ const p=PARTS[cur];$("list").innerHTML=p.scenes.map((s,j)=>{const n=j+1,k=p.id+"|"+n,has=takes[k],rec=recKey==k;
+ return `<div class="sc ${rec?'rec':has?'ok':''}" id="c${n}"><div class="n">${p.name} - Box ${n} of ${p.scenes.length} ${has?'✓ recorded':''}</div>${s.feel?`<div class="feel">${s.feel}</div>`:''}<div class="ur">${s.ur}</div>
+ <div class="bar"><button class="r ${rec?'stop':''}" onclick="tog('${p.id}',${n})">${rec?'■ Stop':has?'● Record again':'● Record'}</button>${has&&!rec?`<button class="p" onclick="play('${k}')">▶ Play</button>`:''}</div>
+ <div class="alt">Mic not working? <label>use phone recorder app<input type="file" accept="audio/*" capture hidden onchange="pick('${p.id}',${n},this)"></label></div></div>`}).join("")}
+async function tog(pid,n){const k=pid+"|"+n;
+ if(recKey==k){mr.stop();return}
+ if(recKey)return;
+ try{if(!stream)stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:true,channelCount:1}})}catch(e){alert("Microphone not allowed here. Use the small 'use phone recorder app' button under the box instead.");return}
+ chunks=[];const types=["audio/mp4","audio/webm;codecs=opus","audio/webm"];const t=types.find(x=>window.MediaRecorder&&MediaRecorder.isTypeSupported(x));
+ mr=new MediaRecorder(stream,t?{mimeType:t}:{});recKey=k;
+ mr.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};
+ mr.onstop=()=>{const b=new Blob(chunks,{type:mr.mimeType||t||"audio/webm"});takes[k]=b;put(k,b);dl(pid,n,b);recKey=null;draw();const nx=$("c"+(n+1));if(nx)nx.scrollIntoView({behavior:"smooth",block:"start"})};
+ mr.start();try{navigator.wakeLock&&navigator.wakeLock.request("screen")}catch(e){}draw();$("c"+n).scrollIntoView({block:"start"})}
+function play(k){new Audio(URL.createObjectURL(takes[k])).play()}
+function pick(pid,n,el){const f=el.files[0];if(!f)return;const k=pid+"|"+n;takes[k]=f;put(k,f);dl(pid,n,f);draw()}
+idb().then(loadAll).then(draw);
+</script></body></html>"""
+
+
 def script(ep):
     d = load(ep)
-    h = ['<!DOCTYPE html><html lang="ur"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
-         f"<title>{ep} phone script</title><style>body{{background:#14110d;color:#f3e6c8;font-family:'Noto Nastaliq Urdu','Jameel Noori Nastaleeq',serif;margin:0;padding:14px}}",
-         "h1{color:#e8c15a;font-size:20px;font-family:sans-serif}h2{color:#e8c15a;font-family:sans-serif;font-size:18px;border-top:2px solid #e8c15a;padding-top:14px;margin-top:34px}",
-         ".sc{background:#211b14;border:1px solid #3b3124;border-radius:10px;padding:12px 14px;margin:14px 0}.n{font:bold 15px sans-serif;color:#6fbf73}",
-         ".feel{font:14px sans-serif;color:#a8997a;margin:4px 0 8px;direction:rtl}.ur{direction:rtl;text-align:right;font-size:26px;line-height:2.3}",
-         ".tip{font:15px/1.5 sans-serif;color:#f3e6c8;background:#2c241a;padding:10px;border-radius:8px}</style></head><body>",
-         f"<h1>{html.escape(d.get('title', ep))}</h1>",
-         '<div class="tip">Record each box below as its OWN voice memo, in order (Box 1, Box 2 ...). Quiet room, phone 15 cm from mouth, short pause before and after. '
-         "If you make a mistake, just record that box again and delete the bad one.</div>"]
-    for pid, name, scenes in parts(d):
-        h.append(f"<h2>{html.escape(name)} - {len(scenes)} voice memos</h2>")
-        for i, s in enumerate(scenes, 1):
-            h.append(f'<div class="sc"><div class="n">{pid.upper()} - Box {i:02d} of {len(scenes)}</div>')
-            if s.get("feel"): h.append(f'<div class="feel">{html.escape(s["feel"])}</div>')
-            h.append(f'<div class="ur">{html.escape(s.get("narration_ur", ""))}</div></div>')
-    h.append("</body></html>")
+    data = [{"id": pid, "short": ("Long" if pid == "long" else pid.replace("short", "Short ")), "name": name.split(":")[0],
+             "scenes": [{"ur": html.escape(s.get("narration_ur", "")), "feel": html.escape(s.get("feel", ""))} for s in scenes]}
+            for pid, name, scenes in parts(d)]
+    page = PAGE.replace("__EP__", ep).replace("__TITLE__", html.escape(d.get("title", ep))).replace("__DATA__", json.dumps(data, ensure_ascii=False))
     PH.mkdir(exist_ok=True)
     out = PH / f"{ep}_script.html"
-    out.write_text("\n".join(h), encoding="utf-8")
-    print("Script page:", out)
+    out.write_text(page, encoding="utf-8")
+    print("Phone recorder page:", out)
 
 
 def natural(p):
@@ -59,6 +94,13 @@ def import_ep(ep):
     for pid, name, scenes in parts(d):
         folder = PH / ep / pid
         files = [f for f in folder.glob("*") if f.suffix.lower() in AUDIO] if folder.exists() else []
+        flat = {}
+        for f in (PH / ep).glob("*"):
+            m = re.search(rf"_{pid}_(\d+)(?: \(\d+\))?$", f.stem)
+            if f.is_file() and f.suffix.lower() in AUDIO and m:
+                k = int(m.group(1))
+                if k not in flat or f.stat().st_mtime > flat[k].stat().st_mtime: flat[k] = f
+        if flat: files = [flat[k] for k in sorted(flat)]
         if not files:
             continue
         digits = all(re.search(r"\d", f.stem) for f in files)
