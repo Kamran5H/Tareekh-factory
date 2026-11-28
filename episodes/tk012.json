@@ -1,0 +1,2031 @@
+{
+ "id": "tk012",
+ "format": 2,
+ "title": "The Second Anglo-Afghan War – दूसरी एंग्लो-अफ़ग़ान जंग – دوسری اینگلو افغان جنگ",
+ "thumb_text": "Second Anglo-Afghan War",
+ "thumb_ur": "دوسری اینگلو افغان جنگ",
+ "thumb_sub": "Gandamak · Maiwand · Kabul to Kandahar",
+ "scenes": [
+  {
+   "text_on_screen": "Kabul, 3 September 1879",
+   "narration_ur": "تین ستمبر اٹھارہ سو اناسی کی صبح کابل میں برطانیہ کے نمائندے سر لوئی کیوگناری اپنی رہائش گاہ میں تھے۔ انہیں کابل پہنچے ہوئے صرف چالیس دن سے کچھ زیادہ ہوئے تھے۔ ان کے ساتھ ایک معاون، ایک ڈاکٹر، اور پچھتر سپاہیوں کا دستہ تھا۔ اس دن افغان فوج کے سپاہی اپنی تنخواہ مانگنے آئے، جھگڑا ہوا، اور تھوڑی دیر میں بڑا حملہ شروع ہو گیا۔ شام تک رہائش گاہ جل چکی تھی، اور اس کے اندر تقریباً سب لوگ مارے جا چکے تھے۔ یہ اس معاہدے کے صرف چند مہینے بعد ہوا جس نے برطانیہ کو کابل میں اپنا نمائندہ دیا تھا۔ آج ہم دیکھیں گے کہ یہ جنگ کیوں ہوئی، میوند میں کیا ہوا، اور اس جنگ کا کوئٹہ سے کیا تعلق ہے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "On the morning of 3 September 1879, Britain's envoy Sir Louis Cavagnari was in his residence in Kabul.",
+    "He had been in Kabul for only a little over forty days.",
+    "With him were an assistant, a doctor, and an escort of seventy-five soldiers.",
+    "That day Afghan soldiers came to demand their pay, a quarrel broke out, and soon a large assault began.",
+    "By evening the residence had burned, and almost everyone inside was dead.",
+    "This came only a few months after the treaty that had given Britain an envoy in Kabul.",
+    "Today we see why this war happened, what happened at Maiwand, and what this war has to do with Quetta."
+   ],
+   "shots": [
+    {
+     "search": "Bala Hissar, Kabul",
+     "at": 1
+    },
+    {
+     "search": "Pierre Louis Napoleon Cavagnari",
+     "at": 2
+    },
+    {
+     "search": "Second Anglo-Afghan War",
+     "at": 3
+    },
+    {
+     "card": {
+      "ur": "تنخواہ کا مطالبہ",
+      "en": "A demand for pay"
+     },
+     "at": 4
+    },
+    {
+     "search": "Siege of the British Residency in Kabul",
+     "at": 5
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Kabul",
+        34.53,
+        69.17,
+        "Afghanistan"
+       ],
+       [
+        "Kandahar",
+        31.61,
+        65.71,
+        "Afghanistan"
+       ],
+       [
+        "Quetta",
+        30.18,
+        67.0,
+        "Pakistan"
+       ]
+      ],
+      "title": "Kabul, Kandahar and Quetta",
+      "routes": "none"
+     },
+     "at": 6
+    },
+    {
+     "search": "Battle of Maiwand",
+     "at": 7
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Kabul, 1879",
+    "ur": "کابل، ۱۸۷۹"
+   },
+   "sfx": "hit",
+   "feel": "دھیمی اور سنجیدہ آواز۔ پہلے جملے سے منظر بنائیں۔ آخری سوال والے جملے پر تجسس رکھیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "نمائندے"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "صرف"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "پچھتر"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تنخواہ"
+    },
+    {
+     "m": [
+      "slow",
+      "pause"
+     ],
+     "w": "جل"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "معاہدے"
+    },
+    {
+     "m": [
+      "warm",
+      "rise"
+     ],
+     "w": "کوئٹہ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The Great Game",
+   "narration_ur": "انیسویں صدی میں برطانیہ ہندوستان پر حکومت کرتا تھا، اور روس وسطی ایشیا میں آگے بڑھ رہا تھا۔ ان دونوں بڑی طاقتوں کے درمیان افغانستان تھا، اور اس مقابلے کو گریٹ گیم کہا جاتا ہے۔ پہلی اینگلو افغان جنگ میں برطانوی فوج اٹھارہ سو بیالیس میں کابل سے نکلتے ہوئے تباہ ہو گئی تھی۔ اس کے بعد کئی سال برطانیہ نے افغانستان کے اندر براہ راست دخل دینے سے پرہیز کیا۔ امیر شیر علی خان، دوست محمد خان کے بیٹے، اٹھارہ سو انہتر میں ہندوستان کے وائسرائے لارڈ میو سے ملے۔ وہ باقاعدہ معاہدہ اور اپنے منتخب وارث کی حمایت کی ضمانت چاہتے تھے، مگر برطانیہ نے اتنا وعدہ نہیں کیا۔ ادھر روس تاشقند اور سمرقند تک پہنچ چکا تھا، اور برطانیہ کو ہندوستان کی سرحد کی فکر تھی۔ پھر لارڈ لٹن وائسرائے بنے، جو کابل میں اپنا ایک مستقل برطانوی نمائندہ رکھنا چاہتے تھے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In the nineteenth century Britain ruled India, and Russia was advancing in Central Asia.",
+    "Between these two great powers lay Afghanistan, and this rivalry is called the Great Game.",
+    "In the First Anglo-Afghan War the British army was destroyed in 1842 as it left Kabul.",
+    "For many years afterwards Britain avoided direct interference inside Afghanistan.",
+    "Amir Sher Ali Khan, a son of Dost Mohammad Khan, met the Viceroy of India, Lord Mayo, in 1869.",
+    "He wanted a formal treaty and a guarantee for his chosen heir, but Britain did not promise that much.",
+    "Meanwhile Russia had reached Tashkent and Samarkand, and Britain was worried about the border of India.",
+    "Then Lord Lytton became Viceroy, who wanted a permanent British representative in Kabul."
+   ],
+   "shots": [
+    {
+     "search": "Great Game",
+     "at": 1
+    },
+    {
+     "search": "First Anglo-Afghan War",
+     "at": 2
+    },
+    {
+     "search": "Dost Mohammad Khan",
+     "at": 3
+    },
+    {
+     "search": "Sher Ali Khan",
+     "at": 4
+    },
+    {
+     "search": "Tashkent",
+     "at": 5
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Tashkent",
+        41.3,
+        69.24,
+        "Uzbekistan"
+       ],
+       [
+        "Kabul",
+        34.53,
+        69.17,
+        "Afghanistan"
+       ],
+       [
+        "Peshawar",
+        34.01,
+        71.58,
+        "Pakistan"
+       ]
+      ],
+      "title": "Russia, Afghanistan and British India",
+      "routes": "none"
+     },
+     "at": 6
+    },
+    {
+     "search": "Robert Bulwer-Lytton, 1st Earl of Lytton",
+     "at": 7
+    },
+    {
+     "search": "British Raj",
+     "at": 8
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Britain, Russia, Afghanistan",
+    "ur": "برطانیہ، روس اور افغانستان"
+   },
+   "feel": "سادہ اور صاف آواز، جیسے استاد پس منظر سمجھا رہا ہو۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "حکومت"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "درمیان"
+    },
+    {
+     "m": [
+      "slow",
+      "pause"
+     ],
+     "w": "تباہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "پرہیز"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "وائسرائے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ضمانت"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تاشقند"
+    },
+    {
+     "m": [
+      "warm",
+      "rise"
+     ],
+     "w": "مستقل"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "A Russian mission",
+   "narration_ur": "اٹھارہ سو اٹھہتر میں برلن کی کانفرنس کے بعد یورپ میں روس اور برطانیہ کی کشیدگی کم ہوئی، تو روس نے وسطی ایشیا کی طرف توجہ کی۔ اسی گرمی میں ایک روسی وفد بغیر باقاعدہ دعوت کے کابل پہنچ گیا۔ یہ بائیس جولائی اٹھارہ سو اٹھہتر کا دن تھا۔ بتایا جاتا ہے کہ امیر شیر علی نے اسے روکنے کی کوشش کی تھی، مگر کامیاب نہ ہوئے۔ برطانیہ نے اگست میں مطالبہ کیا کہ اب ان کا اپنا مشن بھی کابل میں قبول کیا جائے۔ انہی دنوں امیر کے بیٹے اور وارث شہزادہ عبداللہ جان کا انتقال ہو گیا، اور دربار سوگ میں تھا۔ اکیس ستمبر کو برطانوی مشن خیبر کے راستے علی مسجد کے قلعے تک پہنچا، اور افغان کمانڈر نے اسے آگے جانے سے روک دیا۔ برطانیہ نے اسے اپنی توہین سمجھا، اور امیر سے معافی کا مطالبہ کیا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In 1878, after the Congress of Berlin eased the tension between Russia and Britain in Europe, Russia turned its attention to Central Asia.",
+    "In that same summer a Russian delegation reached Kabul without a formal invitation.",
+    "It was 22 July 1878.",
+    "It is said that Amir Sher Ali tried to stop it, but did not succeed.",
+    "In August Britain demanded that its own mission also be accepted in Kabul.",
+    "In those same days the Amir's son and heir, Prince Abdullah Jan, died, and the court was in mourning.",
+    "On 21 September the British mission reached the Ali Masjid fort in the Khyber Pass, and the Afghan commander stopped it from going further.",
+    "Britain took this as an insult, and demanded an apology from the Amir."
+   ],
+   "shots": [
+    {
+     "search": "Congress of Berlin",
+     "at": 1
+    },
+    {
+     "search": "Kabul",
+     "at": 2
+    },
+    {
+     "card": {
+      "ur": "بائیس جولائی ۱۸۷۸",
+      "en": "22 July 1878"
+     },
+     "at": 3
+    },
+    {
+     "search": "Sher Ali Khan",
+     "at": 4
+    },
+    {
+     "search": "British Raj",
+     "at": 5
+    },
+    {
+     "search": "Khyber Pass",
+     "at": 6
+    },
+    {
+     "search": "Ali Masjid",
+     "at": 7
+    },
+    {
+     "card": {
+      "ur": "معافی کا مطالبہ",
+      "en": "A demand for an apology"
+     },
+     "at": 8
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "The Russian mission",
+    "ur": "روسی وفد"
+   },
+   "feel": "آہستہ اور واضح۔ تاریخوں پر ٹھہر کر پڑھیں۔ آخری دو جملوں میں تناؤ بڑھائیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کشیدگی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "بغیر"
+    },
+    {
+     "m": [
+      "slow",
+      "pause"
+     ],
+     "w": "بائیس"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کامیاب"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "مطالبہ"
+    },
+    {
+     "m": [
+      "soft",
+      "slow"
+     ],
+     "w": "سوگ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "کمانڈر"
+    },
+    {
+     "m": [
+      "slow",
+      "pause"
+     ],
+     "w": "معافی"
+    }
+   ],
+   "chapter": {
+    "n": 1,
+    "ur": "روسی وفد اور برطانوی مشن",
+    "en": "The Russian and British Missions"
+   }
+  },
+  {
+   "text_on_screen": "Two views of one crisis",
+   "narration_ur": "اس بحران کو دو طرح سے دیکھا جاتا ہے۔ برطانوی نقطہ نظر یہ تھا کہ روس کابل میں آ چکا ہے، اور ہندوستان کی شمال مغربی سرحد خطرے میں ہے۔ برطانوی حکومت کہتی تھی کہ جو امیر روسی وفد قبول کرے، اسے برطانوی مشن بھی قبول کرنا چاہیے۔ افغان نقطہ نظر یہ تھا کہ افغانستان ایک آزاد ملک ہے، اور اسے اپنے مہمان خود چننے کا حق ہے۔ افغان یہ بھی یاد دلاتے تھے کہ برطانیہ نے پہلے ان کی ضمانت کی درخواست قبول نہیں کی تھی۔ شیر علی کا جواب انیس نومبر کو لکھا گیا، مگر وہ بہت دیر سے پہنچا، اور اس میں معافی نہیں تھی۔ برطانوی پارلیمنٹ میں بھی اس پالیسی پر سخت بحث ہوئی، اور کچھ ارکان نے جنگ کی مخالفت کی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "This crisis is seen in two ways.",
+    "The British view was that Russia had come to Kabul, and the north-west border of India was in danger.",
+    "The British government said that an Amir who accepts a Russian delegation should accept a British mission too.",
+    "The Afghan view was that Afghanistan is an independent country, and has the right to choose its own guests.",
+    "Afghans also pointed out that Britain had earlier not accepted their request for a guarantee.",
+    "Sher Ali's reply was written on 19 November, but it arrived too late, and contained no apology.",
+    "In the British Parliament too there was a sharp debate on this policy, and some members opposed the war."
+   ],
+   "shots": [
+    {
+     "card": {
+      "ur": "دو نقطہ نظر",
+      "en": "Two views"
+     },
+     "at": 1
+    },
+    {
+     "search": "Great Game",
+     "at": 2
+    },
+    {
+     "search": "Robert Bulwer-Lytton, 1st Earl of Lytton",
+     "at": 3
+    },
+    {
+     "search": "Sher Ali Khan",
+     "at": 4
+    },
+    {
+     "search": "Kabul",
+     "at": 5
+    },
+    {
+     "search": "Benjamin Disraeli",
+     "at": 6
+    },
+    {
+     "search": "Second Anglo-Afghan War",
+     "at": 7
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Two views",
+    "ur": "دو نقطہ نظر"
+   },
+   "feel": "متوازن اور پرسکون آواز۔ دونوں طرف کی بات برابر وزن سے پڑھیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow",
+      "pause"
+     ],
+     "w": "دو"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "شمال"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "قبول"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "آزاد"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ضمانت"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "جواب"
+    },
+    {
+     "m": [
+      "warm",
+      "slow"
+     ],
+     "w": "بحث"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The invasion, November 1878",
+   "narration_ur": "اکیس نومبر اٹھارہ سو اٹھہتر کو برطانوی فوج تین راستوں سے افغانستان میں داخل ہوئی۔ ایک اندازے کے مطابق ان کی تعداد تقریباً چالیس ہزار تھی، اور کچھ ذرائع پچاس ہزار کے قریب بتاتے ہیں۔ ایک ستون بولان کے راستے قندھار کی طرف بڑھا۔ دوسرے نے خیبر میں علی مسجد کا قلعہ لیا، اور جلال آباد کی طرف بڑھا۔ تیسرا ستون کرم کی وادی سے کابل کی طرف چلا، اور دو دسمبر کو پیوار کوتل پر افغان فوج کو شکست دی۔ شیر علی کو روس سے مدد کی امید تھی، مگر وہ مدد نہیں پہنچی۔ وہ کابل چھوڑ کر شمال کی طرف گئے، اور اکیس فروری اٹھارہ سو اناسی کو شمالی افغانستان میں انتقال کر گئے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "On 21 November 1878 the British army entered Afghanistan by three routes.",
+    "By one estimate their number was about forty thousand, and some sources give nearly fifty thousand.",
+    "One column advanced through the Bolan Pass toward Kandahar.",
+    "The second took the Ali Masjid fort in the Khyber and moved toward Jalalabad.",
+    "The third column went from the Kurram valley toward Kabul, and on 2 December defeated the Afghan army at Peiwar Kotal.",
+    "Sher Ali hoped for help from Russia, but that help did not come.",
+    "He left Kabul for the north, and died in northern Afghanistan on 21 February 1879."
+   ],
+   "shots": [
+    {
+     "search": "Second Anglo-Afghan War",
+     "at": 1
+    },
+    {
+     "search": "Bolan Pass",
+     "at": 2
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Quetta",
+        30.18,
+        67.0,
+        "Pakistan"
+       ],
+       [
+        "Kandahar",
+        31.61,
+        65.71,
+        "Afghanistan"
+       ],
+       [
+        "Peshawar",
+        34.01,
+        71.58,
+        "Pakistan"
+       ],
+       [
+        "Kabul",
+        34.53,
+        69.17,
+        "Afghanistan"
+       ]
+      ],
+      "title": "Two of the British routes, 1878",
+      "routes": [
+       [
+        0,
+        1
+       ],
+       [
+        2,
+        3
+       ]
+      ]
+     },
+     "at": 3
+    },
+    {
+     "search": "Ali Masjid",
+     "at": 4
+    },
+    {
+     "search": "Battle of Peiwar Kotal",
+     "at": 5
+    },
+    {
+     "search": "Sher Ali Khan",
+     "at": 6
+    },
+    {
+     "search": "Mazar-i-Sharif",
+     "at": 7
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Three columns",
+    "ur": "تین ستون"
+   },
+   "feel": "رفتار تیز کریں، جیسے فوج آگے بڑھ رہی ہو۔ آخری جملے میں آواز نیچے رکھیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "تین"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "اندازے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بولان"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "علی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پیوار"
+    },
+    {
+     "m": [
+      "soft",
+      "slow"
+     ],
+     "w": "مدد"
+    },
+    {
+     "m": [
+      "slow",
+      "pause"
+     ],
+     "w": "شمال"
+    }
+   ],
+   "chapter": {
+    "n": 2,
+    "ur": "حملہ اور شیر علی کا فرار",
+    "en": "The Invasion and Sher Ali's Flight"
+   }
+  },
+  {
+   "text_on_screen": "The Treaty of Gandamak",
+   "narration_ur": "شیر علی کی وفات کے بعد ان کے بیٹے محمد یعقوب خان امیر بنے۔ انہوں نے لڑائی جاری رکھنے کے بجائے صلح کی بات چیت شروع کی۔ چھبیس مئی اٹھارہ سو اناسی کو گندمک کے قریب برطانوی کیمپ میں معاہدہ گندمک پر دستخط ہوئے۔ اس کے تحت افغانستان کی خارجہ پالیسی برطانیہ کے مشورے کے تابع ہو گئی۔ کابل میں ایک برطانوی نمائندہ رہنے لگا، اور خیبر کا درہ برطانیہ کے اختیار میں گیا۔ کرم، پشین اور سبی کے علاقے بھی برطانوی انتظام میں چلے گئے۔ کئی مؤرخین اسے ان معاہدوں میں شمار کرتے ہیں جو کسی افغان حکمران نے سب سے زیادہ ذلت کے ساتھ مانے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "After Sher Ali's death his son Mohammad Yaqub Khan became Amir.",
+    "Instead of continuing the fight, he began peace talks.",
+    "On 26 May 1879, the Treaty of Gandamak was signed in a British camp near Gandamak.",
+    "Under it, Afghanistan's foreign policy became subject to British advice.",
+    "A British representative began to live in Kabul, and the Khyber Pass came under British control.",
+    "The areas of Kurram, Pishin and Sibi also passed under British administration.",
+    "Many historians count it among the treaties accepted by an Afghan ruler with the greatest humiliation."
+   ],
+   "shots": [
+    {
+     "search": "Mohammad Yaqub Khan",
+     "at": 1
+    },
+    {
+     "search": "Treaty of Gandamak",
+     "at": 2
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Gandamak",
+        34.3,
+        70.2,
+        "Afghanistan"
+       ],
+       [
+        "Kabul",
+        34.53,
+        69.17,
+        "Afghanistan"
+       ],
+       [
+        "Peshawar",
+        34.01,
+        71.58,
+        "Pakistan"
+       ]
+      ],
+      "title": "Gandamak, 26 May 1879",
+      "routes": "none"
+     },
+     "at": 3
+    },
+    {
+     "search": "Khyber Pass",
+     "at": 4
+    },
+    {
+     "search": "Pierre Louis Napoleon Cavagnari",
+     "at": 5
+    },
+    {
+     "search": "Kurram Valley",
+     "at": 6
+    },
+    {
+     "card": {
+      "ur": "ذلت آمیز معاہدہ؟",
+      "en": "A humiliating treaty?"
+     },
+     "at": 7
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Treaty of Gandamak",
+    "ur": "معاہدہ گندمک"
+   },
+   "feel": "سنجیدہ، ٹھہر ٹھہر کر۔ شرائط گنواتے وقت ہر نکتے پر ہلکا وقفہ دیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "وفات"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "صلح"
+    },
+    {
+     "m": [
+      "slow",
+      "pause"
+     ],
+     "w": "چھبیس"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "خارجہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "نمائندہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پشین"
+    },
+    {
+     "m": [
+      "warm",
+      "slow"
+     ],
+     "w": "ذلت"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The Residency, Kabul",
+   "narration_ur": "چوبیس جولائی کو سر لوئی کیوگناری کابل پہنچے۔ ان کے ساتھ ایک معاون، ایک ڈاکٹر، اور پچھتر سپاہیوں کا دستہ تھا، جس کی قیادت لیفٹیننٹ ہیملٹن کر رہے تھے۔ کابل میں بہت سے لوگ ان سے خوش نہیں تھے، کیونکہ وہ گندمک کے معاہدے کے مذاکرات کار تھے۔ اگست میں ہرات سے آنے والے افغان سپاہی تنخواہ نہ ملنے پر غصے میں تھے۔ تین ستمبر کو وہ دوبارہ اپنی تنخواہ مانگنے آئے۔ کیوگناری نے انکار کیا، جھگڑا ہوا، گولی چلی، اور تقریباً دو ہزار سپاہی رہائش گاہ پر ٹوٹ پڑے۔ لڑائی تقریباً آٹھ گھنٹے چلی، اور برطانوی دستے نے ہتھیار ڈالنے سے انکار کر دیا۔ شام تک رہائش گاہ جل چکی تھی، اور کیوگناری سمیت تقریباً سب لوگ مارے جا چکے تھے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "On 24 July Sir Louis Cavagnari arrived in Kabul.",
+    "With him were an assistant, a doctor, and an escort of seventy-five soldiers, led by Lieutenant Hamilton.",
+    "Many people in Kabul were not happy with him, because he had negotiated the Treaty of Gandamak.",
+    "In August the Afghan soldiers who came from Herat were angry about unpaid wages.",
+    "On 3 September they came again to demand their pay.",
+    "Cavagnari refused, a quarrel followed, a shot was fired, and about two thousand soldiers fell upon the residence.",
+    "The fight lasted about eight hours, and the British escort refused to surrender.",
+    "By evening the residence was burned, and almost everyone, including Cavagnari, was dead."
+   ],
+   "shots": [
+    {
+     "search": "Pierre Louis Napoleon Cavagnari",
+     "at": 1
+    },
+    {
+     "search": "Bala Hissar, Kabul",
+     "at": 2
+    },
+    {
+     "search": "Kabul",
+     "at": 3
+    },
+    {
+     "card": {
+      "ur": "تنخواہ نہ ملنے کا غصہ",
+      "en": "Anger over unpaid wages"
+     },
+     "at": 4
+    },
+    {
+     "search": "Siege of the British Residency in Kabul",
+     "at": 5
+    },
+    {
+     "search": "Second Anglo-Afghan War",
+     "at": 6
+    },
+    {
+     "search": "Bala Hissar, Kabul",
+     "at": 7
+    },
+    {
+     "search": "Siege of the British Residency in Kabul",
+     "at": 8
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "The Residency",
+    "ur": "کابل کی رہائش گاہ"
+   },
+   "sfx": "hit",
+   "feel": "تناؤ والی آواز۔ تاریخوں پر ٹھہریں۔ آخری دو جملوں میں بہت دھیمے ہو جائیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "چوبیس"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "دستہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مذاکرات"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تنخواہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "دوبارہ"
+    },
+    {
+     "m": [
+      "stress",
+      "pause"
+     ],
+     "w": "گولی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ہتھیار"
+    },
+    {
+     "m": [
+      "soft",
+      "slow",
+      "pause"
+     ],
+     "w": "تقریباً"
+    }
+   ],
+   "chapter": {
+    "n": 3,
+    "ur": "کابل کی رہائش گاہ",
+    "en": "The Residency in Kabul"
+   }
+  },
+  {
+   "text_on_screen": "Roberts enters Kabul",
+   "narration_ur": "اس خبر نے ہندوستان کی برطانوی حکومت کو ہلا دیا۔ جنرل فریڈرک رابرٹس کی قیادت میں ایک نئی فوج کابل کی طرف روانہ ہوئی۔ چھ اکتوبر اٹھارہ سو اناسی کو چاراسیاب کے مقام پر افغان فوج ہار گئی، اور رابرٹس اکتوبر میں کابل میں داخل ہو گئے۔ امیر یعقوب خان نے تخت چھوڑ دیا۔ رابرٹس نے ایک فوجی عدالت بنائی، جس نے تقریباً سو افغانوں کو سزائے موت دی۔ برطانیہ میں بھی اس سختی پر تنقید ہوئی، اور کچھ مؤرخین کہتے ہیں کہ یہ اٹھارہ سو اسی میں ڈزرائیلی کی حکومت کی شکست کا ایک سبب بنی۔ افغانوں کی نظر میں اب ایک غیر ملکی فوج ان کے دارالحکومت میں بیٹھی تھی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "This news shook the British government in India.",
+    "A new army under General Frederick Roberts set out toward Kabul.",
+    "On 6 October 1879 the Afghan army lost at Charasiab, and Roberts entered Kabul in October.",
+    "Amir Yaqub Khan gave up the throne.",
+    "Roberts set up a military court, which sentenced about a hundred Afghans to death.",
+    "In Britain too this harshness was criticised, and some historians say it was one cause of Disraeli's government losing in 1880.",
+    "In the eyes of the Afghans, a foreign army was now sitting in their capital."
+   ],
+   "shots": [
+    {
+     "search": "Second Anglo-Afghan War",
+     "at": 1
+    },
+    {
+     "search": "Frederick Roberts, 1st Earl Roberts",
+     "at": 2
+    },
+    {
+     "search": "Battle of Charasiab",
+     "at": 3
+    },
+    {
+     "search": "Mohammad Yaqub Khan",
+     "at": 4
+    },
+    {
+     "search": "Bala Hissar, Kabul",
+     "at": 5
+    },
+    {
+     "search": "Benjamin Disraeli",
+     "at": 6
+    },
+    {
+     "search": "Kabul",
+     "at": 7
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Roberts in Kabul",
+    "ur": "رابرٹس کابل میں"
+   },
+   "feel": "دھیمی اور ٹھوس آواز۔ سزاؤں والے جملے پر سنجیدہ رہیں، جذباتی نہ ہوں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ہلا"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "رابرٹس"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "چاراسیاب"
+    },
+    {
+     "m": [
+      "slow",
+      "pause"
+     ],
+     "w": "تخت"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "عدالت"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "تنقید"
+    },
+    {
+     "m": [
+      "warm",
+      "slow"
+     ],
+     "w": "غیر"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Sherpur, December 1879",
+   "narration_ur": "دسمبر اٹھارہ سو اناسی میں کابل کے ارد گرد افغان قبائل جمع ہونے لگے۔ ان کی قیادت محمد جان وردک کر رہے تھے۔ وہ یعقوب خان کو برطانیہ کا مہرہ سمجھتے تھے، اور انہوں نے موسیٰ جان کو امیر بنانے کی حمایت کی۔ رابرٹس کی تقریباً سات ہزار کی فوج شیرپور کی چھاؤنی میں گھری ہوئی تھی۔ ایک اندازے کے مطابق افغان لشکر تقریباً پچاس ہزار کا تھا۔ محاصرہ پندرہ سے تیئیس دسمبر تک رہا۔ تیئیس دسمبر کو آخری حملہ ناکام ہوا، اور لشکر بکھر گیا۔ ایک اندازے کے مطابق تقریباً تین ہزار افغان مارے گئے، جبکہ برطانوی نقصان بہت کم تھا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In December 1879 Afghan tribes began to gather around Kabul.",
+    "They were led by Mohammad Jan Wardak.",
+    "He saw Yaqub Khan as a pawn of Britain, and supported making Musa Jan the Amir.",
+    "Roberts's army of about seven thousand was surrounded in the Sherpur cantonment.",
+    "By one estimate the Afghan force was about fifty thousand.",
+    "The siege lasted from 15 to 23 December.",
+    "On 23 December the final assault failed, and the force scattered.",
+    "By one estimate about three thousand Afghans were killed, while British losses were very small."
+   ],
+   "shots": [
+    {
+     "search": "Kabul",
+     "at": 1
+    },
+    {
+     "search": "Siege of the Sherpur Cantonment",
+     "at": 2
+    },
+    {
+     "search": "Frederick Roberts, 1st Earl Roberts",
+     "at": 3
+    },
+    {
+     "card": {
+      "ur": "سات ہزار اور پچاس ہزار؟",
+      "en": "Seven thousand against fifty thousand?"
+     },
+     "at": 4
+    },
+    {
+     "search": "Siege of the Sherpur Cantonment",
+     "at": 5
+    },
+    {
+     "search": "Second Anglo-Afghan War",
+     "at": 6
+    },
+    {
+     "search": "Bala Hissar, Kabul",
+     "at": 7
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "The siege of Sherpur",
+    "ur": "شیرپور کا محاصرہ"
+   },
+   "sfx": "hit",
+   "feel": "آواز میں رفتار اور بھاری پن۔ تعداد والے جملوں پر وزن رکھیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "قبائل"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "وردک"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مہرہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "چھاؤنی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "پچاس"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "محاصرہ"
+    },
+    {
+     "m": [
+      "stress",
+      "pause"
+     ],
+     "w": "ناکام"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "تین"
+    }
+   ],
+   "chapter": {
+    "n": 4,
+    "ur": "شیرپور کا محاصرہ",
+    "en": "The Siege of Sherpur"
+   }
+  },
+  {
+   "text_on_screen": "A new Amir",
+   "narration_ur": "اٹھارہ سو اسی کی بہار تک برطانیہ جنگ سے نکلنا چاہتا تھا، مگر پہلے اسے کابل میں ایک مضبوط افغان حکمران چاہیے تھا۔ انیس اپریل کو احمد خیل کے مقام پر جنرل سٹیورٹ نے غزنی کے قریب ہزاروں افغان قبائلیوں کو شکست دی۔ اسی دوران عبدالرحمٰن خان، شیر علی کے بھتیجے، شمال سے افغانستان میں داخل ہوئے۔ وہ برسوں سے وسطی ایشیا میں جلاوطن تھے، اور روس نے انہیں واپس جانے دیا۔ جولائی میں چاریکار پہنچ کر انہوں نے جرگہ بلایا، اور برطانیہ نے انہیں امیر تسلیم کر لیا۔ انہوں نے گندمک کا معاہدہ اس شرط پر مانا کہ کابل میں برطانوی نمائندہ نہیں رہے گا۔ مگر اسی وقت ہرات سے ایک اور شہزادہ قندھار کی طرف بڑھ رہا تھا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "By the spring of 1880 Britain wanted to leave the war, but first it needed a strong Afghan ruler in Kabul.",
+    "On 19 April General Stewart defeated thousands of Afghan tribesmen near Ghazni, at Ahmed Khel.",
+    "In the same period Abdur Rahman Khan, a nephew of Sher Ali, entered Afghanistan from the north.",
+    "He had been in exile in Central Asia for years, and Russia let him go back.",
+    "In July he reached Charikar and called a jirga, and Britain recognised him as Amir.",
+    "He accepted the Treaty of Gandamak on the condition that no British representative would stay in Kabul.",
+    "But at that very time another prince was advancing from Herat toward Kandahar."
+   ],
+   "shots": [
+    {
+     "search": "Battle of Ahmed Khel",
+     "at": 1
+    },
+    {
+     "search": "Ghazni",
+     "at": 2
+    },
+    {
+     "search": "Abdur Rahman Khan",
+     "at": 3
+    },
+    {
+     "search": "Amu Darya",
+     "at": 4
+    },
+    {
+     "search": "Charikar",
+     "at": 5
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Mazar-i-Sharif",
+        36.71,
+        67.11,
+        "Afghanistan"
+       ],
+       [
+        "Kabul",
+        34.53,
+        69.17,
+        "Afghanistan"
+       ],
+       [
+        "Ghazni",
+        33.55,
+        68.42,
+        "Afghanistan"
+       ]
+      ],
+      "title": "Stewart and Abdur Rahman, 1880",
+      "routes": "none"
+     },
+     "at": 6
+    },
+    {
+     "search": "Herat",
+     "at": 7
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Abdur Rahman Khan",
+    "ur": "عبدالرحمٰن خان"
+   },
+   "feel": "پرسکون اور سمجھانے والی آواز۔ نام آہستہ پڑھیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مضبوط"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "احمد"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بھتیجے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "جلاوطن"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "جرگہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "شرط"
+    },
+    {
+     "m": [
+      "warm",
+      "rise"
+     ],
+     "w": "شہزادہ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Ayub Khan marches",
+   "narration_ur": "یہ شہزادہ ایوب خان تھے، شیر علی کے بیٹے، جو ہرات کے گورنر رہ چکے تھے۔ جون اٹھارہ سو اسی میں وہ ہرات سے قندھار کی طرف روانہ ہوئے۔ ان کے ساتھ تقریباً پچیس ہزار سپاہی اور قبائلی تھے، اور کچھ جدید توپیں بھی، مگر مؤرخین کے اندازے مختلف ہیں۔ قندھار سے بریگیڈیئر جارج بیروز کو انہیں روکنے کے لیے بھیجا گیا۔ بیروز کے پاس تقریباً ڈھائی ہزار سپاہی اور بارہ توپیں تھیں۔ ستائیس جولائی کی صبح انہوں نے سوچا کہ وہ صرف اگلے دستے کو توڑنے جا رہے ہیں۔ مگر ان کے سامنے ایوب خان کی پوری فوج تھی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "This prince was Ayub Khan, a son of Sher Ali, who had been governor of Herat.",
+    "In June 1880 he set out from Herat toward Kandahar.",
+    "With him were about twenty-five thousand soldiers and tribesmen, and some modern guns too, but historians' estimates differ.",
+    "From Kandahar, Brigadier George Burrows was sent to stop them.",
+    "Burrows had about two and a half thousand soldiers and twelve guns.",
+    "On the morning of 27 July he thought he was only going to break the advance party.",
+    "But in front of him was Ayub Khan's whole army."
+   ],
+   "shots": [
+    {
+     "search": "Ayub Khan (Emir of Afghanistan)",
+     "at": 1
+    },
+    {
+     "search": "Herat",
+     "at": 2
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Herat",
+        34.35,
+        62.2,
+        "Afghanistan"
+       ],
+       [
+        "Maiwand",
+        31.73,
+        65.14,
+        "Afghanistan"
+       ],
+       [
+        "Kandahar",
+        31.61,
+        65.71,
+        "Afghanistan"
+       ]
+      ],
+      "title": "Herat to Kandahar, 1880",
+      "routes": "none"
+     },
+     "at": 3
+    },
+    {
+     "search": "Battle of Maiwand",
+     "at": 4
+    },
+    {
+     "search": "Kandahar",
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "اندازے مختلف ہیں",
+      "en": "The estimates differ"
+     },
+     "at": 6
+    },
+    {
+     "search": "Battle of Maiwand",
+     "at": 7
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Ayub Khan",
+    "ur": "ایوب خان"
+   },
+   "feel": "تناؤ آہستہ آہستہ بڑھائیں۔ اعداد پر ٹھہر کر اور واضح بولیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ایوب"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "روانہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پچیس"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "روکنے"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ڈھائی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اگلے"
+    },
+    {
+     "m": [
+      "slow",
+      "pause"
+     ],
+     "w": "پوری"
+    }
+   ],
+   "chapter": {
+    "n": 5,
+    "ur": "میوند کی طرف",
+    "en": "Toward Maiwand"
+   }
+  },
+  {
+   "text_on_screen": "Maiwand, 27 July 1880",
+   "narration_ur": "تقریباً دس بجے لڑائی شروع ہوئی، اور تین گھنٹے توپوں کا مقابلہ چلتا رہا۔ برطانوی توپوں کا گولہ بارود کم پڑنے لگا، اور بائیں طرف کی صفیں کمزور ہو گئیں۔ ہندوستانی پیدل دستے پیچھے ہٹے، اور غازیوں کے حملے نے چھیاسٹھویں رجمنٹ کو گھیر لیا۔ برطانوی فوج میدان سے بکھر کر قندھار کی طرف بھاگی۔ ایک باغ میں لیفٹیننٹ ہین اور کچھ سپاہی آخر تک لڑے، اور آخری گیارہ آدمی باہر نکل کر مارے گئے۔ برطانوی نقصان کے اندازے نو سو سے بارہ سو کے درمیان ہیں، اور افغان نقصان دو ہزار سے تین ہزار کے درمیان۔ افغانوں نے بھاگتی ہوئی فوج کا زیادہ پیچھا نہیں کیا۔ میوند افغان فتح تھی، مگر اس کی بڑی قیمت دینی پڑی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The fight began at about ten o'clock, and an artillery duel went on for three hours.",
+    "The British guns began to run short of ammunition, and the left of the line weakened.",
+    "The Indian infantry fell back, and the charge of the ghazis swept over the 66th Regiment.",
+    "The British force scattered from the field and fled toward Kandahar.",
+    "In a garden Lieutenant Henn and some soldiers fought to the end, and the last eleven men charged out and were killed.",
+    "Estimates of British losses range between nine hundred and twelve hundred, and Afghan losses between two and three thousand.",
+    "The Afghans did not chase the fleeing army very far.",
+    "Maiwand was an Afghan victory, but it came at a heavy price."
+   ],
+   "shots": [
+    {
+     "search": "Battle of Maiwand",
+     "at": 1
+    },
+    {
+     "search": "Battle of Maiwand",
+     "at": 2
+    },
+    {
+     "search": "66th (Berkshire) Regiment of Foot",
+     "at": 3
+    },
+    {
+     "search": "Kandahar",
+     "at": 4
+    },
+    {
+     "search": "Maiwand Lion",
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "نقصان کے اندازے",
+      "en": "Casualty estimates"
+     },
+     "at": 6
+    },
+    {
+     "search": "Battle of Maiwand",
+     "at": 7
+    },
+    {
+     "search": "Ayub Khan (Emir of Afghanistan)",
+     "at": 8
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "The Battle of Maiwand",
+    "ur": "میوند کی لڑائی"
+   },
+   "sfx": "hit",
+   "feel": "رفتار تیز اور آواز بھاری۔ آخری گیارہ والے جملے پر آواز بہت دھیمی کر دیں۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "توپوں"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بارود"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "غازیوں"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بکھر"
+    },
+    {
+     "m": [
+      "slow",
+      "pause"
+     ],
+     "w": "آخری"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "اندازے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "پیچھا"
+    },
+    {
+     "m": [
+      "warm",
+      "slow"
+     ],
+     "w": "فتح"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Malalai: history or legend?",
+   "narration_ur": "افغانستان میں میوند کا نام ملالئی کے ساتھ جڑا ہوا ہے۔ کہانی یہ ہے کہ ایک نوجوان لڑکی نے ڈگمگاتے سپاہیوں کو للکارا، اپنا دوپٹہ جھنڈے کی طرح اٹھایا، اور لڑائی جاری رکھوائی۔ وہ افغانستان میں قومی ہیروئن مانی جاتی ہیں، اور ان کے نام پر سکول اور ہسپتال ہیں۔ مگر مؤرخین بتاتے ہیں کہ اس کہانی کا سب سے پرانا تحریری ذکر انیس سو بیس اور انیس سو چالیس کے درمیان ملتا ہے۔ اس زمانے کے برطانوی بیانات اس کا ذکر نہیں کرتے۔ اس لیے کئی مؤرخ اسے لوک روایت کہتے ہیں، جبکہ افغان قومی یادداشت میں اس کی جگہ بہت مضبوط ہے۔ ہم تاریخ اور روایت کو الگ رکھتے ہیں، مگر دونوں کو احترام کے ساتھ دیکھتے ہیں۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In Afghanistan the name of Maiwand is linked with Malalai.",
+    "The story is that a young woman called out to the wavering fighters, raised her veil like a banner, and kept the fight going.",
+    "She is regarded in Afghanistan as a national heroine, and schools and hospitals carry her name.",
+    "But historians point out that the oldest written mention of this story comes between 1920 and 1940.",
+    "British accounts of the time do not mention her.",
+    "So many historians call it folk tradition, while in Afghan national memory its place is very strong.",
+    "We keep history and tradition apart, but look at both with respect."
+   ],
+   "shots": [
+    {
+     "search": "Malalai of Maiwand",
+     "at": 1
+    },
+    {
+     "card": {
+      "ur": "ملالئی",
+      "en": "Malalai"
+     },
+     "at": 2
+    },
+    {
+     "search": "Battle of Maiwand",
+     "at": 3
+    },
+    {
+     "search": "Kandahar",
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "تاریخ یا لوک روایت؟",
+      "en": "History or folk tradition?"
+     },
+     "at": 5
+    },
+    {
+     "search": "Malalai of Maiwand",
+     "at": 6
+    },
+    {
+     "search": "Maiwand Lion",
+     "at": 7
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Malalai of Maiwand",
+    "ur": "ملالئی میوند"
+   },
+   "feel": "نرم اور احترام والی آواز۔ تاریخ اور روایت کا فرق صاف رکھیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "جڑا"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "للکارا"
+    },
+    {
+     "m": [
+      "warm",
+      "slow"
+     ],
+     "w": "ہیروئن"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "تحریری"
+    },
+    {
+     "m": [
+      "slow",
+      "pause"
+     ],
+     "w": "برطانوی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "لوک"
+    },
+    {
+     "m": [
+      "warm",
+      "slow"
+     ],
+     "w": "احترام"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Kabul to Kandahar",
+   "narration_ur": "میوند کے بعد ایوب خان نے قندھار کو گھیر لیا، اور برطانوی فوج شہر کے قلعے میں بند ہو گئی۔ خبر ملتے ہی رابرٹس نے کابل سے قندھار تک تیز رفتار مارچ کا فیصلہ کیا۔ آٹھ اگست اٹھارہ سو اسی کو تقریباً دس ہزار سپاہی کابل سے روانہ ہوئے۔ انہوں نے تقریباً تین سو بیس میل کا فاصلہ تین ہفتوں میں طے کیا، اور راستے میں افغانوں نے انہیں کوئی بڑی رکاوٹ نہیں دی۔ اکتیس اگست کو وہ قندھار پہنچے۔ یکم ستمبر کو رابرٹس کی فوج اور قندھار کے دستوں نے ایوب خان کی فوج کو شکست دی۔ اسے دوسری اینگلو افغان جنگ کی آخری بڑی لڑائی مانا جاتا ہے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "After Maiwand, Ayub Khan surrounded Kandahar, and the British army was shut inside the city's citadel.",
+    "As soon as the news came, Roberts decided on a fast march from Kabul to Kandahar.",
+    "On 8 August 1880 about ten thousand soldiers set out from Kabul.",
+    "They covered about three hundred and twenty miles in three weeks, and the Afghans put no big obstacle in their way.",
+    "On 31 August they reached Kandahar.",
+    "On 1 September Roberts's army and the Kandahar garrison defeated Ayub Khan's army.",
+    "It is regarded as the last major battle of the Second Anglo-Afghan War."
+   ],
+   "shots": [
+    {
+     "search": "Kandahar",
+     "at": 1
+    },
+    {
+     "search": "Frederick Roberts, 1st Earl Roberts",
+     "at": 2
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Kabul",
+        34.53,
+        69.17,
+        "Afghanistan"
+       ],
+       [
+        "Ghazni",
+        33.55,
+        68.42,
+        "Afghanistan"
+       ],
+       [
+        "Kandahar",
+        31.61,
+        65.71,
+        "Afghanistan"
+       ]
+      ],
+      "title": "Roberts' march, 8-31 August 1880",
+      "routes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     },
+     "at": 3
+    },
+    {
+     "search": "Kabul to Kandahar Star",
+     "at": 4
+    },
+    {
+     "search": "Ghazni",
+     "at": 5
+    },
+    {
+     "search": "Battle of Kandahar (1880)",
+     "at": 6
+    },
+    {
+     "search": "Second Anglo-Afghan War",
+     "at": 7
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Roberts' march",
+    "ur": "رابرٹس کا مارچ"
+   },
+   "feel": "رفتار بڑھاتے جائیں، جیسے مارچ چل رہا ہو۔ آخری جملے میں وقفہ کریں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "گھیر"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "فیصلہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "آٹھ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "فاصلہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اکتیس"
+    },
+    {
+     "m": [
+      "stress",
+      "pause"
+     ],
+     "w": "شکست"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "آخری"
+    }
+   ],
+   "chapter": {
+    "n": 6,
+    "ur": "کابل سے قندھار تک",
+    "en": "From Kabul to Kandahar"
+   }
+  },
+  {
+   "text_on_screen": "What the war left behind",
+   "narration_ur": "جنگ کے بعد برطانیہ نے کابل پر قبضہ برقرار رکھنے کا ارادہ چھوڑ دیا۔ عبدالرحمٰن امیر رہے، اور افغانستان کی خارجہ پالیسی برطانیہ کے مشورے سے چلتی رہی۔ قندھار اٹھارہ سو اکیاسی کی بہار میں افغانستان کو واپس کر دیا گیا۔ ایک اندازے کے مطابق جنگ پر برطانیہ کا خرچ تقریباً ایک کروڑ پچانوے لاکھ پاؤنڈ تک پہنچا، جو پہلے کے اندازے سے کئی گنا زیادہ تھا۔ ایک اندازے کے مطابق دس ہزار سے زیادہ برطانوی اور ہندوستانی فوجی مرے، جن میں آٹھ ہزار سے زیادہ بیماری سے۔ افغان نقصان کا کوئی مکمل حساب نہیں ملتا۔ کوئٹہ پر برطانیہ اٹھارہ سو چھہتر سے اثر قائم کر چکا تھا، اور اس جنگ میں یہ شہر ایک بڑا فوجی مرکز بنا۔ گندمک کے معاہدے سے پشین، سبی، ہرنائی اور تھل چوٹیالی کے علاقے بھی برطانوی انتظام میں آئے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "After the war Britain gave up the idea of keeping hold of Kabul.",
+    "Abdur Rahman remained Amir, and Afghanistan's foreign policy continued under British advice.",
+    "Kandahar was returned to Afghanistan in the spring of 1881.",
+    "By one estimate Britain's cost of the war reached about 19.5 million pounds, many times the earlier estimate.",
+    "By one estimate over ten thousand British and Indian soldiers died, more than eight thousand of them from disease.",
+    "There is no complete count of Afghan losses.",
+    "Britain had already built influence at Quetta since 1876, and in this war the city became a major military base.",
+    "Through the Treaty of Gandamak the areas of Pishin, Sibi, Harnai and Thal Chotiali also came under British administration."
+   ],
+   "shots": [
+    {
+     "search": "Abdur Rahman Khan",
+     "at": 1
+    },
+    {
+     "search": "Kandahar",
+     "at": 2
+    },
+    {
+     "card": {
+      "ur": "ایک کروڑ پچانوے لاکھ پاؤنڈ",
+      "en": "About 19.5 million pounds"
+     },
+     "at": 3
+    },
+    {
+     "search": "Quetta",
+     "at": 4
+    },
+    {
+     "search": "Robert Groves Sandeman",
+     "at": 5
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Quetta",
+        30.18,
+        67.0,
+        "Pakistan"
+       ],
+       [
+        "Sibi",
+        29.55,
+        67.88,
+        "Pakistan"
+       ],
+       [
+        "Kandahar",
+        31.61,
+        65.71,
+        "Afghanistan"
+       ]
+      ],
+      "title": "Quetta, Sibi and Kandahar",
+      "routes": "none"
+     },
+     "at": 6
+    },
+    {
+     "search": "Bolan Pass",
+     "at": 7
+    },
+    {
+     "search": "Second Anglo-Afghan War",
+     "at": 8
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Result and legacy",
+    "ur": "نتیجہ اور وراثت"
+   },
+   "feel": "پرسکون، سوچنے والی آواز۔ کوئٹہ والے جملے پر ذرا ٹھہریں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ارادہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "خارجہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بہار"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "خرچ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بیماری"
+    },
+    {
+     "m": [
+      "slow",
+      "pause"
+     ],
+     "w": "مکمل"
+    },
+    {
+     "m": [
+      "warm",
+      "slow"
+     ],
+     "w": "فوجی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پشین"
+    }
+   ],
+   "chapter": {
+    "n": 7,
+    "ur": "نتیجہ اور وراثت",
+    "en": "Result and Legacy"
+   }
+  },
+  {
+   "text_on_screen": "Subscribe and the next video",
+   "narration_ur": "دوسری اینگلو افغان جنگ میں برطانیہ نے میدان میں زیادہ لڑائیاں جیتیں، مگر کابل پر مستقل قبضہ نہ رکھ سکا۔ آج کا خلاصہ: روسی وفد، علی مسجد پر برطانوی مشن کی واپسی، گندمک، کابل کی رہائش گاہ، میوند، اور رابرٹس کا مارچ۔ آخر میں عبدالرحمٰن امیر بنے، اور برطانیہ نے کئی سرحدی علاقے اپنے پاس رکھے۔ آپ کے خیال میں اس جنگ کا سب سے بڑا سبق کیا ہے؟ کمنٹ میں احترام کے ساتھ لکھیں، اور کسی قوم یا مذہب کی توہین سے بچیں۔ اگلی ویڈیو میں ہم اسلامی تاریخ کی طرف جائیں گے، اور صلاح الدین ایوبی کی کہانی دیکھیں گے۔ اس کے بعد ہم ڈیورنڈ لائن کی طرف لوٹیں گے۔ ویڈیو پسند آئی ہو تو چینل کو سبسکرائب کریں، بیل کا نشان دبائیں، اور اگلی ویڈیو تک خدا حافظ۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In the Second Anglo-Afghan War Britain won more battles in the field, but could not keep Kabul permanently.",
+    "Today's summary: the Russian delegation, the British mission turned back at Ali Masjid, Gandamak, the Kabul residency, Maiwand, and Roberts's march.",
+    "In the end Abdur Rahman became Amir, and Britain kept several frontier areas.",
+    "In your view, what is the biggest lesson of this war?",
+    "Write in the comments respectfully, and avoid insulting any people or religion.",
+    "In the next video we go to Islamic history, and see the story of Salahuddin Ayyubi.",
+    "After that we return to the Durand Line.",
+    "If you liked the video, subscribe to the channel, press the bell, and goodbye until the next video."
+   ],
+   "shots": [
+    {
+     "search": "Second Anglo-Afghan War",
+     "at": 1
+    },
+    {
+     "search": "Battle of Maiwand",
+     "at": 2
+    },
+    {
+     "search": "Treaty of Gandamak",
+     "at": 3
+    },
+    {
+     "search": "Kandahar",
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "آپ کا کیا خیال ہے؟",
+      "en": "What do you think?"
+     },
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "اگلی ویڈیو",
+      "en": "Next video"
+     },
+     "at": 6
+    },
+    {
+     "card": {
+      "ur": "سبسکرائب کریں",
+      "en": "Subscribe"
+     },
+     "at": 7
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Subscribe",
+    "ur": "سبسکرائب کریں"
+   },
+   "feel": "گرم اور دوستانہ آواز۔ سوال والے جملے پر آواز اوپر اٹھائیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مستقل"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "خلاصہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "سرحدی"
+    },
+    {
+     "m": [
+      "rise",
+      "pause"
+     ],
+     "w": "سبق"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "احترام"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "اسلامی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ڈیورنڈ"
+    },
+    {
+     "m": [
+      "warm",
+      "slow"
+     ],
+     "w": "سبسکرائب"
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "title": "Maiwand 1880: A Great Victory, A Heavy Price #Shorts",
+   "scenes": [
+    {
+     "image": "11a",
+     "text_on_screen": "Ayub Khan, June 1880",
+     "narration_ur": "جون اٹھارہ سو اسی میں ایوب خان ہرات سے قندھار کی طرف نکلے۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "11d",
+     "text_on_screen": "Burrows moves out",
+     "narration_ur": "بریگیڈیئر بیروز تقریباً ڈھائی ہزار سپاہیوں کے ساتھ انہیں روکنے گئے۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "12a",
+     "text_on_screen": "27 July 1880",
+     "narration_ur": "ستائیس جولائی کو میوند کے میدان میں تین گھنٹے توپوں کا مقابلہ ہوا۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "12c",
+     "text_on_screen": "The 66th Regiment",
+     "narration_ur": "غازیوں کے حملے نے برطانوی صفیں توڑ دیں۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "12g",
+     "text_on_screen": "A heavy price",
+     "narration_ur": "افغان فتح بڑی قیمت پر ملی، اور دونوں طرف نقصان بہت تھا۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "13a",
+     "text_on_screen": "Malalai: history or legend?",
+     "narration_ur": "افغان یادداشت میں ملالئی کا نام بھی میوند سے جڑا ہے۔ مکمل کہانی ویڈیو میں دیکھیں۔",
+     "narration_roman": ""
+    }
+   ]
+  },
+  {
+   "title": "The Eight Hours at the Kabul Residency, 1879 #Shorts",
+   "scenes": [
+    {
+     "image": "07a",
+     "text_on_screen": "Cavagnari in Kabul",
+     "narration_ur": "چوبیس جولائی اٹھارہ سو اناسی کو سر لوئی کیوگناری کابل پہنچے۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "07b",
+     "text_on_screen": "An escort of seventy-five",
+     "narration_ur": "ان کے ساتھ پچھتر سپاہیوں کا دستہ تھا۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "07c",
+     "text_on_screen": "Anger over pay",
+     "narration_ur": "اگست میں ہرات سے آنے والے افغان سپاہی تنخواہ نہ ملنے پر غصے میں تھے۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "07e",
+     "text_on_screen": "3 September",
+     "narration_ur": "تین ستمبر کو تنخواہ پر جھگڑا بڑھا، اور تقریباً دو ہزار سپاہی ٹوٹ پڑے۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "07h",
+     "text_on_screen": "About eight hours",
+     "narration_ur": "لڑائی تقریباً آٹھ گھنٹے چلی۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "08b",
+     "text_on_screen": "Roberts marches on Kabul",
+     "narration_ur": "اس کے بعد رابرٹس فوج لے کر کابل کی طرف بڑھے۔ مکمل کہانی ویڈیو میں دیکھیں۔",
+     "narration_roman": ""
+    }
+   ]
+  },
+  {
+   "title": "Roberts' March: Kabul to Kandahar, 1880 #Shorts",
+   "scenes": [
+    {
+     "image": "14a",
+     "text_on_screen": "Kandahar besieged",
+     "narration_ur": "میوند کے بعد قندھار کو گھیر لیا گیا۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "14b",
+     "text_on_screen": "General Roberts",
+     "narration_ur": "جنرل رابرٹس نے کابل سے قندھار کی طرف مارچ کا فیصلہ کیا۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "14e",
+     "text_on_screen": "Through Ghazni",
+     "narration_ur": "آٹھ اگست کو تقریباً دس ہزار سپاہی روانہ ہوئے۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "14d",
+     "text_on_screen": "The Kabul to Kandahar Star",
+     "narration_ur": "تقریباً تین سو بیس میل تین ہفتوں میں طے ہوئے۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "14f",
+     "text_on_screen": "1 September 1880",
+     "narration_ur": "یکم ستمبر کو ایوب خان کی فوج کو شکست ہوئی۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "15d",
+     "text_on_screen": "Quetta and the frontier",
+     "narration_ur": "اس جنگ میں کوئٹہ ایک بڑا فوجی مرکز بنا۔ مکمل کہانی ویڈیو میں دیکھیں۔",
+     "narration_roman": ""
+    }
+   ]
+  }
+ ]
+}

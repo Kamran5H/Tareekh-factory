@@ -1,0 +1,73 @@
+TK012 - UPLOAD DETAILS  (topic: new order #3 - Second Anglo-Afghan War)
+===========================================================
+
+TITLE (best, already used as the file name)
+The Second Anglo-Afghan War – दूसरी एंग्लो-अफ़ग़ान जंग – دوسری اینگلو افغان جنگ
+
+OTHER TITLE OPTIONS
+2. What Happened at Maiwand? – मैवंद में क्या हुआ – میوند میں کیا ہوا؟
+3. The Kabul Residency, 1879 – काबुल की रेज़िडेंसी – کابل کی رہائش گاہ، ۱۸۷۹
+4. Roberts' March: Kabul to Kandahar – रॉबर्ट्स का मार्च – رابرٹس کا مارچ
+5. From Gandamak to Maiwand – गंडमक से मैवंद तक – گندمک سے میوند تک
+
+THUMBNAIL
+Made by RENDER.bat: big Urdu words دوسری اینگلو افغان جنگ + "SECOND ANGLO-AFGHAN WAR" + "Gandamak · Maiwand · Kabul to Kandahar".
+(Neutral pictures only: Kandahar, Khyber Pass, Bala Hissar, old maps, Maiwand Lion monument. No flags, no fighter or attack imagery.)
+
+DESCRIPTION  (paste; replace the CHAPTERS block with the file tk012_chapters.txt made by RENDER.bat)
+-----------------------------------------------------------
+In 1878 Britain invaded Afghanistan for the second time. This video follows the Russian mission to Kabul, the Treaty of Gandamak, the end of the British residency in Kabul in 1879, the siege of Sherpur, the Battle of Maiwand (27 July 1880), Roberts's march from Kabul to Kandahar, and what the war left behind, including its link to Quetta and Pishin. Both British and Afghan views are given, and the Malalai story is separated into history and tradition.
+1878 में ब्रिटेन ने दूसरी बार अफ़ग़ानिस्तान पर चढ़ाई की। यह वीडियो काबुल में रूसी मिशन, गंडमक की संधि, 1879 में काबुल की ब्रिटिश रेज़िडेंसी, शेरपुर की घेराबंदी, मैवंद की जंग (27 जुलाई 1880), रॉबर्ट्स के काबुल से क़ंधार तक के मार्च और जंग के नतीजे को देखता है, जिसमें क्वेटा और पिशीन से इसका रिश्ता भी है। दोनों तरफ़ का नज़रिया बताया गया है।
+اٹھارہ سو اٹھہتر میں برطانیہ نے دوسری بار افغانستان پر چڑھائی کی۔ یہ ویڈیو کابل میں روسی وفد، معاہدہ گندمک، اٹھارہ سو اناسی میں کابل کی برطانوی رہائش گاہ، شیرپور کے محاصرے، میوند کی لڑائی (ستائیس جولائی اٹھارہ سو اسی)، رابرٹس کے کابل سے قندھار تک مارچ اور جنگ کے نتیجے کو دیکھتی ہے، جس میں کوئٹہ اور پشین سے اس کا تعلق بھی شامل ہے۔ دونوں طرف کا نقطہ نظر بتایا گیا ہے۔
+
+CHAPTERS
+(paste from tk012_chapters.txt)
+
+SOURCES (main)
+- Encyclopaedia Britannica, "Anglo-Afghan Wars": https://www.britannica.com/EBchecked/topic/24956/Anglo-Afghan-Wars ; "Battle of Kandahar": https://www.britannica.com/event/Battle-of-Kandahar
+- Encyclopaedia Iranica, "Anglo-Afghan Wars" (Gandamak, Residency): https://www.iranicaonline.org/?p=1192
+- National Army Museum, "Second Afghan War": https://www.nam.ac.uk/explore/second-afghan-war
+- Wikipedia: Second Anglo-Afghan War; Treaty of Gandamak; Siege of the British Residency in Kabul; Siege of the Sherpur Cantonment; Battle of Ahmed Khel; Battle of Maiwand; Malalai of Maiwand; Battle of Kandahar (1880); Abdur Rahman Khan
+- Garen Ewing, Anglo-Afghan War chronology and "Lord Roberts' march from Kabul to Kandahar": https://garenewing.co.uk/angloafghanwar/waroffice/chronology.php
+- Qatar Digital Library, India Office records (treaties, Gandamak; Ali Masjid, 21 September 1878): https://www.qdl.qa
+- UK Parliament, Hansard, 9-13 December 1878 debates on the Afghan policy; 1888 answer on the Treaty of Gandamak districts
+- British Empire, "Baluchistan" (Pishin, Sibi, Harnai, Thal Chotiali ceded by the Treaty of Gandamak): https://britishempire.co.uk/maproom/baluchistan.htm
+- Henry B. Hanna, The Second Afghan War; Brian Robson, The Road to Kabul; Howard Hensman, The Afghan War of 1879-80 (Gutenberg); Lord Roberts, Forty-one Years in India
+
+#AngloAfghanWar #Maiwand #AfghanistanHistory #TareekhKiKahani #History
+
+TAGS (15)
+second anglo afghan war, anglo afghan war urdu, battle of maiwand, treaty of gandamak, afghanistan history urdu, cavagnari kabul 1879, roberts kabul to kandahar, sher ali khan, abdur rahman khan, ayub khan maiwand, malalai of maiwand, great game, quetta history, tareekh ki kahani, urdu documentary
+
+PINNED COMMENT
+آپ کے خیال میں دوسری اینگلو افغان جنگ کا سب سے بڑا سبق کیا ہے؟ احترام کے ساتھ لکھیں، اور کسی قوم یا مذہب کی توہین سے بچیں۔
+Main sources: Britannica, Encyclopaedia Iranica, National Army Museum, Qatar Digital Library, Hansard, Garen Ewing chronology. Full list in the description.
+
+SUBTITLES TO UPLOAD (YouTube Studio > Subtitles > Add language)
+- Urdu: tk012_subtitles_Urdu.srt
+- English: tk012_subtitles_English.srt
+
+FACT-CHECK TABLE
+Claim | Source | Confidence
+Russian mission reached Kabul 22 July 1878 (uninvited); Britain demanded its own mission 14 Aug | Wikipedia (Second Anglo-Afghan War; Treaty of Gandamak); Iranica | high
+Sher Ali's heir Abdullah Jan died 17 Aug 1878 | Wikipedia (Treaty of Gandamak) | medium-high
+British mission stopped at Ali Masjid 21 Sept 1878; Sher Ali's reply of 19 Nov arrived 30 Nov, no apology; invasion 21 Nov | Iranica; Wikipedia; QDL newspaper cuttings | high
+Ambala 1869: Sher Ali asked for treaty and succession pledge, not given; 1873 Northbrook's guarantee refused by London | Hansard 1878; Rawlinson/History of India; QDL | medium-high
+Invasion in three columns, about 40,000 men (NAM) or about 50,000 (Wikipedia) | NAM; Wikipedia | medium (said "estimates differ")
+Peiwar Kotal 2 Dec 1878; Sher Ali died 21 Feb 1879 near Balkh / Mazar-i-Sharif | QDL; Wikipedia | high
+Gandamak 26 May 1879: foreign policy under British advice, resident in Kabul, Khyber, Kurram-Pishin-Sibi | Wikipedia; QDL | high
+"Most humiliating" treaty view | Iranica (quoting Kakar) | medium (said as historians' view)
+Cavagnari arrived 24 July 1879, killed 3 Sept 1879; about 75 escort; Herat regiments demanding pay; about 8 hours | Wikipedia (Siege of the British Residency); Iranica | high
+Charasiab 6 Oct 1879; Roberts in Kabul in October; about 100 Afghans executed after military court | Wikipedia | medium-high
+Sherpur siege 15-23 Dec 1879; Mohammad Jan Wardak; about 7,000 vs about 50,000; about 3,000 Afghans killed | Wikipedia (Siege of the Sherpur Cantonment) | medium (numbers are estimates, said so)
+Ahmed Khel 19 April 1880 | Wikipedia | high
+Abdur Rahman: exile in Central Asia, Russia let him in, Charikar in July 1880, recognised by the British; accepted Gandamak without a Kabul resident | Wikipedia; NAM; Garen Ewing chronology | medium-high (recognition date given as 19 or 22 July in sources; video says "July")
+Maiwand 27 July 1880; Burrows about 2,476 men and 12 guns; Ayub's army about 25,000 (estimates differ) | Wikipedia (Battle of Maiwand) | high on date, disputed numbers
+Last stand of the "last eleven" at Khig | Wikipedia (Battle of Maiwand) | medium
+Maiwand casualties: British about 970-1,200; Afghan about 2,000-3,000 | Wikipedia | medium (disputed, said so)
+Malalai: first written mention 1920-1940; no British source; many historians call it folklore | Wikipedia (Malalai of Maiwand) | medium
+Roberts's march 8-31 Aug 1880, about 10,000 men, about 320 miles; Kandahar 1 Sept | Britannica; Garen Ewing; Wikipedia | high
+Cost about 19.5 million pounds; over 10,000 British-side deaths, over 8,000 from disease | Wikipedia (infobox) | medium (estimates, said so)
+Pishin, Sibi, Harnai, Thal Chotiali under British administration after Gandamak; Quetta under British influence since 1876 | British Empire (Baluchistan); Britannica "Quetta"; Wikipedia | high
+Kandahar given back in 1881 | Wikipedia | high
+Roberts's harsh policy contributed to Disraeli's defeat in 1880 | Wikipedia (Siege of the British Residency) | medium (said "some historians")

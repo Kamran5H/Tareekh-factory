@@ -25,4 +25,6 @@ Islamic videos: no faces of the Prophet's companions or religious figures (maps,
 
 tk011 | new order 2 | Khalid bin Walid: The Sword of Allah – ख़ालिद बिन वलीद – خالد بن ولید، سیف اللہ | 2026-11-28
 
-NEXT: tk012 = Second Anglo-Afghan War
+tk012 | new order 3 | The Second Anglo-Afghan War – दूसरी एंग्लो-अफ़ग़ान जंग – دوسری اینگلو افغان جنگ | 2026-11-28
+
+NEXT: tk013 = Salahuddin Ayyubi
