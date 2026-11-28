@@ -52,13 +52,13 @@ function fname(pid,n,b){return EP+"_"+pid+"_"+String(n).padStart(2,"0")+"."+ext(
 function dl(pid,n,b){const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=fname(pid,n,b);document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000)}
 function saveAll(){const ks=Object.keys(takes);let i=0;(function nx(){if(i>=ks.length)return;const[k,n]=ks[i++].split("|");dl(k,+n,takes[ks[i-1]]);setTimeout(nx,900)})()}
 function draw(){
- $("mic").innerHTML=micBad?'<b>Phone-recorder mode</b> ('+why+'). Tap the red RECORD button: your phone\'s own voice recorder opens. Record, press its save / tick / done button, and you come back here with the box marked RECORDED.':'Microphone mode: tap RECORD, read, tap STOP.';
+ $("mic").innerHTML=micBad?'<b>Microphone is blocked on this page</b> ('+why+').<br>Fix: open <b>Chrome</b>, type this in the address bar exactly, and go:<br><b style="color:#e8c15a;word-break:break-all">file:///storage/emulated/0/Download/'+EP+'_script.html</b><br>Then tap RECORD and choose <b>Allow</b>. <button class="p" style="padding:6px 10px;font-size:14px" onclick="testMic()">Test microphone</button><br><small>Until then, RECORD opens your phone\'s own recorder instead.</small>':'Microphone ready: tap RECORD (allow the mic once), read, tap STOP, then Next.';
  $("tabs").innerHTML=PARTS.map((p,i)=>{const done=p.scenes.filter((_,j)=>takes[p.id+"|"+(j+1)]).length;return `<button class="${i==cur?'on':''}" onclick="cur=${i};draw()">${p.short}<br><small>${done}/${p.scenes.length} done</small></button>`}).join("");
  const p=PARTS[cur];$("list").innerHTML=p.scenes.map((s,j)=>{const n=j+1,k=p.id+"|"+n,has=takes[k],rec=recKey==k,pl=playKey==k;
  const st=rec?'<span class="b red">● RECORDING...</span>':has?'<span class="b grn">✓ RECORDED</span>':'<span class="b gry">NOT RECORDED YET</span>';
  return `<div class="sc ${rec?'rec':has?'ok':''}" id="c${n}"><div class="n">${p.name} - Box ${n} of ${p.scenes.length} ${st}</div>${s.feel?`<div class="feel">${s.feel}</div>`:''}<div class="ur">${s.ur}</div>
  <div class="bar">${micBad?`<label class="r">${has?'● Record again':'● RECORD'}<input type="file" accept="audio/*" capture hidden onchange="pick('${p.id}',${n},this)"></label>`:`<button class="r ${rec?'stop':''}" onclick="tog('${p.id}',${n})">${rec?'■ STOP recording':has?'● Record again':'● RECORD'}</button>`}
- <button class="p" ${has&&!rec?'':'disabled'} onclick="play('${k}')">${pl?'■ STOP playing':'▶ PLAY'}</button></div>
+ <button class="p" ${has&&!rec?'':'disabled'} onclick="play('${k}')">${pl?'■ STOP playing':'▶ PLAY'}</button>${n<p.scenes.length?`<button class="p" onclick="goto(${n+1})">Next ▶</button>`:''}</div>
  ${micBad?'':`<div class="alt">Button not working? <label>use phone recorder app<input type="file" accept="audio/*" capture hidden onchange="pick('${p.id}',${n},this)"></label></div>`}</div>`}).join("")}
 async function tog(pid,n){const k=pid+"|"+n;
  if(recKey==k){mr.stop();return}
@@ -69,6 +69,8 @@ async function tog(pid,n){const k=pid+"|"+n;
  mr.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};
  mr.onstop=()=>{const b=new Blob(chunks,{type:mr.mimeType||t||"audio/webm"});takes[k]=b;put(k,b);dl(pid,n,b);recKey=null;draw();const nx=$("c"+(n+1));if(nx)nx.scrollIntoView({behavior:"smooth",block:"start"})};
  mr.start();try{navigator.wakeLock&&navigator.wakeLock.request("screen")}catch(e){}draw();$("c"+n).scrollIntoView({block:"start"})}
+function goto(n){const e=$('c'+n);if(e)e.scrollIntoView({behavior:'smooth',block:'start'})}
+async function testMic(){try{if(!stream)stream=await navigator.mediaDevices.getUserMedia({audio:true});micBad=false;why='';$('mic').innerHTML='<b>Microphone allowed. Ready.</b> Tap RECORD on a box.';draw()}catch(e){micBad=true;why='microphone error: '+(e&&e.name||e)+(e&&e.message?' - '+e.message:'');draw()}}
 let playKey=null,aud=null;function play(k){if(aud){aud.pause();aud=null;const was=playKey;playKey=null;draw();if(was==k)return}aud=new Audio(URL.createObjectURL(takes[k]));playKey=k;aud.onended=()=>{playKey=null;aud=null;draw()};aud.play().catch(()=>{playKey=null;draw()});draw()}
 function pick(pid,n,el){const f=el.files[0];if(!f)return;const k=pid+"|"+n;takes[k]=f;put(k,f);dl(pid,n,f);draw()}
 idb().then(loadAll).then(draw);
