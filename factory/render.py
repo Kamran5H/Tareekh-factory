@@ -527,6 +527,17 @@ def render(ep_file):
     shutil.rmtree(work, ignore_errors=True)
 
 
+def missing_takes(e):
+    """Only for an episode you have started recording: list the scenes that still have no recording (empty list = complete or nothing recorded)."""
+    d = RECS / e.stem
+    if not (d.exists() and any(d.rglob("*.wav"))): return []
+    data = json.loads(e.read_text(encoding="utf-8")); out = []
+    for name, folder, scenes in [("Long video", d, data["scenes"])] + [(f"Short {k}", d / f"short{k}", sh["scenes"]) for k, sh in enumerate(data.get("shorts", []), 1)]:
+        gone = [i for i in range(1, len(scenes) + 1) if not (folder / f"{i:02d}.wav").exists()]
+        if gone: out.append(f"{name}: no recording for box " + ", ".join(f"{i:02d}" for i in gone) + f" ({len(scenes) - len(gone)} of {len(scenes)} found)")
+    return out
+
+
 def main():
     eps = sorted(EPIS.glob("tk[0-9][0-9][0-9].json"))
     only = [re.sub(r"\D", "", a).zfill(3) for a in sys.argv[1:] if re.search(r"\d", a)]
@@ -543,6 +554,12 @@ def main():
         eps = todo
         if not eps: print("Nothing recorded to render."); return
     for e in eps:
+        miss = missing_takes(e)
+        if miss:
+            print(f"\n  {e.stem}: STOPPED - some recordings are missing, so the video would get a robot voice:")
+            for m in miss: print("    -", m)
+            print("  Fix: copy ALL phone files into  Phone recordings\\" + e.stem + "  and run IMPORT_PHONE.bat " + str(int(e.stem[2:])) + " again (it shows what it imported), then render.")
+            continue
         try: render(e)
         except Exception as ex: print(f"\n  ERROR in {e.stem}: {ex}")
 
