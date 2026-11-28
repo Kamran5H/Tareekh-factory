@@ -33,16 +33,16 @@ h1{color:#e8c15a;font-size:18px;margin:6px 0}.tabs{display:flex;gap:6px;position
 .tabs button.on{border-color:#e8c15a;background:#3a2f1f}.sc{background:#211b14;border:2px solid #3b3124;border-radius:12px;padding:12px;margin:12px 0}
 .sc.rec{border-color:#d9482f}.sc.ok{border-color:#3d7a41}.n{font-weight:bold;color:#6fbf73}.feel{font-size:14px;color:#a8997a;direction:rtl;margin:4px 0}
 .ur{direction:rtl;text-align:right;font:26px/2.3 'Noto Nastaliq Urdu','Jameel Noori Nastaleeq','Noto Naskh Arabic',serif;margin:6px 0}
-.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.bar button,.bar label{padding:14px 18px;border-radius:10px;border:0;font-size:18px;font-weight:bold}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.bar label{text-align:center}.bar button,.bar label{padding:14px 18px;border-radius:10px;border:0;font-size:18px;font-weight:bold}
 .r{background:#d9482f;color:#fff;flex:2}.r.stop{background:#fff;color:#d9482f}.p,.d{background:#2c241a;color:#f3e6c8;border:1px solid #3b3124!important;flex:1}
 .b{font-size:13px;padding:3px 8px;border-radius:6px;margin-left:6px}.red{background:#d9482f;color:#fff}.grn{background:#3d7a41;color:#fff}.gry{background:#3b3124;color:#a8997a}.p:disabled{opacity:.35}.sc.ok{background:#1c2a1d}.alt{font-size:13px;color:#a8997a;margin-top:8px}.alt label{padding:6px 10px!important;font-size:13px!important;background:#2c241a;border:1px solid #3b3124;border-radius:8px;color:#f3e6c8}
 .msg{background:#2c241a;padding:10px;border-radius:8px;font-size:14px;margin:8px 0}.foot{position:fixed;left:0;right:0;bottom:0;background:#211b14;padding:10px;border-top:1px solid #3b3124;display:flex;gap:8px}
 .foot button{flex:1;padding:14px;border-radius:10px;border:0;background:#e8c15a;color:#14110d;font-size:16px;font-weight:bold}</style></head><body>
 <h1>__TITLE__</h1><div class="msg">Tap <b>Record</b>, read the box, tap <b>Stop</b>. Each take is saved to your Downloads automatically (name like __EP___long_01). Quiet room, phone 15 cm away. Not happy? Tap Record again.</div>
-<div class="tabs" id="tabs"></div><div id="list"></div>
+<div class="msg" id="mic"></div><div class="tabs" id="tabs"></div><div id="list"></div>
 <div class="foot"><button onclick="saveAll()">Save all takes again</button></div>
 <script>
-const EP="__EP__",PARTS=__DATA__;let cur=0,stream=null,mr=null,chunks=[],recKey=null,takes={},db=null;
+const EP="__EP__",PARTS=__DATA__;let micBad=!(window.isSecureContext&&navigator.mediaDevices&&navigator.mediaDevices.getUserMedia&&window.MediaRecorder),why=micBad?'this page is opened as a local file':'',cur=0,stream=null,mr=null,chunks=[],recKey=null,takes={},db=null;
 const $=i=>document.getElementById(i);
 function idb(){return new Promise(r=>{try{const q=indexedDB.open("rec_"+EP,1);q.onupgradeneeded=()=>q.result.createObjectStore("t");q.onsuccess=()=>{db=q.result;r()};q.onerror=()=>r()}catch(e){r()}})}
 function put(k,b){try{db.transaction("t","readwrite").objectStore("t").put(b,k)}catch(e){}}
@@ -52,17 +52,18 @@ function fname(pid,n,b){return EP+"_"+pid+"_"+String(n).padStart(2,"0")+"."+ext(
 function dl(pid,n,b){const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=fname(pid,n,b);document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000)}
 function saveAll(){const ks=Object.keys(takes);let i=0;(function nx(){if(i>=ks.length)return;const[k,n]=ks[i++].split("|");dl(k,+n,takes[ks[i-1]]);setTimeout(nx,900)})()}
 function draw(){
+ $("mic").innerHTML=micBad?'<b>Phone-recorder mode</b> ('+why+'). Tap the red RECORD button: your phone\'s own voice recorder opens. Record, press its save / tick / done button, and you come back here with the box marked RECORDED.':'Microphone mode: tap RECORD, read, tap STOP.';
  $("tabs").innerHTML=PARTS.map((p,i)=>{const done=p.scenes.filter((_,j)=>takes[p.id+"|"+(j+1)]).length;return `<button class="${i==cur?'on':''}" onclick="cur=${i};draw()">${p.short}<br><small>${done}/${p.scenes.length} done</small></button>`}).join("");
  const p=PARTS[cur];$("list").innerHTML=p.scenes.map((s,j)=>{const n=j+1,k=p.id+"|"+n,has=takes[k],rec=recKey==k,pl=playKey==k;
  const st=rec?'<span class="b red">● RECORDING...</span>':has?'<span class="b grn">✓ RECORDED</span>':'<span class="b gry">NOT RECORDED YET</span>';
  return `<div class="sc ${rec?'rec':has?'ok':''}" id="c${n}"><div class="n">${p.name} - Box ${n} of ${p.scenes.length} ${st}</div>${s.feel?`<div class="feel">${s.feel}</div>`:''}<div class="ur">${s.ur}</div>
- <div class="bar"><button class="r ${rec?'stop':''}" onclick="tog('${p.id}',${n})">${rec?'■ STOP recording':has?'● Record again':'● RECORD'}</button>
+ <div class="bar">${micBad?`<label class="r">${has?'● Record again':'● RECORD'}<input type="file" accept="audio/*" capture hidden onchange="pick('${p.id}',${n},this)"></label>`:`<button class="r ${rec?'stop':''}" onclick="tog('${p.id}',${n})">${rec?'■ STOP recording':has?'● Record again':'● RECORD'}</button>`}
  <button class="p" ${has&&!rec?'':'disabled'} onclick="play('${k}')">${pl?'■ STOP playing':'▶ PLAY'}</button></div>
- <div class="alt">Mic not working? <label>use phone recorder app<input type="file" accept="audio/*" capture hidden onchange="pick('${p.id}',${n},this)"></label></div></div>`}).join("")}
+ ${micBad?'':`<div class="alt">Button not working? <label>use phone recorder app<input type="file" accept="audio/*" capture hidden onchange="pick('${p.id}',${n},this)"></label></div>`}</div>`}).join("")}
 async function tog(pid,n){const k=pid+"|"+n;
  if(recKey==k){mr.stop();return}
  if(recKey)return;if(aud){aud.pause();aud=null;playKey=null}
- try{if(!stream)stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:true,channelCount:1}})}catch(e){alert("Microphone not allowed here. Use the small 'use phone recorder app' button under the box instead.");return}
+ try{if(!stream)stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:true,channelCount:1}})}catch(e){micBad=true;why="microphone blocked: "+(e&&e.name||"error");draw();return}
  chunks=[];const types=["audio/mp4","audio/webm;codecs=opus","audio/webm"];const t=types.find(x=>window.MediaRecorder&&MediaRecorder.isTypeSupported(x));
  mr=new MediaRecorder(stream,t?{mimeType:t}:{});recKey=k;
  mr.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};
