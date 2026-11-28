@@ -524,7 +524,48 @@ def render(ep_file):
                                  rec_dir=RECS / ep / f"short{k}")
             add_music(joined, sfinal)
         print(f"  DONE: {sfinal}")
+    for k, sh in enumerate(data.get("shorts", []), 1):   # a cover picture for every Short
+        cv = sh_dir / f"{ep}_short{k}_cover.jpg"
+        if sh_dir.exists() and not cv.exists():
+            try: short_cover(ep, data, sh, k, cv)
+            except Exception as e: print(f"  (cover for Short {k} failed: {e})")
     shutil.rmtree(work, ignore_errors=True)
+
+
+def short_cover(ep, data, sh, k, out):
+    """1080x1920 cover picture for a Short (YouTube lets you choose it from the phone app when you upload by hand)."""
+    import v2
+    TW, TH = 1080, 1920
+    pics = []
+    def walk(o):
+        if isinstance(o, dict):
+            for v in o.values(): walk(v)
+        elif isinstance(o, list):
+            for v in o: walk(v)
+        elif isinstance(o, str) and re.fullmatch(r"\d\d[a-z]", o): pics.append(o)
+    walk(sh.get("scenes", []))
+    base = None
+    for st in pics:
+        p = v2.find_pic(ep, st)
+        if p:
+            try: base = Image.open(p).convert("RGB"); break
+            except Exception: pass
+    if base is None:
+        tmp = IMGS / ep / "_short_bg.jpg"; v2.card_bg(tmp, seed=7 + k); base = Image.open(tmp).convert("RGB")
+    r = max(TW / base.width, TH / base.height)
+    base = base.resize((int(base.width * r) + 1, int(base.height * r) + 1)); l, t = (base.width - TW) // 2, (base.height - TH) // 2
+    base = base.crop((l, t, l + TW, t + TH))
+    base = Image.blend(base, Image.new("RGB", base.size, (0, 0, 0)), 0.5).convert("RGBA")
+    ov = Image.new("RGBA", (TW, TH), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+    d.rectangle([0, 0, 16, TH], fill=(225, 170, 60, 255))
+    en = sh["title"].replace("#Shorts", "").strip()
+    f = v2.latin(88); y = 560
+    for ln in v2.wrap(d, en, f, TW - 140)[:5]:
+        v2.draw_c(d, ln, f, TW / 2, y, (255, 214, 80, 255), False, stroke=7); y += 108
+    ur = data.get("thumb_ur", "")
+    if ur: v2.draw_c(d, ur, v2.urdu(130), TW / 2, 200, (255, 255, 255, 255), True, stroke=6)
+    v2.draw_c(d, "TAREEKH KI KAHANI", v2.latin(44), TW / 2, TH - 220, (255, 255, 255, 235), False, stroke=3)
+    Image.alpha_composite(base, ov).convert("RGB").save(out, quality=94)
 
 
 def missing_takes(e):
