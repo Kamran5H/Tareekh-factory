@@ -9,6 +9,7 @@ tk001 | 1. Who are the Pashtuns (Pathans)? | saved 2026-11-10 | rendered 2026-11
 
 SCRIPT SAVED (waiting for RENDER.bat)
 ------------------------------------------------------------
+tk011 | New order 2. Khalid bin Walid | saved 2026-11-28
 tk010 | New order 1. First Anglo-Afghan War (1839-1842) | saved 2026-11-24
 tk009 | 9. Greco-Bactrian Kingdom - Greeks in Afghanistan | saved 2026-11-21
 tk008 | 8. Alexander the Great in Afghanistan and the Swat-Bajaur campaigns | saved 2026-11-16

@@ -1,0 +1,64 @@
+TK011 - UPLOAD DETAILS  (topic: new order #2 - Khalid bin Walid, Islamic history)
+===========================================================
+
+TITLE (best, already used as the file name)
+Khalid bin Walid: The Sword of Allah – ख़ालिद बिन वलीद – خالد بن ولید، سیف اللہ
+
+OTHER TITLE OPTIONS
+2. Did Khalid bin Walid Never Lose a Battle? – क्या ख़ालिद कभी नहीं हारे – کیا خالد بن ولید کبھی نہیں ہارے؟
+3. Why Umar Removed Khalid bin Walid – उमर ने ख़ालिद को क्यों हटाया – حضرت عمر نے خالد بن ولید کو کیوں ہٹایا
+4. The Desert March, Yarmouk and the Last Words – रेगिस्तान, यरमूक और आख़िरी बात – صحرا کا سفر، یرموک اور آخری بات
+5. From Uhud to Yarmouk – उहुद से यरमूक तक – احد سے یرموک تک
+
+THUMBNAIL
+Made by RENDER.bat: big Urdu words خالد بن ولید + "KHALID BIN WALID" + "Uhud · Yarmouk · Sword of Allah".
+(Neutral picture only: the Khalid ibn al-Walid Mosque in Homs, desert, Mount Uhud, Yarmouk River. NO faces or drawings of the Prophet, companions or any religious figure; no flags, no fighters.)
+
+DESCRIPTION  (paste; replace the CHAPTERS block with the file tk011_chapters.txt made by RENDER.bat)
+-----------------------------------------------------------
+Khalid bin Walid fought against the Muslims at Uhud, accepted Islam around 8 AH, and was called Sayf Allah, the Sword of Allah. This video follows his life from Mecca to Mu'tah, the Ridda wars, Iraq, the desert march to Syria and Yarmouk, then asks why Hazrat Umar removed him from command and what his last words were. Early Muslim sources (Tabari, Baladhuri, Ibn Kathir) and modern historians kept apart, with the debates marked.
+ख़ालिद बिन वलीद उहुद में मुसलमानों के ख़िलाफ़ लड़े, फिर लगभग 8 हिजरी में इस्लाम लाए और सैफ़ुल्लाह कहलाए। यह वीडियो मक्का से मोता, रिद्दा की जंगों, इराक़, शाम के रेगिस्तानी सफ़र और यरमूक तक उनकी ज़िंदगी देखता है, फिर पूछता है कि हज़रत उमर ने उन्हें कमान से क्यों हटाया और उनकी आख़िरी बात क्या थी।
+خالد بن ولید احد میں مسلمانوں کے خلاف لڑے، پھر آٹھ ہجری کے قریب اسلام لائے اور سیف اللہ کہلائے۔ یہ ویڈیو مکہ سے موتہ، ردہ کی جنگوں، عراق، شام کے صحرائی سفر اور یرموک تک ان کی زندگی دیکھتی ہے، پھر پوچھتی ہے کہ حضرت عمر رضی اللہ عنہ نے انہیں کمان سے کیوں ہٹایا اور ان کی آخری بات کیا تھی۔ ابتدائی مسلم ذرائع (طبری، بلاذری، ابن کثیر) اور جدید مؤرخین الگ الگ، اور بحثیں صاف بتائی گئی ہیں۔
+
+CHAPTERS
+(paste from tk011_chapters.txt)
+
+SOURCES (main)
+- al-Tabari, History of the Prophets and Kings; al-Baladhuri, Futuh al-Buldan; al-Waqidi; Ibn Kathir, al-Bidaya wa al-Nihaya
+- Encyclopaedia Britannica, "Khalid ibn al-Walid": https://www.britannica.com/biography/Khalid-ibn-al-Walid
+- Wikipedia: Khalid ibn al-Walid; Dismissal and death of Khalid ibn al-Walid; Battle of Yarmouk; Battle of Mu'tah; Battle of Uhud; Ridda wars; Battle of Walaja; Battle of Ullais; Battle of Ajnadayn; Siege of Damascus (634)
+- World History Encyclopedia, "Battle of Yarmouk": https://www.worldhistory.org/Battle_of_Yarmouk/
+- Walter Kaegi, Byzantium and the Early Islamic Conquests; Fred Donner, The Early Islamic Conquests; Ryan J. Lynch (on the desert march as a literary construct)
+- Medievalists.net, "Khalid ibn al-Walid": https://www.medievalists.net/2020/10/sword-god-khalid-ibn-al-walid/
+
+#KhalidBinWalid #IslamicHistory #Yarmouk #TareekhKiKahani #History
+
+TAGS (15)
+khalid bin walid, sword of allah, sayf allah khalid, battle of yarmouk, battle of uhud, battle of mutah, ridda wars, khalid bin walid desert march, umar dismissed khalid, khalid bin walid death homs, islamic history urdu, rashidun caliphate, abu bakr umar, tareekh ki kahani, urdu documentary
+
+PINNED COMMENT
+آپ کے خیال میں خالد بن ولید کی کہانی کا سب سے بڑا سبق کیا ہے؟ احترام کے ساتھ لکھیں، اور کسی قوم یا مذہب کی توہین سے بچیں۔
+Main sources: Tabari, Baladhuri, Ibn Kathir, Britannica, World History Encyclopedia, modern historians. Full list in the description.
+
+SUBTITLES TO UPLOAD (YouTube Studio > Subtitles > Add language)
+- Urdu: tk011_subtitles_Urdu.srt
+- English: tk011_subtitles_English.srt
+
+FACT-CHECK TABLE
+Claim | Source | Confidence
+Born in Mecca, Banu Makhzum; birth year uncertain (about 585-592) | Wikipedia; World History Encyclopedia | medium (said "uncertain")
+Commanded Quraysh cavalry (right wing) at Uhud, 625; flanked after archers left their post | Early sources; Wikipedia | high (tradition, said as tradition)
+Accepted Islam about 8 AH (629) | Wikipedia; Wikishia; Medievalists | high
+Mu'tah 629: three commanders fell; Khalid took command and withdrew the army; title Sayf Allah | Wikipedia; Muslim tradition | medium-high (victory or withdrawal debated, said so)
+Mecca 630, Hunayn 630 | standard chronology | high
+Ridda wars: Najd (Tulayha), Yamama (Musaylima), 632-633 | Wikipedia; Britannica | high
+Many Qur'an memorisers died at Yamama | Muslim tradition (said as tradition) | medium
+Iraq 633-634: Walaja, Ullais, Hira; Hira treaty for annual payment | Wikipedia; Britannica | medium-high (order of events debated)
+Desert march to Syria 634 | Tradition; Britannica; Lynch doubts it as literary construct (said in video) | disputed
+Ajnadayn 634; Damascus 634-635; Fahl 634 or 635 | Wikipedia | medium-high
+Yarmouk 15-20 August 636; Vahan; Muslims outnumbered; army sizes vary | World History Encyclopedia | high on date; numbers disputed
+Khalid's mobile cavalry unit at Yarmouk | tradition | medium
+Dismissed by Umar c. 17 AH (638); reasons: spoils (Ibn Kathir), fear of credit to man (tradition); Britannica: reasons unknown | Wikipedia; Britannica | high on dismissal; reason disputed
+Died 21 AH (642); Homs or Medina disputed; tomb in Homs mosque claimed | Wikipedia; Everything Everywhere | high that it is disputed
+Last words about dying on his bed | Muslim tradition (said as tradition) | medium
+"Never lost a battle" | popular claim (said "it is said") | medium-low
