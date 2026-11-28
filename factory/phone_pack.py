@@ -35,7 +35,7 @@ h1{color:#e8c15a;font-size:18px;margin:6px 0}.tabs{display:flex;gap:6px;position
 .ur{direction:rtl;text-align:right;font:26px/2.3 'Noto Nastaliq Urdu','Jameel Noori Nastaleeq','Noto Naskh Arabic',serif;margin:6px 0}
 .bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.bar button,.bar label{padding:14px 18px;border-radius:10px;border:0;font-size:18px;font-weight:bold}
 .r{background:#d9482f;color:#fff;flex:2}.r.stop{background:#fff;color:#d9482f}.p,.d{background:#2c241a;color:#f3e6c8;border:1px solid #3b3124!important;flex:1}
-.alt{font-size:13px;color:#a8997a;margin-top:8px}.alt label{padding:6px 10px!important;font-size:13px!important;background:#2c241a;border:1px solid #3b3124;border-radius:8px;color:#f3e6c8}
+.b{font-size:13px;padding:3px 8px;border-radius:6px;margin-left:6px}.red{background:#d9482f;color:#fff}.grn{background:#3d7a41;color:#fff}.gry{background:#3b3124;color:#a8997a}.p:disabled{opacity:.35}.sc.ok{background:#1c2a1d}.alt{font-size:13px;color:#a8997a;margin-top:8px}.alt label{padding:6px 10px!important;font-size:13px!important;background:#2c241a;border:1px solid #3b3124;border-radius:8px;color:#f3e6c8}
 .msg{background:#2c241a;padding:10px;border-radius:8px;font-size:14px;margin:8px 0}.foot{position:fixed;left:0;right:0;bottom:0;background:#211b14;padding:10px;border-top:1px solid #3b3124;display:flex;gap:8px}
 .foot button{flex:1;padding:14px;border-radius:10px;border:0;background:#e8c15a;color:#14110d;font-size:16px;font-weight:bold}</style></head><body>
 <h1>__TITLE__</h1><div class="msg">Tap <b>Record</b>, read the box, tap <b>Stop</b>. Each take is saved to your Downloads automatically (name like __EP___long_01). Quiet room, phone 15 cm away. Not happy? Tap Record again.</div>
@@ -52,21 +52,23 @@ function fname(pid,n,b){return EP+"_"+pid+"_"+String(n).padStart(2,"0")+"."+ext(
 function dl(pid,n,b){const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=fname(pid,n,b);document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000)}
 function saveAll(){const ks=Object.keys(takes);let i=0;(function nx(){if(i>=ks.length)return;const[k,n]=ks[i++].split("|");dl(k,+n,takes[ks[i-1]]);setTimeout(nx,900)})()}
 function draw(){
- $("tabs").innerHTML=PARTS.map((p,i)=>{const done=p.scenes.filter((_,j)=>takes[p.id+"|"+(j+1)]).length;return `<button class="${i==cur?'on':''}" onclick="cur=${i};draw()">${p.short}<br><small>${done}/${p.scenes.length}</small></button>`}).join("");
- const p=PARTS[cur];$("list").innerHTML=p.scenes.map((s,j)=>{const n=j+1,k=p.id+"|"+n,has=takes[k],rec=recKey==k;
- return `<div class="sc ${rec?'rec':has?'ok':''}" id="c${n}"><div class="n">${p.name} - Box ${n} of ${p.scenes.length} ${has?'✓ recorded':''}</div>${s.feel?`<div class="feel">${s.feel}</div>`:''}<div class="ur">${s.ur}</div>
- <div class="bar"><button class="r ${rec?'stop':''}" onclick="tog('${p.id}',${n})">${rec?'■ Stop':has?'● Record again':'● Record'}</button>${has&&!rec?`<button class="p" onclick="play('${k}')">▶ Play</button>`:''}</div>
+ $("tabs").innerHTML=PARTS.map((p,i)=>{const done=p.scenes.filter((_,j)=>takes[p.id+"|"+(j+1)]).length;return `<button class="${i==cur?'on':''}" onclick="cur=${i};draw()">${p.short}<br><small>${done}/${p.scenes.length} done</small></button>`}).join("");
+ const p=PARTS[cur];$("list").innerHTML=p.scenes.map((s,j)=>{const n=j+1,k=p.id+"|"+n,has=takes[k],rec=recKey==k,pl=playKey==k;
+ const st=rec?'<span class="b red">● RECORDING...</span>':has?'<span class="b grn">✓ RECORDED</span>':'<span class="b gry">NOT RECORDED YET</span>';
+ return `<div class="sc ${rec?'rec':has?'ok':''}" id="c${n}"><div class="n">${p.name} - Box ${n} of ${p.scenes.length} ${st}</div>${s.feel?`<div class="feel">${s.feel}</div>`:''}<div class="ur">${s.ur}</div>
+ <div class="bar"><button class="r ${rec?'stop':''}" onclick="tog('${p.id}',${n})">${rec?'■ STOP recording':has?'● Record again':'● RECORD'}</button>
+ <button class="p" ${has&&!rec?'':'disabled'} onclick="play('${k}')">${pl?'■ STOP playing':'▶ PLAY'}</button></div>
  <div class="alt">Mic not working? <label>use phone recorder app<input type="file" accept="audio/*" capture hidden onchange="pick('${p.id}',${n},this)"></label></div></div>`}).join("")}
 async function tog(pid,n){const k=pid+"|"+n;
  if(recKey==k){mr.stop();return}
- if(recKey)return;
+ if(recKey)return;if(aud){aud.pause();aud=null;playKey=null}
  try{if(!stream)stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:true,channelCount:1}})}catch(e){alert("Microphone not allowed here. Use the small 'use phone recorder app' button under the box instead.");return}
  chunks=[];const types=["audio/mp4","audio/webm;codecs=opus","audio/webm"];const t=types.find(x=>window.MediaRecorder&&MediaRecorder.isTypeSupported(x));
  mr=new MediaRecorder(stream,t?{mimeType:t}:{});recKey=k;
  mr.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};
  mr.onstop=()=>{const b=new Blob(chunks,{type:mr.mimeType||t||"audio/webm"});takes[k]=b;put(k,b);dl(pid,n,b);recKey=null;draw();const nx=$("c"+(n+1));if(nx)nx.scrollIntoView({behavior:"smooth",block:"start"})};
  mr.start();try{navigator.wakeLock&&navigator.wakeLock.request("screen")}catch(e){}draw();$("c"+n).scrollIntoView({block:"start"})}
-function play(k){new Audio(URL.createObjectURL(takes[k])).play()}
+let playKey=null,aud=null;function play(k){if(aud){aud.pause();aud=null;const was=playKey;playKey=null;draw();if(was==k)return}aud=new Audio(URL.createObjectURL(takes[k]));playKey=k;aud.onended=()=>{playKey=null;aud=null;draw()};aud.play().catch(()=>{playKey=null;draw()});draw()}
 function pick(pid,n,el){const f=el.files[0];if(!f)return;const k=pid+"|"+n;takes[k]=f;put(k,f);dl(pid,n,f);draw()}
 idb().then(loadAll).then(draw);
 </script></body></html>"""
