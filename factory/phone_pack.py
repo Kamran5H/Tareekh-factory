@@ -103,12 +103,13 @@ def import_ep(ep):
     for pid, name, scenes in parts(d):
         folder = PH / ep / pid
         files = [f for f in folder.glob("*") if f.suffix.lower() in AUDIO] if folder.exists() else []
-        flat = {}
+        flat = {}                                   # tkNNN_<part>_NN.ext ; a re-take is saved by the phone as "... (1)", "... (2)" -> the highest copy is the newest
         for f in (PH / ep).glob("*"):
-            m = re.search(rf"_{pid}_(\d+)(?: \(\d+\))?$", f.stem)
+            m = re.search(rf"_{pid}_(\d+)\s*(?:\((\d+)\))?$", f.stem)
             if f.is_file() and f.suffix.lower() in AUDIO and m:
-                k = int(m.group(1))
-                if k not in flat or f.stat().st_mtime > flat[k].stat().st_mtime: flat[k] = f
+                k, c = int(m.group(1)), int(m.group(2) or 0)
+                if k not in flat or (c, f.stat().st_mtime) > flat[k][0]: flat[k] = ((c, f.stat().st_mtime), f)
+        flat = {k: v[1] for k, v in flat.items()}
         if flat: files = [flat[k] for k in sorted(flat)]
         if not files:
             continue
