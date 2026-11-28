@@ -42,7 +42,7 @@ h1{color:#e8c15a;font-size:18px;margin:6px 0}.tabs{display:flex;gap:6px;position
 <div class="msg" id="mic"></div><div class="tabs" id="tabs"></div><div id="list"></div>
 <div class="foot"><button onclick="saveAll()">Save all takes again</button></div>
 <script>
-const EP="__EP__",PARTS=__DATA__;let micBad=!(window.isSecureContext&&navigator.mediaDevices&&navigator.mediaDevices.getUserMedia&&window.MediaRecorder),why=micBad?'this page is opened as a local file':'',cur=0,stream=null,mr=null,chunks=[],recKey=null,takes={},db=null;
+const EP="__EP__",PARTS=__DATA__;let micBad=!(window.isSecureContext&&navigator.mediaDevices&&navigator.mediaDevices.getUserMedia&&window.MediaRecorder),why=micBad?(location.protocol=="https:"?"mic not available":"opened as a file, not a web link"):'',cur=0,stream=null,mr=null,chunks=[],recKey=null,takes={},db=null;
 const $=i=>document.getElementById(i);
 function idb(){return new Promise(r=>{try{const q=indexedDB.open("rec_"+EP,1);q.onupgradeneeded=()=>q.result.createObjectStore("t");q.onsuccess=()=>{db=q.result;r()};q.onerror=()=>r()}catch(e){r()}})}
 function put(k,b){try{db.transaction("t","readwrite").objectStore("t").put(b,k)}catch(e){}}
@@ -52,7 +52,7 @@ function fname(pid,n,b){return EP+"_"+pid+"_"+String(n).padStart(2,"0")+"."+ext(
 function dl(pid,n,b){const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=fname(pid,n,b);document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000)}
 function saveAll(){const ks=Object.keys(takes);let i=0;(function nx(){if(i>=ks.length)return;const[k,n]=ks[i++].split("|");dl(k,+n,takes[ks[i-1]]);setTimeout(nx,900)})()}
 function draw(){
- $("mic").innerHTML=micBad?'<b>Microphone is blocked on this page</b> ('+why+').<br>Fix: open <b>Chrome</b>, type this in the address bar exactly, and go:<br><b style="color:#e8c15a;word-break:break-all">file:///storage/emulated/0/Download/'+EP+'_script.html</b><br>Then tap RECORD and choose <b>Allow</b>. <button class="p" style="padding:6px 10px;font-size:14px" onclick="testMic()">Test microphone</button><br><small>Until then, RECORD opens your phone\'s own recorder instead.</small>':'Microphone ready: tap RECORD (allow the mic once), read, tap STOP, then Next.';
+ $("mic").innerHTML=micBad?'<b>Microphone is blocked on this page</b> ('+why+').<br>Open this page from its <b>web link (https://...)</b> in Chrome instead of from the downloaded file. <button class="p" style="padding:6px 10px;font-size:14px" onclick="testMic()">Test microphone</button>':'Microphone ready: tap RECORD (allow the mic once), read, tap STOP, then Next.';
  $("tabs").innerHTML=PARTS.map((p,i)=>{const done=p.scenes.filter((_,j)=>takes[p.id+"|"+(j+1)]).length;return `<button class="${i==cur?'on':''}" onclick="cur=${i};draw()">${p.short}<br><small>${done}/${p.scenes.length} done</small></button>`}).join("");
  const p=PARTS[cur];$("list").innerHTML=p.scenes.map((s,j)=>{const n=j+1,k=p.id+"|"+n,has=takes[k],rec=recKey==k,pl=playKey==k;
  const st=rec?'<span class="b red">● RECORDING...</span>':has?'<span class="b grn">✓ RECORDED</span>':'<span class="b gry">NOT RECORDED YET</span>';
@@ -86,7 +86,11 @@ def script(ep):
     PH.mkdir(exist_ok=True)
     out = PH / f"{ep}_script.html"
     out.write_text(page, encoding="utf-8")
-    print("Phone recorder page:", out)
+    web = ROOT / "phone"; web.mkdir(exist_ok=True)           # served by GitHub Pages: https://<user>.github.io/Tareekh-factory/phone/<ep>.html
+    (web / f"{ep}.html").write_text(page, encoding="utf-8")
+    pages = sorted(f.stem for f in web.glob("tk[0-9][0-9][0-9].html"))
+    (web / "index.html").write_text('<!DOCTYPE html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tareekh phone recorder</title><body style="background:#14110d;color:#f3e6c8;font:20px sans-serif;padding:20px"><h2>Tareekh Ki Kahani - phone recorder</h2>' + "".join(f'<p><a style="color:#e8c15a" href="{e}.html">Record {e}</a></p>' for e in pages), encoding="utf-8")
+    print("Phone recorder page:", out, "and", web / f"{ep}.html")
 
 
 def natural(p):
