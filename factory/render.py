@@ -532,6 +532,16 @@ def main():
     only = [re.sub(r"\D", "", a).zfill(3) for a in sys.argv[1:] if re.search(r"\d", a)]
     if only: eps = [e for e in eps if e.stem[2:] in only]; print("Rendering only:", ", ".join("tk" + o for o in only))
     if not eps: print("No episodes found in", EPIS); return
+    if not only:   # plain RENDER.bat: only episodes you have recorded (a long-video or Short voice file); others wait, no robot voice
+        def recorded(e):
+            d = RECS / e.stem
+            return d.exists() and any(d.rglob("*.wav"))
+        todo = []
+        for e in eps:
+            if recorded(e): todo.append(e)
+            else: print(f"  {e.stem}: no recording yet - skipped (record it, or run RENDER.bat {int(e.stem[2:])} to use the AI voice)")
+        eps = todo
+        if not eps: print("Nothing recorded to render."); return
     for e in eps:
         try: render(e)
         except Exception as ex: print(f"\n  ERROR in {e.stem}: {ex}")
