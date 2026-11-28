@@ -97,6 +97,18 @@ def natural(p):
     return [int(t) if t.isdigit() else t.lower() for t in re.split(r"(\d+)", p.stem)]
 
 
+def pick_newest(files):
+    """Box number = the last number in the file name; a re-take is saved by the phone as '... (1)', '... (2)' -> keep the newest copy of each box."""
+    best = {}
+    for f in files:
+        m = re.search(r"(\d+)\s*(?:\((\d+)\))?$", f.stem)
+        if not m: return sorted(files, key=lambda f: f.stat().st_mtime)
+        k, c = int(m.group(1)), int(m.group(2) or 0)
+        key = (c, f.stat().st_mtime)
+        if k not in best or key > best[k][0]: best[k] = (key, f)
+    return [best[k][1] for k in sorted(best)]
+
+
 def import_ep(ep):
     import v2
     d = load(ep); n_done = 0; problems = []
@@ -113,8 +125,7 @@ def import_ep(ep):
         if flat: files = [flat[k] for k in sorted(flat)]
         if not files:
             continue
-        digits = all(re.search(r"\d", f.stem) for f in files)
-        files.sort(key=natural if digits else (lambda f: f.stat().st_mtime))
+        files = pick_newest(files)
         if len(files) != len(scenes):
             problems.append(f"{name}: found {len(files)} files, need {len(scenes)} - skipped")
             continue
