@@ -29,4 +29,6 @@ tk012 | new order 3 | The Second Anglo-Afghan War – दूसरी एंग�
 
 tk013 | new order 4 | Salahuddin Ayyubi – सलाहुद्दीन अय्यूबी – صلاح الدین ایوبی | 2026-11-29
 
-NEXT: tk014 = The Durand Line
+tk014 | new order 5 | The Durand Line – डूरंड लाइन – ڈیورنڈ لائن | 2026-11-29
+
+NEXT: tk015 = Tariq bin Ziyad

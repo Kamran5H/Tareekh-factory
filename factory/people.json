@@ -824,5 +824,68 @@
 "role_ur": "درانی سلطنت کا بانی، 1747 میں قندھار میں تاج پوشی",
 "years": "1722–1772",
 "sketch": 1
+},
+"mortimer durand": {
+"ur": "ہنری مورٹیمر ڈیورنڈ",
+"role": "Foreign Secretary of the Government of India",
+"role_ur": "ہندوستانی حکومت کے سیکرٹری خارجہ",
+"years": "1850–1924",
+"sketch": 1
+},
+"henry petty-fitzmaurice, 5th marquess of lansdowne": {
+"ur": "لارڈ لینس ڈاؤن",
+"role": "Viceroy of India, 1888–1894",
+"role_ur": "وائسرائے ہند، ۱۸۸۸–۱۸۹۴",
+"years": "1845–1927",
+"sketch": 1
+},
+"habibullah khan": {
+"ur": "امیر حبیب اللہ خان",
+"role": "Emir of Afghanistan, son of Abdur Rahman",
+"role_ur": "امیرِ افغانستان، عبدالرحمن کے بیٹے",
+"years": "1872–1919",
+"sketch": 1
+},
+"amanullah khan": {
+"ur": "امان اللہ خان",
+"role": "Emir, later King of Afghanistan",
+"role_ur": "امیر، بعد میں بادشاہِ افغانستان",
+"years": "1892–1960",
+"sketch": 1
+},
+"mohammad daoud khan": {
+"ur": "محمد داؤد خان",
+"role": "Prime Minister, later President of Afghanistan",
+"role_ur": "وزیرِ اعظم، بعد میں صدرِ افغانستان",
+"years": "1909–1978",
+"sketch": 1
+},
+"abdul ghaffar khan": {
+"ur": "عبدالغفار خان",
+"role": "Pashtun leader of the Khudai Khidmatgar",
+"role_ur": "پشتون رہنما، خدائی خدمتگار تحریک",
+"years": "1890–1988",
+"sketch": 1
+},
+"muhammad ali jinnah": {
+"ur": "محمد علی جناح",
+"role": "Founder and first Governor-General of Pakistan",
+"role_ur": "بانیٔ پاکستان، پہلے گورنر جنرل",
+"years": "1876–1948",
+"sketch": 1
+},
+"george curzon, 1st marquess curzon of kedleston": {
+"ur": "لارڈ کرزن",
+"role": "Viceroy of India, 1899–1905",
+"role_ur": "وائسرائے ہند، ۱۸۹۹–۱۹۰۵",
+"years": "1859–1925",
+"sketch": 1
+},
+"tariq ibn ziyad": {
+"ur": "طارق بن زیاد",
+"role": "Muslim commander of the conquest of Spain",
+"role_ur": "فاتحِ اندلس، اسلامی سپہ سالار",
+"years": "d. c. 720",
+"sketch": 0
 }
 }

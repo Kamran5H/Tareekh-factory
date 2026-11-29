@@ -1,0 +1,64 @@
+TK014 - UPLOAD DETAILS  (topic: new order #5 - The Durand Line)
+===========================================================
+
+TITLE (best, already used as the file name)
+The Durand Line – डूरंड लाइन – ڈیورنڈ لائن
+
+OTHER TITLE OPTIONS
+2. Durand Line Explained: Pakistan's and Afghanistan's Positions – डूरंड लाइन: दोनों का मौक़िफ़ – ڈیورنڈ لائن: دونوں کے مؤقف
+3. 12 November 1893: One Page, Seven Articles – १२ नवंबर १८९३ – بارہ نومبر ۱۸۹۳: ایک صفحہ، سات شقیں
+4. How the Durand Line Divided the Pashtuns – डूरंड लाइन और पश्तून – ڈیورنڈ لائن اور پشتون
+5. Did the Durand Agreement Expire in 1993? – क्या डूरंड समझौता ख़त्म हुआ – کیا ڈیورنڈ معاہدہ ختم ہوا؟
+
+THUMBNAIL
+Made by RENDER.bat: big Urdu words ڈیورنڈ لائن + "THE DURAND LINE" + "1893 · Kabul · Pakistan and Afghanistan".
+(Neutral pictures only: maps, Khyber Pass, Torkham, Kabul, documents. No flags of any banned group; no fighters.)
+
+DESCRIPTION  (paste; replace the CHAPTERS block with the file tk014_chapters.txt made by RENDER.bat)
+-----------------------------------------------------------
+The Durand Line is the roughly 2,640 km frontier between Pakistan and Afghanistan. It goes back to a one-page agreement signed in Kabul on 12 November 1893 by Sir Henry Mortimer Durand and Amir Abdur Rahman Khan. This video explains the Great Game background, the agreement, the demarcation of 1894-1896, the treaties of 1905, 1919 and 1921, the divided tribes, 1947, and the positions of Pakistan and Afghanistan. Both positions are given in their own words, and the disputed points are marked as disputed.
+डूरंड लाइन पाकिस्तान और अफ़ग़ानिस्तान के बीच लगभग २,६४० किलोमीटर की सरहद है। यह १२ नवंबर १८९३ को काबुल में सर हेनरी मॉर्टिमर डूरंड और अमीर अब्दुर रहमान ख़ान के एक पन्ने के समझौते से शुरू होती है। इस वीडियो में ग्रेट गेम की पृष्ठभूमि, समझौता, १८९४-१८९६ की निशानदेही, १९०५, १९१९ और १९२१ के समझौते, बँटे हुए क़बीले, १९४७ और दोनों मुल्कों का मौक़िफ़ दोनों की अपनी बात के साथ है।
+ڈیورنڈ لائن پاکستان اور افغانستان کے درمیان تقریباً ۲٬۶۴۰ کلومیٹر لمبی سرحد ہے۔ اس کی بنیاد ۱۲ نومبر ۱۸۹۳ کو کابل میں سر ہنری مورٹیمر ڈیورنڈ اور امیر عبدالرحمن خان کے ایک صفحے کے معاہدے پر ہے۔ یہ ویڈیو عظیم کھیل کا پس منظر، معاہدہ، ۱۸۹۴ تا ۱۸۹۶ کی نشان بندی، ۱۹۰۵، ۱۹۱۹ اور ۱۹۲۱ کے معاہدے، بٹے ہوئے قبیلے، ۱۹۴۷ اور پاکستان اور افغانستان کے مؤقف کو دونوں کی اپنی بات کے ساتھ بتاتی ہے۔ جن باتوں پر اختلاف ہے، انہیں صاف بتایا گیا ہے۔
+
+CHAPTERS
+(paste from tk014_chapters.txt)
+
+SOURCES (main)
+- Wikipedia: Durand Line; Treaty of Rawalpindi; Great Game; North-West Frontier Province (1901-1955); Pashtunistan
+- Text of the 1893 agreement (Wikisource) and Aitchison's Collection of Treaties (Qatar Digital Library, Durand correspondence and demarcation notes): https://en.wikisource.org/wiki/Durand_Line_Agreement
+- Encyclopaedia Britannica, "Durand Line": https://www.britannica.com/event/Durand-Line
+- EUAA Pakistan country focus, "Relations with Afghanistan" (2025-2026 border events): https://www.euaa.europa.eu/pakistan-country-focus/22-regional-context
+
+#DurandLine #Pakistan #Afghanistan #Pashtun #TareekhKiKahani #History
+
+TAGS (15)
+durand line, durand line urdu, durand line history, durand line agreement 1893, pakistan afghanistan border, pashtun history, abdur rahman khan, mortimer durand, great game, treaty of rawalpindi, pashtunistan, torkham, afghanistan history urdu, tareekh ki kahani, urdu documentary
+
+PINNED COMMENT
+آپ کے خیال میں دونوں ملک اس مسئلے کو بات چیت سے کیسے حل کر سکتے ہیں؟ احترام کے ساتھ لکھیں، اور کسی قوم یا مذہب کی توہین سے بچیں۔
+Main sources: the text of the 1893 agreement, Aitchison's Collection of Treaties, Britannica, Wikipedia (Durand Line), and the EUAA Pakistan country focus for 2025-2026. Full list in the description.
+
+SUBTITLES TO UPLOAD (YouTube Studio > Subtitles > Add language)
+- Urdu: tk014_subtitles_Urdu.srt
+- English: tk014_subtitles_English.srt
+
+FACT-CHECK TABLE
+Claim | Source | Confidence
+Agreement signed 12 Nov 1893 in Kabul by Durand and Abdur Rahman; seven short articles; non-interference beyond the line | Wikipedia (Durand Line); Wikisource; Britannica | high
+Subsidy raised by six lakhs to eighteen lakhs a year | Aitchison via Qatar Digital Library (Agreement No. XII) | high
+Joint demarcation 1894-1896; about 1,300 km; Mohmand/Khyber section left; Domandi-Laram marked by British at the Amir's request; Kurram agreement Nov 1894 | Aitchison (Qatar Digital Library); Wikipedia | high
+Length about 2,640 km | Wikipedia; Al-Ahram; Drishti IAS | high ("about")
+Wakhan strip kept Russian and British Indian territory apart; Kafiristan/Nuristan on the Amir's side, taken 1895-96 | Wikipedia (Durand Line; Wakhan Corridor; Nuristan) | medium-high
+Habibullah confirmed earlier agreements in 1905; Treaty of Rawalpindi 8 Aug 1919; 1921 treaty | Wikipedia (Durand Line; Treaty of Rawalpindi) | high on dates; the reading of what they accepted is a Pakistani position (said so)
+NWFP created 1901 (Curzon); Frontier Crimes Regulation 1901; tribal areas merged into KP in 2018 | Wikipedia | high
+Afghanistan voted against Pakistan's UN membership Sept 1947 (later withdrawn); NWFP referendum July 1947 boycotted by the Khudai Khidmatgar | Wikipedia | high
+1949 Afghan declaration that it no longer felt bound by such agreements | Wikipedia (Durand Line) | medium-high (worded as "announced")
+No Afghan government has formally recognised it as an international border | Wikipedia; Drishti IAS; Al-Ahram | medium-high (stated as a general statement)
+"Expired in 1993" claim: agreement text has no time limit | Text of the agreement (Wikisource) | high
+Border closed 1961-63 | general history (Wikipedia: Pashtunistan; Afghanistan-Pakistan relations) | medium-high ("about two years")
+Fencing began about 2017 | Drishti IAS; EUAA | high
+Heavy clashes Oct 2025; Feb-Mar 2026 tension and closures; talks in Istanbul, Saudi Arabia and Urumqi | EUAA; Al-Jazeera and AFINTL via search | medium-high (no casualty numbers given in the narration; both sides' claims given as claims)
+
+NOTES FOR THE RECORDING
+- Read the two positions (scene 11) in exactly the same calm voice. Say "Pakistan says" and "Afghanistan says" clearly.
+- Scene 14 is about recent events: read the accusations as "it is said", not as facts.

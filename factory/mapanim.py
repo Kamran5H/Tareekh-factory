@@ -63,6 +63,14 @@ def _arc(a, b, n=60):
             for t in (i / n for i in range(n + 1))]
 
 
+def _find_line(name):
+    if name != "durand": return None
+    for r in _world().get("borders", []):                   # the border piece that runs from Chaman (south) to Torkham (north)
+        def near(la, lo): return any(abs(p[1] - la) < 0.35 and abs(p[0] - lo) < 0.35 for p in r)
+        if near(34.1, 71.1) and near(30.9, 66.4): return r
+    return None
+
+
 def _ease(t): t = max(0.0, min(1.0, t)); return t * t * (3 - 2 * t)
 
 
@@ -74,10 +82,13 @@ def map_frames(spec, frames, folder, W=1920, H=1080, fps=30):
     if routes in ("none", []): routes = []                  # "routes": "none" = only show the places, one after another, no lines
     regions = spec.get("regions") or []
     view = list(places) + [["", la, lo] for r in regions for la, lo in r["poly"]]
+    bline = _find_line(spec.get("line"))                    # "line": "durand" = the Pakistan-Afghanistan border drawn in gold, from the north-east to the south-west
+    if bline: view += [["", la, lo] for lo, la in (bline[0], bline[-1], bline[len(bline) // 2])]
     tight = spec.get("tight")                              # small area (a treaty, a battlefield): zoom in
     base, xy = _base(view, W, H, minx=3.0 if tight else 16.0, miny=1.8 if tight else 9.0)
     pts = [xy(p[1], p[2]) for p in places]
     rpoly = [[xy(la, lo) for la, lo in r["poly"]] for r in regions]
+    bpts = [xy(la, lo) for lo, la in bline][::-1] if bline else []
     arcs = [_arc(pts[a], pts[b]) if i % 2 == 0 else [(x, 2 * (pts[a][1] + (pts[b][1] - pts[a][1]) * n / 60) - y) for n, (x, y) in enumerate(_arc(pts[a], pts[b]))]
             for i, (a, b) in enumerate(routes)]              # every second line bends the other way, so lines do not lie on each other
     f_lab, f_title, f_sub = v2.latin(46), v2.latin(40), v2.latin(32)
@@ -109,6 +120,15 @@ def map_frames(spec, frames, folder, W=1920, H=1080, fps=30):
     for f in range(frames):
         t = f / fps
         im = base.copy().convert("RGBA"); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+        if bpts:
+            p = _ease((t - (0.8 if not arcs else t_in)) / 4.0)
+            if p > 0:
+                n = max(2, int(round(p * (len(bpts) - 1))) + 1); part = bpts[:n]
+                d.line(part, fill=(0, 0, 0, 160), width=18, joint="curve"); d.line(part, fill=GOLD + (255,), width=9, joint="curve")
+                hx, hy = part[-1]
+                if p < 1: d.ellipse([hx - 13, hy - 13, hx + 13, hy + 13], fill=WHITE + (255,))
+                if spec.get("line_label"):
+                    mx, my = bpts[len(bpts) // 2]; d.text((mx + 40, my - 20), spec["line_label"], font=f_reg, fill=WHITE + (int(255 * min(1, p * 2)),), stroke_width=5, stroke_fill=(0, 0, 0, 240))
         for i, poly in enumerate(rpoly):                       # coloured areas: "this part goes to them"
             a = _ease((t - t_reg - i * 1.4) / 0.9)
             if a <= 0: continue

@@ -772,5 +772,41 @@
 "lon": 51.0,
 "ur": "بحیرۂ قزوین",
 "half": 12
+},
+"parachinar": {
+"lat": 33.9,
+"lon": 70.1,
+"ur": "پارا چنار",
+"half": 5
+},
+"wakhan corridor": {
+"lat": 37.0,
+"lon": 73.0,
+"ur": "واخان",
+"half": 7
+},
+"nuristan province": {
+"lat": 35.3,
+"lon": 70.9,
+"ur": "نورستان",
+"half": 5
+},
+"sulaiman mountains": {
+"lat": 30.5,
+"lon": 69.8,
+"ur": "کوہِ سلیمان",
+"half": 7
+},
+"strait of gibraltar": {
+"lat": 35.97,
+"lon": -5.6,
+"ur": "آبنائے جبل الطارق",
+"half": 6
+},
+"islamabad": {
+"lat": 33.68,
+"lon": 73.05,
+"ur": "اسلام آباد",
+"half": 6
 }
 }
