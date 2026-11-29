@@ -173,6 +173,20 @@ def finish_draft(page, vid, when):
     schedule_in_dialog(page, when, vid); return True
 
 
+def short_cover_for(ep, ep_dir, f):
+    """The cover picture of this Short (made by RENDER.bat / COVERS.bat); made now if it is missing. None if it cannot be made."""
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent)); import render
+        data = json.loads((render.EPIS / f"{ep}.json").read_text(encoding="utf-8"))
+        for k, sh in enumerate(data.get("shorts", []), 1):
+            if render.safe_name(sh["title"]) == f.stem:
+                cv = ep_dir / "Shorts" / f"{ep}_short{k}_cover.jpg"
+                if not cv.exists(): render.short_cover(ep, data, sh, k, cv)
+                return cv
+    except Exception as e: log(f"(no cover for {f.name}: {e})")
+    return None
+
+
 def upload_one(page, f, meta, when, thumb=None, is_short=False, st=None):
     """st (dict) is filled while working: st["attached"]=True once the file is in YouTube (a private draft now exists),
     st["vid"]=its id. The caller uses it so that a failure later NEVER causes the same file to be uploaded again."""
@@ -386,7 +400,7 @@ def upload_episode(page, ep, ep_dir, long_at, shorts_at, gap):
         log(f"SHORT: {f.name}  ->  {when:%Y-%m-%d %H:%M}")
         st = {}
         try:
-            vid = upload_one(page, f, sm, when, is_short=True, st=st)
+            vid = upload_one(page, f, sm, when, thumb=short_cover_for(ep, ep_dir, f), is_short=True, st=st)
             done[f.name] = vid or "unknown"; done_f.write_text(json.dumps(done))
         except Exception:
             traceback.print_exc(); shot(page, f"{ep}_short{i}_fail")
