@@ -1,0 +1,776 @@
+{
+"kabul": {
+"lat": 34.53,
+"lon": 69.17,
+"ur": "کابل",
+"half": 6
+},
+"kandahar": {
+"lat": 31.61,
+"lon": 65.71,
+"ur": "قندھار",
+"half": 6
+},
+"quetta": {
+"lat": 30.18,
+"lon": 66.99,
+"ur": "کوئٹہ",
+"half": 6
+},
+"balkh": {
+"lat": 36.76,
+"lon": 66.9,
+"ur": "بلخ",
+"half": 6
+},
+"herat": {
+"lat": 34.35,
+"lon": 62.2,
+"ur": "ہرات",
+"half": 6
+},
+"ghazni": {
+"lat": 33.55,
+"lon": 68.42,
+"ur": "غزنی",
+"half": 6
+},
+"peshawar": {
+"lat": 34.01,
+"lon": 71.58,
+"ur": "پشاور",
+"half": 6
+},
+"jalalabad": {
+"lat": 34.43,
+"lon": 70.45,
+"ur": "جلال آباد",
+"half": 6
+},
+"mazar-i-sharif": {
+"lat": 36.71,
+"lon": 67.11,
+"ur": "مزارِ شریف",
+"half": 6
+},
+"bamyan": {
+"lat": 34.82,
+"lon": 67.82,
+"ur": "بامیان",
+"half": 6
+},
+"bamiyan": {
+"lat": 34.82,
+"lon": 67.82,
+"ur": "بامیان",
+"half": 6
+},
+"bagram": {
+"lat": 34.95,
+"lon": 69.27,
+"ur": "بگرام",
+"half": 6
+},
+"khyber pass": {
+"lat": 34.1,
+"lon": 71.15,
+"ur": "درۂ خیبر",
+"half": 5
+},
+"bolan pass": {
+"lat": 29.85,
+"lon": 67.4,
+"ur": "درۂ بولان",
+"half": 5
+},
+"khojak pass": {
+"lat": 30.88,
+"lon": 66.55,
+"ur": "درۂ خوجک",
+"half": 5
+},
+"hindu kush": {
+"lat": 35.5,
+"lon": 69.5,
+"ur": "ہندو کش",
+"half": 8
+},
+"kunduz": {
+"lat": 36.73,
+"lon": 68.86,
+"ur": "قندوز",
+"half": 6
+},
+"maymana": {
+"lat": 35.92,
+"lon": 64.78,
+"ur": "میمنہ",
+"half": 6
+},
+"sheberghan": {
+"lat": 36.67,
+"lon": 65.75,
+"ur": "شبرغان",
+"half": 6
+},
+"zhob": {
+"lat": 31.34,
+"lon": 69.45,
+"ur": "ژوب",
+"half": 5
+},
+"loralai": {
+"lat": 30.37,
+"lon": 68.6,
+"ur": "لورالائی",
+"half": 5
+},
+"sibi": {
+"lat": 29.54,
+"lon": 67.88,
+"ur": "سبی",
+"half": 5
+},
+"ziarat": {
+"lat": 30.38,
+"lon": 67.73,
+"ur": "زیارت",
+"half": 5
+},
+"chaman": {
+"lat": 30.92,
+"lon": 66.45,
+"ur": "چمن",
+"half": 5
+},
+"kalat": {
+"lat": 29.03,
+"lon": 66.59,
+"ur": "قلات",
+"half": 6
+},
+"kalat, balochistan": {
+"lat": 29.03,
+"lon": 66.59,
+"ur": "قلات",
+"half": 6
+},
+"gwadar": {
+"lat": 25.12,
+"lon": 62.32,
+"ur": "گوادر",
+"half": 7
+},
+"multan": {
+"lat": 30.2,
+"lon": 71.47,
+"ur": "ملتان",
+"half": 7
+},
+"kohat": {
+"lat": 33.59,
+"lon": 71.44,
+"ur": "کوہاٹ",
+"half": 5
+},
+"torkham": {
+"lat": 34.1,
+"lon": 71.09,
+"ur": "طورخم",
+"half": 5
+},
+"spin boldak": {
+"lat": 31.0,
+"lon": 66.4,
+"ur": "سپین بولدک",
+"half": 5
+},
+"landi kotal": {
+"lat": 34.1,
+"lon": 71.15,
+"ur": "لنڈی کوتل",
+"half": 5
+},
+"waziristan": {
+"lat": 32.6,
+"lon": 69.8,
+"ur": "وزیرستان",
+"half": 6
+},
+"pishin district": {
+"lat": 30.58,
+"lon": 67.0,
+"ur": "پشین",
+"half": 5
+},
+"damascus": {
+"lat": 33.51,
+"lon": 36.29,
+"ur": "دمشق",
+"half": 8
+},
+"aleppo": {
+"lat": 36.2,
+"lon": 37.16,
+"ur": "حلب",
+"half": 8
+},
+"homs": {
+"lat": 34.73,
+"lon": 36.72,
+"ur": "حمص",
+"half": 8
+},
+"cairo": {
+"lat": 30.04,
+"lon": 31.24,
+"ur": "قاہرہ",
+"half": 9
+},
+"alexandria": {
+"lat": 31.2,
+"lon": 29.92,
+"ur": "اسکندریہ",
+"half": 9
+},
+"jerusalem": {
+"lat": 31.77,
+"lon": 35.21,
+"ur": "یروشلم (بیت المقدس)",
+"half": 5
+},
+"old city of jerusalem": {
+"lat": 31.78,
+"lon": 35.23,
+"ur": "یروشلم کا قدیم شہر",
+"half": 5
+},
+"acre, israel": {
+"lat": 32.93,
+"lon": 35.08,
+"ur": "عکہ",
+"half": 5
+},
+"old city of acre": {
+"lat": 32.93,
+"lon": 35.07,
+"ur": "عکہ",
+"half": 5
+},
+"jaffa": {
+"lat": 32.05,
+"lon": 34.75,
+"ur": "یافا",
+"half": 5
+},
+"tikrit": {
+"lat": 34.61,
+"lon": 43.68,
+"ur": "تکریت",
+"half": 8
+},
+"mosul": {
+"lat": 36.34,
+"lon": 43.13,
+"ur": "موصل",
+"half": 8
+},
+"ascalon": {
+"lat": 31.66,
+"lon": 34.55,
+"ur": "عسقلان",
+"half": 5
+},
+"ramla": {
+"lat": 31.93,
+"lon": 34.87,
+"ur": "رملہ",
+"half": 5
+},
+"tyre, lebanon": {
+"lat": 33.27,
+"lon": 35.2,
+"ur": "صور",
+"half": 5
+},
+"kerak castle": {
+"lat": 31.18,
+"lon": 35.7,
+"ur": "کرک",
+"half": 5
+},
+"horns of hattin": {
+"lat": 32.8,
+"lon": 35.45,
+"ur": "حطین",
+"half": 4
+},
+"battle of hattin": {
+"lat": 32.8,
+"lon": 35.45,
+"ur": "حطین",
+"half": 4
+},
+"sea of galilee": {
+"lat": 32.82,
+"lon": 35.59,
+"ur": "بحیرۂ گلیل",
+"half": 4
+},
+"galilee": {
+"lat": 32.85,
+"lon": 35.4,
+"ur": "گلیل",
+"half": 5
+},
+"medina": {
+"lat": 24.47,
+"lon": 39.61,
+"ur": "مدینہ منورہ",
+"half": 9
+},
+"mecca": {
+"lat": 21.42,
+"lon": 39.83,
+"ur": "مکہ مکرمہ",
+"half": 9
+},
+"taif": {
+"lat": 21.27,
+"lon": 40.42,
+"ur": "طائف",
+"half": 8
+},
+"palmyra": {
+"lat": 34.55,
+"lon": 38.27,
+"ur": "تدمر",
+"half": 8
+},
+"al-hirah": {
+"lat": 31.99,
+"lon": 44.47,
+"ur": "حیرہ",
+"half": 8
+},
+"euphrates": {
+"lat": 34.0,
+"lon": 41.0,
+"ur": "دریائے فرات",
+"half": 9
+},
+"yarmouk river": {
+"lat": 32.7,
+"lon": 35.95,
+"ur": "دریائے یرموک",
+"half": 5
+},
+"golan heights": {
+"lat": 33.0,
+"lon": 35.8,
+"ur": "گولان",
+"half": 5
+},
+"najd": {
+"lat": 24.7,
+"lon": 46.7,
+"ur": "نجد",
+"half": 10
+},
+"syria": {
+"lat": 34.8,
+"lon": 38.9,
+"ur": "شام",
+"half": 9
+},
+"arabian peninsula": {
+"lat": 24.0,
+"lon": 45.0,
+"ur": "جزیرہ نمائے عرب",
+"half": 16
+},
+"mu'tah": {
+"lat": 31.1,
+"lon": 35.7,
+"ur": "موتہ",
+"half": 5
+},
+"persepolis": {
+"lat": 29.93,
+"lon": 52.89,
+"ur": "تخت جمشید",
+"half": 8
+},
+"pasargadae": {
+"lat": 30.2,
+"lon": 53.17,
+"ur": "پاسارگاد",
+"half": 8
+},
+"babylon": {
+"lat": 32.54,
+"lon": 44.42,
+"ur": "بابل",
+"half": 9
+},
+"ecbatana": {
+"lat": 34.8,
+"lon": 48.51,
+"ur": "ہمدان",
+"half": 8
+},
+"samarkand": {
+"lat": 39.65,
+"lon": 66.96,
+"ur": "سمرقند",
+"half": 7
+},
+"bukhara": {
+"lat": 39.77,
+"lon": 64.42,
+"ur": "بخارا",
+"half": 7
+},
+"merv": {
+"lat": 37.66,
+"lon": 62.19,
+"ur": "مرو",
+"half": 8
+},
+"khujand": {
+"lat": 40.28,
+"lon": 69.62,
+"ur": "خجند",
+"half": 6
+},
+"taxila": {
+"lat": 33.74,
+"lon": 72.79,
+"ur": "ٹیکسلا",
+"half": 5
+},
+"ai-khanoum": {
+"lat": 37.16,
+"lon": 69.4,
+"ur": "آئی خانم",
+"half": 5
+},
+"tillya tepe": {
+"lat": 36.72,
+"lon": 65.74,
+"ur": "تلیا تپہ",
+"half": 5
+},
+"gonur depe": {
+"lat": 38.2,
+"lon": 62.0,
+"ur": "گونور ٹیپے",
+"half": 7
+},
+"mehrgarh": {
+"lat": 29.38,
+"lon": 67.62,
+"ur": "مہر گڑھ",
+"half": 5
+},
+"harappa": {
+"lat": 30.63,
+"lon": 72.86,
+"ur": "ہڑپہ",
+"half": 7
+},
+"sardis": {
+"lat": 38.48,
+"lon": 28.04,
+"ur": "ساردیس",
+"half": 8
+},
+"susa": {
+"lat": 32.19,
+"lon": 48.26,
+"ur": "شوش",
+"half": 8
+},
+"palace of darius in susa": {
+"lat": 32.19,
+"lon": 48.26,
+"ur": "شوش",
+"half": 8
+},
+"isfahan": {
+"lat": 32.65,
+"lon": 51.67,
+"ur": "اصفہان",
+"half": 8
+},
+"kerman": {
+"lat": 30.28,
+"lon": 57.08,
+"ur": "کرمان",
+"half": 8
+},
+"delhi": {
+"lat": 28.61,
+"lon": 77.21,
+"ur": "دہلی",
+"half": 8
+},
+"lucknow": {
+"lat": 26.85,
+"lon": 80.95,
+"ur": "لکھنؤ",
+"half": 8
+},
+"mumbai": {
+"lat": 19.08,
+"lon": 72.88,
+"ur": "ممبئی",
+"half": 8
+},
+"simla": {
+"lat": 31.1,
+"lon": 77.17,
+"ur": "شملہ",
+"half": 7
+},
+"charikar": {
+"lat": 35.02,
+"lon": 69.17,
+"ur": "چاریکار",
+"half": 5
+},
+"gandamak": {
+"lat": 34.28,
+"lon": 70.66,
+"ur": "گندمک",
+"half": 5
+},
+"jam, afghanistan": {
+"lat": 34.4,
+"lon": 64.52,
+"ur": "جام",
+"half": 6
+},
+"maiwand": {
+"lat": 31.58,
+"lon": 64.35,
+"ur": "میوند",
+"half": 6
+},
+"shikarpur": {
+"lat": 27.96,
+"lon": 68.64,
+"ur": "شکارپور",
+"half": 7
+},
+"tashkent": {
+"lat": 41.3,
+"lon": 69.24,
+"ur": "تاشقند",
+"half": 7
+},
+"antioch": {
+"lat": 36.2,
+"lon": 36.16,
+"ur": "انطاکیہ",
+"half": 8
+},
+"seleucia on the tigris": {
+"lat": 33.09,
+"lon": 44.52,
+"ur": "سلوقیہ",
+"half": 9
+},
+"zhob valley": {
+"lat": 31.34,
+"lon": 69.45,
+"ur": "ژوب",
+"half": 5
+},
+"ghor province": {
+"lat": 34.0,
+"lon": 64.5,
+"ur": "غور",
+"half": 7
+},
+"badakhshan": {
+"lat": 37.0,
+"lon": 71.0,
+"ur": "بدخشاں",
+"half": 7
+},
+"badakhshan province": {
+"lat": 37.0,
+"lon": 71.0,
+"ur": "بدخشاں",
+"half": 7
+},
+"kurram valley": {
+"lat": 33.7,
+"lon": 70.1,
+"ur": "وادیٔ کرم",
+"half": 5
+},
+"swat valley": {
+"lat": 35.0,
+"lon": 72.4,
+"ur": "وادیٔ سوات",
+"half": 5
+},
+"panjshir valley": {
+"lat": 35.3,
+"lon": 69.5,
+"ur": "وادیٔ پنجشیر",
+"half": 5
+},
+"panjshir": {
+"lat": 35.3,
+"lon": 69.5,
+"ur": "پنجشیر",
+"half": 5
+},
+"helmand river": {
+"lat": 31.2,
+"lon": 64.2,
+"ur": "دریائے ہلمند",
+"half": 8
+},
+"amu darya": {
+"lat": 37.5,
+"lon": 67.0,
+"ur": "دریائے آمو",
+"half": 9
+},
+"indus river": {
+"lat": 28.0,
+"lon": 69.0,
+"ur": "دریائے سندھ",
+"half": 10
+},
+"kabul river": {
+"lat": 34.4,
+"lon": 70.0,
+"ur": "دریائے کابل",
+"half": 6
+},
+"makran": {
+"lat": 26.0,
+"lon": 62.0,
+"ur": "مکران",
+"half": 8
+},
+"balochistan": {
+"lat": 28.5,
+"lon": 65.5,
+"ur": "بلوچستان",
+"half": 9
+},
+"balochistan, pakistan": {
+"lat": 28.5,
+"lon": 65.5,
+"ur": "بلوچستان",
+"half": 9
+},
+"sindh": {
+"lat": 26.0,
+"lon": 68.5,
+"ur": "سندھ",
+"half": 9
+},
+"punjab": {
+"lat": 31.0,
+"lon": 73.5,
+"ur": "پنجاب",
+"half": 8
+},
+"punjab, pakistan": {
+"lat": 31.0,
+"lon": 72.5,
+"ur": "پنجاب",
+"half": 8
+},
+"gandhara": {
+"lat": 34.2,
+"lon": 72.0,
+"ur": "گندھارا",
+"half": 7
+},
+"bactria": {
+"lat": 36.8,
+"lon": 67.0,
+"ur": "باختر (بلخ)",
+"half": 9
+},
+"arachosia": {
+"lat": 31.6,
+"lon": 65.7,
+"ur": "ارکوزیا",
+"half": 9
+},
+"sogdia": {
+"lat": 39.6,
+"lon": 67.5,
+"ur": "سغدیانہ",
+"half": 9
+},
+"margiana": {
+"lat": 37.6,
+"lon": 62.2,
+"ur": "مرگیانہ",
+"half": 9
+},
+"ariana": {
+"lat": 34.0,
+"lon": 64.0,
+"ur": "آریانا",
+"half": 12
+},
+"sistan": {
+"lat": 31.0,
+"lon": 61.5,
+"ur": "سیستان",
+"half": 8
+},
+"khyber pakhtunkhwa": {
+"lat": 34.0,
+"lon": 71.5,
+"ur": "خیبر پختونخوا",
+"half": 8
+},
+"afghanistan": {
+"lat": 33.9,
+"lon": 66.0,
+"ur": "افغانستان",
+"half": 12
+},
+"pakistan": {
+"lat": 30.0,
+"lon": 70.0,
+"ur": "پاکستان",
+"half": 14
+},
+"iran": {
+"lat": 32.0,
+"lon": 53.0,
+"ur": "ایران",
+"half": 16
+},
+"tajikistan": {
+"lat": 38.8,
+"lon": 71.0,
+"ur": "تاجکستان",
+"half": 10
+},
+"greater khorasan": {
+"lat": 35.5,
+"lon": 62.0,
+"ur": "خراسان",
+"half": 14
+},
+"caspian sea": {
+"lat": 41.0,
+"lon": 51.0,
+"ur": "بحیرۂ قزوین",
+"half": 12
+}
+}

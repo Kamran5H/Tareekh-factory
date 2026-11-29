@@ -472,7 +472,7 @@ def find_vid(ep, stem):
 
 
 def video_clip(src, frames, out):
-    vf = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},{GRADE},format=yuv420p"
+    vf = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},{GRADE},noise=alls=5:allf=t,format=yuv420p"
     run(["-stream_loop", "-1", "-i", src, "-vf", vf, "-frames:v", frames, "-an", "-c:v", "libx264", "-preset", PRESET,
          "-crf", CRF, "-pix_fmt", "yuv420p", "-r", FPS, out])
 
@@ -508,12 +508,12 @@ def cover2x(src, dst, w=W, h=H):
 
 
 MOTIONS = [
-    ("min(1+0.16*on/{F},1.16)", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),            # slow push in
-    ("1.14", "(iw-iw/zoom)*on/{F}", "ih/2-(ih/zoom/2)"),                             # pan right
-    ("max(1.16-0.16*on/{F},1)", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),            # pull out
-    ("1.14", "(iw-iw/zoom)*(1-on/{F})", "ih/2-(ih/zoom/2)"),                         # pan left
-    ("min(1+0.14*on/{F},1.14)", "(iw-iw/zoom)*0.25", "(ih-ih/zoom)*(0.9-0.8*on/{F})"),  # drift up-left
-    ("min(1+0.14*on/{F},1.14)", "(iw-iw/zoom)*0.75", "(ih-ih/zoom)*(0.1+0.8*on/{F})"),  # drift down-right
+    ("min(1+0.24*on/{F},1.24)", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),            # slow push in
+    ("1.2", "(iw-iw/zoom)*on/{F}", "ih/2-(ih/zoom/2)"),                             # pan right
+    ("max(1.24-0.24*on/{F},1)", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),            # pull out
+    ("1.2", "(iw-iw/zoom)*(1-on/{F})", "ih/2-(ih/zoom/2)"),                         # pan left
+    ("min(1+0.2*on/{F},1.2)", "(iw-iw/zoom)*0.25", "(ih-ih/zoom)*(0.9-0.8*on/{F})"),  # drift up-left
+    ("min(1+0.2*on/{F},1.2)", "(iw-iw/zoom)*0.75", "(ih-ih/zoom)*(0.1+0.8*on/{F})"),  # drift down-right
 ]
 TRANS = ["fade", "smoothleft", "dissolve", "smoothright", "slideleft", "fadeblack", "wipeleft", "circleopen"]
 GRADE = "eq=contrast=1.06:saturation=1.10:gamma=0.97,vignette=PI/5"
@@ -521,12 +521,14 @@ GRADE = "eq=contrast=1.06:saturation=1.10:gamma=0.97,vignette=PI/5"
 
 def shot_clip(img2x, frames, motion, out):
     z, x, y = [k.replace("{F}", str(frames)) for k in MOTIONS[motion % len(MOTIONS)]]
-    vf = f"zoompan=z='{z}':x='{x}':y='{y}':d={frames}:s={W}x{H}:fps={FPS},{GRADE},format=yuv420p"
+    vf = f"zoompan=z='{z}':x='{x}':y='{y}':d={frames}:s={W}x{H}:fps={FPS},{GRADE},noise=alls=5:allf=t,format=yuv420p"
     run(["-i", img2x, "-vf", vf, "-frames:v", frames, "-c:v", "libx264", "-preset", PRESET, "-crf", CRF,
          "-pix_fmt", "yuv420p", "-r", FPS, out])
 
 
 WM_PNG = [None]
+OVERLAYS_ON = os.environ.get("TK_OVERLAYS", "1") != "0"      # names/titles of people + locator maps  (TK_OVERLAYS=0 = off)
+SKETCH_ON = os.environ.get("TK_SKETCH", "1") != "0"          # pencil sketch of the main person
 
 
 def make_watermark(path):
@@ -1328,6 +1330,8 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
     fill_n = 0
     mood = "calm"; shot_no = 0
     tot_frames = 0
+    sketched, seen_people, seen_places = [False], set(), set()
+    import overlays
     for n, i in enumerate(idx, 1):
         sc = scenes[i - 1]; a, who = voices_raw[i]
         ch = chapter_of(sc); card_fr = int(round(CARD * FPS)) if ch else 0
@@ -1378,6 +1382,13 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
                     clip = sdir / f"shot{k}.mp4"; mapanim.map_clip(s["map"], fr, clip, sdir / f"map{k}"); clips.append(clip); continue
                 except Exception as e: log(f"    (map animation failed: {e} - picture/card used instead)")
             pic = find_pic(ep, s["stem"]); c2 = sdir / f"shot{k}_2x.jpg"
+            if pic and SKETCH_ON and i <= 4 and not sketched[0] and s.get("sketch") is not False:   # the main person of the video: pencil sketch
+                pe = overlays.person_for(s.get("search"))
+                if pe and pe.get("sketch"):
+                    try:
+                        clip = sdir / f"shot{k}.mp4"; overlays.sketch_clip(pic, fr, clip, sdir / f"sk{k}", FPS)
+                        clips.append(clip); sketched[0] = True; continue
+                    except Exception as e: log(f"    (pencil sketch failed: {e} - normal picture used)")
             if pic: cover2x(pic, c2)
             else:
                 bgp = sdir / f"shot{k}_bg.jpg"; card_bg(bgp, seed=shot_no, warm=(shot_no % 2 == 0))
@@ -1394,6 +1405,24 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
         mask = voiced_mask(a)
         cues_ur, cues_en = make_cues(sc, mask) if sc.get("narration_ur") else ([], [])
         ov = []
+        if OVERLAYS_ON:                                                 # name + title of every person, small locator map for every place
+            has_map = any(s.get("map") for s in shots); t0s = np.concatenate([[0], np.cumsum(vis)]) / FPS; loc_end = 0.0
+            for k, s in enumerate(shots):
+                if not s.get("search"): continue
+                ta, tb = float(t0s[k]), float(t0s[k + 1])
+                try:
+                    pe = overlays.person_for(s["search"]); pl = None if pe else overlays.place_for(s["search"])
+                    if pe and s["search"].lower() not in seen_people:
+                        seen_people.add(s["search"].lower())
+                        lp = sdir / f"lt{k}.png"
+                        overlays.lowerthird_png(pe["en"], pe.get("ur", ""), pe.get("role", ""), pe.get("role_ur", ""), pe.get("years", ""), lp)
+                        ov.append((str(lp), ta + 0.5, min(ta + 6.0, max(tb + 1.0, ta + 3.0)), True))
+                    elif pl and not has_map and s["search"].lower() not in seen_places and ta + 0.3 >= loc_end:
+                        seen_places.add(s["search"].lower())
+                        lp = sdir / f"loc{k}.png"
+                        overlays.locator_png(overlays.display_name(s["search"]), pl.get("ur", ""), pl["lat"], pl["lon"], pl.get("half", 7), lp)
+                        loc_end = ta + 5.2; ov.append((str(lp), ta + 0.4, ta + 5.2, True))
+                except Exception as e: log(f"    (overlay skipped: {e})")
         key = sc.get("key") or {}
         if not key and sc.get("text_on_screen"):
             parts = [p.strip() for p in sc["text_on_screen"].split("|")]

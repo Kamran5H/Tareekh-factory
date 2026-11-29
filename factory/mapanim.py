@@ -23,19 +23,19 @@ def _world():
     return _W[0]
 
 
-def _view(places, W, H):
+def _view(places, W, H, minx=16.0, miny=9.0):
     lats = [p[1] for p in places]; lons = [p[2] for p in places]
     lat0 = (min(lats) + max(lats)) / 2; lon0 = (min(lons) + max(lons)) / 2
     k = math.cos(math.radians(lat0))                       # shrink east-west so shapes look right at this latitude
-    span_x = max((max(lons) - min(lons)) * k * 1.7, 16.0); span_y = max((max(lats) - min(lats)) * 1.9, 9.0)
+    span_x = max((max(lons) - min(lons)) * k * 1.7, minx); span_y = max((max(lats) - min(lats)) * 1.9, miny)
     s = min(W / span_x, H / span_y)                        # pixels per degree
     def xy(lat, lon): return (W / 2 + (lon - lon0) * k * s, H / 2 - (lat - lat0) * s)
     box = (lon0 - W / 2 / s / k - 1, lon0 + W / 2 / s / k + 1, lat0 - H / 2 / s - 1, lat0 + H / 2 / s + 1)
     return xy, box
 
 
-def _base(places, W, H, SS=2):
-    xy, (x0, x1, y0, y1) = _view(places, W * SS, H * SS)
+def _base(places, W, H, SS=2, minx=16.0, miny=9.0):
+    xy, (x0, x1, y0, y1) = _view(places, W * SS, H * SS, minx, miny)
     im = Image.new("RGB", (W * SS, H * SS), SEA); d = ImageDraw.Draw(im)
     def seen(r):
         xs = [p[0] for p in r]; ys = [p[1] for p in r]
@@ -50,7 +50,7 @@ def _base(places, W, H, SS=2):
     for r in w["lakes"]:
         if seen(r): d.polygon([xy(la, lo) for lo, la in r], fill=SEA, outline=RIVER)
     im = im.resize((W, H), Image.LANCZOS)
-    xy1, _ = _view(places, W, H)
+    xy1, _ = _view(places, W, H, minx, miny)
     return im, xy1
 
 
@@ -72,8 +72,12 @@ def map_frames(spec, frames, folder, W=1920, H=1080, fps=30):
     routes = spec.get("routes")
     if routes is None: routes = [[0, j] for j in range(1, len(places))]
     if routes in ("none", []): routes = []                  # "routes": "none" = only show the places, one after another, no lines
-    base, xy = _base(places, W, H)
+    regions = spec.get("regions") or []
+    view = list(places) + [["", la, lo] for r in regions for la, lo in r["poly"]]
+    tight = spec.get("tight")                              # small area (a treaty, a battlefield): zoom in
+    base, xy = _base(view, W, H, minx=3.0 if tight else 16.0, miny=1.8 if tight else 9.0)
     pts = [xy(p[1], p[2]) for p in places]
+    rpoly = [[xy(la, lo) for la, lo in r["poly"]] for r in regions]
     arcs = [_arc(pts[a], pts[b]) if i % 2 == 0 else [(x, 2 * (pts[a][1] + (pts[b][1] - pts[a][1]) * n / 60) - y) for n, (x, y) in enumerate(_arc(pts[a], pts[b]))]
             for i, (a, b) in enumerate(routes)]              # every second line bends the other way, so lines do not lie on each other
     f_lab, f_title, f_sub = v2.latin(46), v2.latin(40), v2.latin(32)
@@ -99,10 +103,23 @@ def map_frames(spec, frames, folder, W=1920, H=1080, fps=30):
             return any(i != j and bx[0] < px < bx[2] and bx[1] < py < bx[3] for i, (px, py) in enumerate(pts))
         c = next((c for c in cands if not bad(c)), cands[0])
         lab_pos[j] = c; boxes.append((c[0], c[1], c[0] + tw, c[1] + th))
+    t_reg = (0.9 if not arcs else min(t_in + t_run + 0.4, max(T - 2.0 - 1.4 * len(regions), 0.5))) if regions else 0
+    f_reg, f_regur = v2.latin(46), v2.urdu(42)
     folder.mkdir(parents=True, exist_ok=True)
     for f in range(frames):
         t = f / fps
         im = base.copy().convert("RGBA"); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+        for i, poly in enumerate(rpoly):                       # coloured areas: "this part goes to them"
+            a = _ease((t - t_reg - i * 1.4) / 0.9)
+            if a <= 0: continue
+            col = tuple(regions[i].get("color", [200, 70, 60]))
+            d.polygon(poly, fill=col + (int(105 * a),)); d.line(poly + [poly[0]], fill=col + (int(255 * a),), width=6, joint="curve")
+            cx = sum(p[0] for p in poly) / len(poly); cy = sum(p[1] for p in poly) / len(poly)
+            if regions[i].get("label"): cx, cy = xy(*regions[i]["label"])
+            nm = regions[i].get("name", "")
+            d.text((cx - d.textlength(nm, font=f_reg) / 2, cy - 40), nm, font=f_reg, fill=(255, 255, 255, int(255 * a)), stroke_width=5, stroke_fill=(0, 0, 0, int(240 * a)))
+            if regions[i].get("ur"):
+                v2.draw_c(d, regions[i]["ur"], f_regur, cx, cy + 26, (255, 226, 150, int(255 * a)), True, stroke=4, stroke_fill=(0, 0, 0, int(240 * a)))
         for i, arc in enumerate(arcs):
             p = _ease((t - t_in - i * seg) / (seg * 0.92))
             if p <= 0: continue
@@ -125,7 +142,12 @@ def map_frames(spec, frames, folder, W=1920, H=1080, fps=30):
                 d.text((lx, ly + 54), str(places[j][3]), font=f_sub, fill=(255, 226, 150, int(255 * a)), stroke_width=3, stroke_fill=(0, 0, 0, int(230 * a)))
         if spec.get("title"):
             d.text((70, 56), str(spec["title"]), font=f_title, fill=GOLD + (255,), stroke_width=3, stroke_fill=(0, 0, 0, 230))
-        Image.alpha_composite(im, ov).convert("RGB").save(folder / f"f{f:05d}.jpg", quality=90)
+        if regions and spec.get("approx", True):
+            d.text((70, H - 70), "Approximate areas", font=f_sub, fill=(255, 255, 255, 190), stroke_width=3, stroke_fill=(0, 0, 0, 200))
+        fr = Image.alpha_composite(im, ov).convert("RGB")
+        z = 1 + 0.06 * _ease(t / max(T, 0.1))                    # slow push-in so the map is never still
+        cw, ch = W / z, H / z; l, tp = (W - cw) / 2, (H - ch) / 2
+        fr.resize((W, H), Image.BILINEAR, box=(l, tp, l + cw, tp + ch)).save(folder / f"f{f:05d}.jpg", quality=90)
 
 
 def map_clip(spec, frames, out, folder):

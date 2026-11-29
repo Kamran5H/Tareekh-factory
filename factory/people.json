@@ -1,0 +1,828 @@
+{
+"saladin": {
+"ur": "صلاح الدین ایوبی",
+"role": "Sultan of Egypt and Syria, founder of the Ayyubid dynasty",
+"role_ur": "سلطانِ مصر و شام، ایوبی سلطنت کا بانی",
+"years": "1137–1193",
+"sketch": 1
+},
+"shirkuh": {
+"ur": "اسد الدین شیرکوہ",
+"role": "Kurdish general, Saladin's uncle, vizier of Egypt",
+"role_ur": "کرد سپہ سالار، صلاح الدین کے چچا، مصر کے وزیر",
+"years": "d. 1169",
+"sketch": 1
+},
+"nur ad-din zangi": {
+"ur": "نور الدین زنگی",
+"role": "Ruler of Aleppo and Damascus, Saladin's master",
+"role_ur": "حلب اور دمشق کا حکمران، صلاح الدین کا آقا",
+"years": "1118–1174",
+"sketch": 1
+},
+"zengi": {
+"ur": "عماد الدین زنگی",
+"role": "Atabeg of Mosul and Aleppo, father of Nur ad-Din",
+"role_ur": "موصل و حلب کا اتابیگ، نور الدین کا باپ",
+"years": "1085–1146",
+"sketch": 1
+},
+"richard i of england": {
+"ur": "رچرڈ اوّل",
+"role": "King of England, leader of the Third Crusade",
+"role_ur": "بادشاہِ انگلستان، تیسری صلیبی جنگ کا قائد",
+"years": "1157–1199",
+"sketch": 1
+},
+"philip ii of france": {
+"ur": "فلپ دوم",
+"role": "King of France, Third Crusade",
+"role_ur": "بادشاہِ فرانس، تیسری صلیبی جنگ",
+"years": "1165–1223",
+"sketch": 1
+},
+"frederick i, holy roman emperor": {
+"ur": "فریڈرک بارباروسا",
+"role": "Holy Roman Emperor, Third Crusade",
+"role_ur": "مقدس رومی شہنشاہ",
+"years": "1122–1190",
+"sketch": 1
+},
+"balian of ibelin": {
+"ur": "بالیان آف ابیلین",
+"role": "Crusader lord who defended Jerusalem in 1187",
+"role_ur": "صلیبی سردار، 1187 میں یروشلم کا محافظ",
+"years": "c. 1143–1193",
+"sketch": 1
+},
+"guy of lusignan": {
+"ur": "گائی آف لوزینیاں",
+"role": "King of Jerusalem, defeated at Hattin",
+"role_ur": "بادشاہِ یروشلم، حطین میں شکست خوردہ",
+"years": "c. 1150–1194",
+"sketch": 1
+},
+"raynald of châtillon": {
+"ur": "رینالڈ آف شاتیوں",
+"role": "Crusader lord of Kerak",
+"role_ur": "کرک کا صلیبی حاکم",
+"years": "c. 1125–1187",
+"sketch": 1
+},
+"baldwin iv of jerusalem": {
+"ur": "بالڈون چہارم",
+"role": "The leper king of Jerusalem",
+"role_ur": "بادشاہِ یروشلم، جذام کے مریض",
+"years": "1161–1185",
+"sketch": 1
+},
+"amalric of jerusalem": {
+"ur": "املرک اوّل",
+"role": "King of Jerusalem, invaded Egypt",
+"role_ur": "بادشاہِ یروشلم، مصر پر حملہ آور",
+"years": "1136–1174",
+"sketch": 1
+},
+"al-adil i": {
+"ur": "العادل",
+"role": "Saladin's brother, later Sultan of Egypt",
+"role_ur": "صلاح الدین کے بھائی، بعد میں سلطانِ مصر",
+"years": "1145–1218",
+"sketch": 1
+},
+"al-adid": {
+"ur": "العاضد",
+"role": "Last Fatimid caliph of Egypt",
+"role_ur": "مصر کا آخری فاطمی خلیفہ",
+"years": "1151–1171",
+"sketch": 1
+},
+"baha ad-din ibn shaddad": {
+"ur": "بہاء الدین ابن شداد",
+"role": "Judge and biographer of Saladin",
+"role_ur": "قاضی اور صلاح الدین کے سوانح نگار",
+"years": "1145–1234",
+"sketch": 1
+},
+"alexander the great": {
+"ur": "سکندرِ اعظم",
+"role": "King of Macedon, conqueror of Persia",
+"role_ur": "شاہِ مقدونیہ، فاتحِ ایران",
+"years": "356–323 BC",
+"sketch": 1
+},
+"darius the great": {
+"ur": "دارا اوّل",
+"role": "King of the Achaemenid Persian Empire",
+"role_ur": "ہخامنشی ایرانی سلطنت کا بادشاہ",
+"years": "550–486 BC",
+"sketch": 1
+},
+"darius iii": {
+"ur": "دارا سوم",
+"role": "Last king of the Achaemenid Empire",
+"role_ur": "ہخامنشی سلطنت کا آخری بادشاہ",
+"years": "c. 380–330 BC",
+"sketch": 1
+},
+"xerxes i": {
+"ur": "خشیارشا",
+"role": "King of Persia",
+"role_ur": "شاہِ ایران",
+"years": "518–465 BC",
+"sketch": 1
+},
+"cyrus the great": {
+"ur": "کورشِ اعظم",
+"role": "Founder of the Achaemenid Persian Empire",
+"role_ur": "ہخامنشی سلطنت کا بانی",
+"years": "c. 600–530 BC",
+"sketch": 1
+},
+"cambyses ii": {
+"ur": "کمبوجیہ دوم",
+"role": "King of Persia, son of Cyrus",
+"role_ur": "شاہِ ایران، کورش کا بیٹا",
+"years": "d. 522 BC",
+"sketch": 1
+},
+"bessus": {
+"ur": "بیسوس",
+"role": "Persian satrap of Bactria who killed Darius III",
+"role_ur": "بلخ کا ایرانی گورنر، دارا سوم کا قاتل",
+"years": "d. 329 BC",
+"sketch": 1
+},
+"spitamenes": {
+"ur": "سپیتامینس",
+"role": "Sogdian leader who fought Alexander",
+"role_ur": "سغدی سردار، سکندر کا مخالف",
+"years": "d. 328 BC",
+"sketch": 1
+},
+"roxana": {
+"ur": "روکسانہ",
+"role": "Bactrian princess, wife of Alexander",
+"role_ur": "بلخ کی شہزادی، سکندر کی بیوی",
+"years": "c. 340–310 BC",
+"sketch": 1
+},
+"oxyartes": {
+"ur": "اوکسیارتیس",
+"role": "Bactrian noble, father of Roxana",
+"role_ur": "بلخی امیر، روکسانہ کا باپ",
+"years": "4th century BC",
+"sketch": 1
+},
+"seleucus i nicator": {
+"ur": "سلوکس اوّل",
+"role": "Alexander's general, founder of the Seleucid Empire",
+"role_ur": "سکندر کا سپہ سالار، سلوقی سلطنت کا بانی",
+"years": "c. 358–281 BC",
+"sketch": 1
+},
+"chandragupta maurya": {
+"ur": "چندرگپت موریا",
+"role": "Founder of the Maurya Empire in India",
+"role_ur": "ہندوستان کی موریا سلطنت کا بانی",
+"years": "c. 340–297 BC",
+"sketch": 1
+},
+"ashoka": {
+"ur": "اشوک",
+"role": "Maurya emperor of India",
+"role_ur": "موریا شہنشاہِ ہند",
+"years": "304–232 BC",
+"sketch": 1
+},
+"diodotus i": {
+"ur": "دیودوتس اوّل",
+"role": "Founder of the Greco-Bactrian Kingdom",
+"role_ur": "یونانی-باختری سلطنت کا بانی",
+"years": "d. c. 235 BC",
+"sketch": 1
+},
+"euthydemus i": {
+"ur": "یوتھیڈیمس اوّل",
+"role": "Greek king of Bactria",
+"role_ur": "باختر کا یونانی بادشاہ",
+"years": "d. c. 200 BC",
+"sketch": 1
+},
+"demetrius i of bactria": {
+"ur": "دیمیتریس اوّل",
+"role": "Greek king, conqueror of northern India",
+"role_ur": "یونانی بادشاہ، شمالی ہند کا فاتح",
+"years": "c. 205–171 BC",
+"sketch": 1
+},
+"menander i": {
+"ur": "مینینڈر اوّل",
+"role": "Indo-Greek king",
+"role_ur": "ہند-یونانی بادشاہ",
+"years": "c. 165–130 BC",
+"sketch": 1
+},
+"eucratides i": {
+"ur": "یوکراتیڈیس اوّل",
+"role": "Greek king of Bactria",
+"role_ur": "باختر کا یونانی بادشاہ",
+"years": "d. c. 145 BC",
+"sketch": 1
+},
+"antiochus iii the great": {
+"ur": "انطیوخس سوم",
+"role": "Seleucid emperor",
+"role_ur": "سلوقی شہنشاہ",
+"years": "242–187 BC",
+"sketch": 1
+},
+"kanishka": {
+"ur": "کنشک",
+"role": "Kushan emperor",
+"role_ur": "کشان شہنشاہ",
+"years": "2nd century AD",
+"sketch": 1
+},
+"shapur i": {
+"ur": "شاپور اوّل",
+"role": "King of the Sasanian Empire",
+"role_ur": "ساسانی سلطنت کا بادشاہ",
+"years": "240–270",
+"sketch": 1
+},
+"genghis khan": {
+"ur": "چنگیز خان",
+"role": "Founder of the Mongol Empire",
+"role_ur": "منگول سلطنت کا بانی",
+"years": "c. 1162–1227",
+"sketch": 1
+},
+"marco polo": {
+"ur": "مارکو پولو",
+"role": "Venetian traveller on the Silk Road",
+"role_ur": "وینس کا سیاح",
+"years": "1254–1324",
+"sketch": 1
+},
+"babur": {
+"ur": "ظہیر الدین بابر",
+"role": "Founder of the Mughal Empire",
+"role_ur": "مغل سلطنت کا بانی",
+"years": "1483–1530",
+"sketch": 1
+},
+"humayun": {
+"ur": "ہمایوں",
+"role": "Second Mughal emperor",
+"role_ur": "دوسرا مغل بادشاہ",
+"years": "1508–1556",
+"sketch": 1
+},
+"akbar": {
+"ur": "اکبر",
+"role": "Mughal emperor",
+"role_ur": "مغل شہنشاہ",
+"years": "1542–1605",
+"sketch": 1
+},
+"jahangir": {
+"ur": "جہانگیر",
+"role": "Mughal emperor",
+"role_ur": "مغل شہنشاہ",
+"years": "1569–1627",
+"sketch": 1
+},
+"emperor jahangir": {
+"ur": "جہانگیر",
+"role": "Mughal emperor",
+"role_ur": "مغل شہنشاہ",
+"years": "1569–1627",
+"sketch": 1
+},
+"sher shah suri": {
+"ur": "شیر شاہ سوری",
+"role": "Pashtun ruler of northern India",
+"role_ur": "شمالی ہند کا پشتون حکمران",
+"years": "1486–1545",
+"sketch": 1
+},
+"bahlul lodi": {
+"ur": "بہلول لودھی",
+"role": "Founder of the Lodi dynasty of Delhi",
+"role_ur": "دہلی کی لودھی سلطنت کا بانی",
+"years": "d. 1489",
+"sketch": 1
+},
+"nader shah": {
+"ur": "نادر شاہ افشار",
+"role": "Shah of Iran, conqueror of Delhi",
+"role_ur": "شاہِ ایران، فاتحِ دہلی",
+"years": "1688–1747",
+"sketch": 1
+},
+"mirwais hotak": {
+"ur": "میر ویس ہوتک",
+"role": "Pashtun chief of Kandahar, founder of the Hotak dynasty",
+"role_ur": "قندھار کا پشتون سردار، ہوتک سلطنت کا بانی",
+"years": "1673–1715",
+"sketch": 1
+},
+"mahmud hotak": {
+"ur": "محمود ہوتک",
+"role": "Hotak ruler who conquered Isfahan",
+"role_ur": "ہوتک حکمران، فاتحِ اصفہان",
+"years": "1697–1725",
+"sketch": 1
+},
+"ahmad shah durrani": {
+"ur": "احمد شاہ ابدالی",
+"role": "Founder of the Durrani Empire, father of Afghanistan",
+"role_ur": "درانی سلطنت کا بانی، بابائے افغان",
+"years": "1722–1772",
+"sketch": 1
+},
+"ahmad shah baba mausoleum": {
+"ur": "مزارِ احمد شاہ بابا",
+"role": "Tomb of Ahmad Shah Durrani, Kandahar",
+"role_ur": "احمد شاہ ابدالی کا مقبرہ، قندھار",
+"years": "",
+"sketch": 0
+},
+"khushal khan khattak": {
+"ur": "خوشحال خان خٹک",
+"role": "Pashtun warrior-poet and chief of the Khattak",
+"role_ur": "پشتون جنگجو شاعر، خٹک قبیلے کا سردار",
+"years": "1613–1689",
+"sketch": 1
+},
+"dost mohammad khan": {
+"ur": "امیر دوست محمد خان",
+"role": "Emir of Afghanistan",
+"role_ur": "امیرِ افغانستان",
+"years": "1793–1863",
+"sketch": 1
+},
+"shah shuja durrani": {
+"ur": "شاہ شجاع درانی",
+"role": "Durrani king, put on the throne by the British",
+"role_ur": "درانی بادشاہ، انگریزوں کا نصب کردہ",
+"years": "1785–1842",
+"sketch": 1
+},
+"wazir akbar khan": {
+"ur": "وزیر اکبر خان",
+"role": "Afghan commander, son of Dost Mohammad",
+"role_ur": "افغان سپہ سالار، دوست محمد کے بیٹے",
+"years": "1816–1847",
+"sketch": 1
+},
+"sher ali khan": {
+"ur": "امیر شیر علی خان",
+"role": "Emir of Afghanistan",
+"role_ur": "امیرِ افغانستان",
+"years": "1825–1879",
+"sketch": 1
+},
+"mohammad yaqub khan": {
+"ur": "محمد یعقوب خان",
+"role": "Emir of Afghanistan, signed the Treaty of Gandamak",
+"role_ur": "امیرِ افغانستان، معاہدۂ گندمک کا دستخط کنندہ",
+"years": "1849–1923",
+"sketch": 1
+},
+"abdur rahman khan": {
+"ur": "امیر عبدالرحمن خان",
+"role": "Emir of Afghanistan, the Iron Amir",
+"role_ur": "امیرِ افغانستان، آہنی امیر",
+"years": "1844–1901",
+"sketch": 1
+},
+"amir abdur rahman khan": {
+"ur": "امیر عبدالرحمن خان",
+"role": "Emir of Afghanistan, the Iron Amir",
+"role_ur": "امیرِ افغانستان، آہنی امیر",
+"years": "1844–1901",
+"sketch": 1
+},
+"ayub khan (emir of afghanistan)": {
+"ur": "سردار ایوب خان",
+"role": "Afghan commander at Maiwand",
+"role_ur": "میوند کا افغان سپہ سالار",
+"years": "1857–1914",
+"sketch": 1
+},
+"malalai of maiwand": {
+"ur": "ملالئی میوند",
+"role": "Pashtun heroine of the Battle of Maiwand",
+"role_ur": "میوند کی پشتون ہیروئن",
+"years": "1861–1880",
+"sketch": 0
+},
+"maiwand lion": {
+"ur": "میوند کا شیر",
+"role": "Monument to the British dead of Maiwand, Reading",
+"role_ur": "میوند کے برطانوی مقتولین کی یادگار",
+"years": "",
+"sketch": 0
+},
+"mohammad zahir shah": {
+"ur": "محمد ظاہر شاہ",
+"role": "King of Afghanistan",
+"role_ur": "بادشاہِ افغانستان",
+"years": "1914–2007",
+"sketch": 1
+},
+"mohammed zahir shah": {
+"ur": "محمد ظاہر شاہ",
+"role": "King of Afghanistan",
+"role_ur": "بادشاہِ افغانستان",
+"years": "1914–2007",
+"sketch": 1
+},
+"ahmad shah massoud": {
+"ur": "احمد شاہ مسعود",
+"role": "Commander of the Panjshir, anti-Soviet leader",
+"role_ur": "پنجشیر کا کمانڈر، سوویت مخالف رہنما",
+"years": "1953–2001",
+"sketch": 1
+},
+"alexander burnes": {
+"ur": "الیگزینڈر برنز",
+"role": "British explorer and envoy to Kabul",
+"role_ur": "برطانوی سیاح اور کابل میں سفیر",
+"years": "1805–1841",
+"sketch": 1
+},
+"william hay macnaghten": {
+"ur": "ولیم میکناٹن",
+"role": "British envoy in Kabul",
+"role_ur": "کابل میں برطانوی سفیر",
+"years": "1793–1841",
+"sketch": 1
+},
+"william brydon": {
+"ur": "ولیم برائڈن",
+"role": "British surgeon, lone survivor of the 1842 retreat",
+"role_ur": "برطانوی سرجن، 1842 کی پسپائی کا واحد بچنے والا",
+"years": "1811–1873",
+"sketch": 1
+},
+"florentia sale": {
+"ur": "فلورینشیا سیل",
+"role": "British officer's wife, diarist of Kabul",
+"role_ur": "برطانوی افسر کی بیوی، کابل کی روزنامچہ نگار",
+"years": "1790–1853",
+"sketch": 1
+},
+"lord auckland": {
+"ur": "لارڈ آکلینڈ",
+"role": "Governor-General of India who ordered the invasion",
+"role_ur": "گورنر جنرل ہند، حملے کا حکم دینے والا",
+"years": "1784–1849",
+"sketch": 1
+},
+"maharaja ranjit singh": {
+"ur": "مہاراجہ رنجیت سنگھ",
+"role": "Sikh ruler of the Punjab",
+"role_ur": "پنجاب کا سکھ حکمران",
+"years": "1780–1839",
+"sketch": 1
+},
+"mehrab khan": {
+"ur": "میر محراب خان",
+"role": "Khan of Kalat, killed by the British in 1839",
+"role_ur": "خانِ قلات، 1839 میں انگریزوں کے ہاتھوں شہید",
+"years": "d. 1839",
+"sketch": 1
+},
+"robert sale": {
+"ur": "رابرٹ سیل",
+"role": "British general, defender of Jalalabad",
+"role_ur": "برطانوی جنرل، جلال آباد کا محافظ",
+"years": "1782–1845",
+"sketch": 1
+},
+"george pollock": {
+"ur": "جارج پولاک",
+"role": "British general of the Kabul relief force",
+"role_ur": "کابل کی امدادی فوج کا برطانوی جنرل",
+"years": "1786–1872",
+"sketch": 1
+},
+"william nott": {
+"ur": "ولیم نوٹ",
+"role": "British general at Kandahar",
+"role_ur": "قندھار میں برطانوی جنرل",
+"years": "1782–1845",
+"sketch": 1
+},
+"william george keith elphinstone": {
+"ur": "ولیم ایلفنسٹن",
+"role": "British commander in Kabul, 1841",
+"role_ur": "کابل میں برطانوی کمانڈر، 1841",
+"years": "1782–1842",
+"sketch": 1
+},
+"mountstuart elphinstone portrait": {
+"ur": "ماؤنٹ سٹوارٹ ایلفنسٹن",
+"role": "British envoy to Peshawar, 1809",
+"role_ur": "پشاور میں برطانوی سفیر، 1809",
+"years": "1779–1859",
+"sketch": 1
+},
+"robert bulwer-lytton, 1st earl of lytton": {
+"ur": "لارڈ لٹن",
+"role": "Viceroy of India, 1876–1880",
+"role_ur": "وائسرائے ہند، 1876–1880",
+"years": "1831–1891",
+"sketch": 1
+},
+"benjamin disraeli": {
+"ur": "بنجمن ڈزرائیلی",
+"role": "British Prime Minister",
+"role_ur": "برطانوی وزیرِ اعظم",
+"years": "1804–1881",
+"sketch": 1
+},
+"pierre louis napoleon cavagnari": {
+"ur": "سر لوئی کیواگناری",
+"role": "British envoy killed in Kabul, 1879",
+"role_ur": "کابل میں قتل ہونے والا برطانوی سفیر، 1879",
+"years": "1841–1879",
+"sketch": 1
+},
+"frederick roberts, 1st earl roberts": {
+"ur": "فریڈرک رابرٹس",
+"role": "British general, marched from Kabul to Kandahar",
+"role_ur": "برطانوی جنرل، کابل سے قندھار کا مارچ",
+"years": "1832–1914",
+"sketch": 1
+},
+"robert groves sandeman": {
+"ur": "رابرٹ سنڈیمن",
+"role": "British agent in Balochistan",
+"role_ur": "بلوچستان میں برطانوی ایجنٹ",
+"years": "1835–1892",
+"sketch": 1
+},
+"jan vitkevich": {
+"ur": "یان وٹکیوچ",
+"role": "Russian envoy in Kabul, 1838",
+"role_ur": "کابل میں روسی سفیر، 1838",
+"years": "1808–1839",
+"sketch": 1
+},
+"mir chakar khan rind": {
+"ur": "میر چاکر خان رند",
+"role": "Baloch chief and hero of Baloch tradition",
+"role_ur": "بلوچ سردار، بلوچ روایت کا ہیرو",
+"years": "1468–1565",
+"sketch": 1
+},
+"nasir khan i ahmadzai": {
+"ur": "نصیر خان نوری",
+"role": "Khan of Kalat, builder of the Baloch state",
+"role_ur": "خانِ قلات، بلوچ ریاست کا معمار",
+"years": "1717–1795",
+"sketch": 1
+},
+"miangul abdul wadud": {
+"ur": "میاں گل عبدالودود",
+"role": "Wali of Swat",
+"role_ur": "والیٔ سوات",
+"years": "1881–1971",
+"sketch": 1
+},
+"musa khan (general)": {
+"ur": "موسیٰ خان",
+"role": "Afghan general in the Hazara campaign",
+"role_ur": "ہزارہ مہم کا افغان جرنیل",
+"years": "",
+"sketch": 1
+},
+"viktor sarianidi": {
+"ur": "وکٹر ساریانیدی",
+"role": "Soviet archaeologist of the Bactrian gold",
+"role_ur": "سوویت ماہرِ آثارِ قدیمہ",
+"years": "1929–2013",
+"sketch": 1
+},
+"aurel stein": {
+"ur": "آرل سٹائن",
+"role": "Archaeologist and explorer",
+"role_ur": "ماہرِ آثارِ قدیمہ اور سیاح",
+"years": "1862–1943",
+"sketch": 1
+},
+"arthur de gobineau": {
+"ur": "آرتھر دی گوبینو",
+"role": "French writer of the racial theory",
+"role_ur": "فرانسیسی مصنف، نسلی نظریے کا بانی",
+"years": "1816–1882",
+"sketch": 1
+},
+"ferdowsi": {
+"ur": "فردوسی",
+"role": "Persian poet, author of the Shahnameh",
+"role_ur": "فارسی شاعر، شاہنامہ کے مصنف",
+"years": "c. 940–1020",
+"sketch": 1
+},
+"herodotus": {
+"ur": "ہیروڈوٹس",
+"role": "Greek historian",
+"role_ur": "یونانی مؤرخ",
+"years": "c. 484–425 BC",
+"sketch": 1
+},
+"strabo": {
+"ur": "سٹرابو",
+"role": "Greek geographer",
+"role_ur": "یونانی جغرافیہ دان",
+"years": "64 BC–24 AD",
+"sketch": 1
+},
+"plutarch": {
+"ur": "پلوٹارک",
+"role": "Greek writer and biographer",
+"role_ur": "یونانی مصنف و سوانح نگار",
+"years": "c. 46–119",
+"sketch": 1
+},
+"arrian": {
+"ur": "آرین",
+"role": "Greek historian of Alexander",
+"role_ur": "سکندر کا یونانی مؤرخ",
+"years": "c. 86–160",
+"sketch": 1
+},
+"ctesias": {
+"ur": "کٹیسیاس",
+"role": "Greek physician at the Persian court",
+"role_ur": "ایرانی دربار میں یونانی طبیب",
+"years": "5th century BC",
+"sketch": 1
+},
+"xenophon": {
+"ur": "زینوفون",
+"role": "Greek soldier and writer",
+"role_ur": "یونانی سپاہی اور مصنف",
+"years": "c. 430–354 BC",
+"sketch": 1
+},
+"diodorus siculus": {
+"ur": "دیودورس",
+"role": "Greek historian",
+"role_ur": "یونانی مؤرخ",
+"years": "1st century BC",
+"sketch": 1
+},
+"quintus curtius rufus": {
+"ur": "کورٹیس روفس",
+"role": "Roman historian of Alexander",
+"role_ur": "سکندر کا رومی مؤرخ",
+"years": "1st century AD",
+"sketch": 1
+},
+"polybius": {
+"ur": "پولیبیوس",
+"role": "Greek historian",
+"role_ur": "یونانی مؤرخ",
+"years": "c. 200–118 BC",
+"sketch": 1
+},
+"al-tabari": {
+"ur": "الطبری",
+"role": "Muslim historian",
+"role_ur": "مسلم مؤرخ",
+"years": "839–923",
+"sketch": 1
+},
+"ibn kathir": {
+"ur": "ابن کثیر",
+"role": "Muslim historian",
+"role_ur": "مسلم مؤرخ",
+"years": "1300–1373",
+"sketch": 1
+},
+"al-baladhuri": {
+"ur": "البلاذری",
+"role": "Muslim historian",
+"role_ur": "مسلم مؤرخ",
+"years": "d. 892",
+"sketch": 1
+},
+"al-waqidi": {
+"ur": "الواقدی",
+"role": "Muslim historian",
+"role_ur": "مسلم مؤرخ",
+"years": "747–823",
+"sketch": 1
+},
+"firishta": {
+"ur": "فرشتہ",
+"role": "Persian historian of India",
+"role_ur": "ہند کا فارسی مؤرخ",
+"years": "c. 1560–1620",
+"sketch": 1
+},
+"sima qian": {
+"ur": "سیما چیان",
+"role": "Chinese historian",
+"role_ur": "چینی مؤرخ",
+"years": "c. 145–86 BC",
+"sketch": 1
+},
+"zhang qian": {
+"ur": "ژانگ چیان",
+"role": "Chinese envoy to Bactria",
+"role_ur": "باختر میں چینی سفیر",
+"years": "d. 114 BC",
+"sketch": 1
+},
+"nebuchadnezzar ii": {
+"ur": "بخت نصر",
+"role": "King of Babylon",
+"role_ur": "شاہِ بابل",
+"years": "c. 634–562 BC",
+"sketch": 1
+},
+"solomon": {
+"ur": "حضرت سلیمان علیہ السلام",
+"role": "Prophet and king of Israel",
+"role_ur": "نبی اور بادشاہِ اسرائیل",
+"years": "",
+"sketch": 0
+},
+"heraclius": {
+"ur": "ہرقل",
+"role": "Byzantine emperor",
+"role_ur": "بازنطینی شہنشاہ",
+"years": "575–641",
+"sketch": 1
+},
+"vahan (byzantine general)": {
+"ur": "واہان",
+"role": "Byzantine general at Yarmouk",
+"role_ur": "یرموک میں بازنطینی جرنیل",
+"years": "d. 636",
+"sketch": 1
+},
+"khalid ibn al-walid": {
+"ur": "خالد بن ولید رضی اللہ عنہ",
+"role": "Commander of the Muslim armies, the Sword of Allah",
+"role_ur": "اسلامی لشکر کے سپہ سالار، سیف اللہ",
+"years": "592–642",
+"sketch": 0
+},
+"abu bakr": {
+"ur": "ابوبکر صدیق رضی اللہ عنہ",
+"role": "First Caliph of Islam",
+"role_ur": "اسلام کے پہلے خلیفہ",
+"years": "573–634",
+"sketch": 0
+},
+"umar": {
+"ur": "عمر فاروق رضی اللہ عنہ",
+"role": "Second Caliph of Islam",
+"role_ur": "اسلام کے دوسرے خلیفہ",
+"years": "584–644",
+"sketch": 0
+},
+"abu ubayda ibn al-jarrah": {
+"ur": "ابو عبیدہ بن الجراح رضی اللہ عنہ",
+"role": "Commander in Syria, one of the ten promised Paradise",
+"role_ur": "شام میں سپہ سالار، عشرہ مبشرہ میں سے",
+"years": "583–639",
+"sketch": 0
+},
+"amr ibn al-as": {
+"ur": "عمرو بن العاص رضی اللہ عنہ",
+"role": "Companion, conqueror of Egypt",
+"role_ur": "صحابی، فاتحِ مصر",
+"years": "c. 573–664",
+"sketch": 0
+},
+"musaylima": {
+"ur": "مسیلمہ کذاب",
+"role": "False prophet of Yamama",
+"role_ur": "یمامہ کا جھوٹا مدعیٔ نبوت",
+"years": "d. 633",
+"sketch": 0
+},
+"ptolemy i soter": {
+"ur": "بطلیموس اوّل",
+"role": "Alexander's general, king of Egypt",
+"role_ur": "سکندر کا سپہ سالار، شاہِ مصر",
+"years": "c. 367–282 BC",
+"sketch": 1
+},
+"ahmad shah durrani coronation kandahar": {
+"ur": "احمد شاہ ابدالی",
+"role": "Founder of the Durrani Empire, crowned at Kandahar in 1747",
+"role_ur": "درانی سلطنت کا بانی، 1747 میں قندھار میں تاج پوشی",
+"years": "1722–1772",
+"sketch": 1
+}
+}
