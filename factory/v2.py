@@ -1263,16 +1263,19 @@ def thumb_card(data, ep, out):
     ov = Image.new("RGBA", (TW, TH), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     d.rectangle([0, 0, 18, TH], fill=(225, 170, 60, 255))
     ur, en = data.get("thumb_ur", ""), (data.get("thumb_text") or "").upper()
+    try: sub_ur = json.loads((ROOT / "episodes" / "cover_text.json").read_text(encoding="utf-8")).get(ep, {}).get("sub_ur", "")
+    except Exception: sub_ur = ""
     if ur:
-        usz = 210
+        usz = 170 if sub_ur else 210
         while usz > 90 and tlen(d, ur, urdu(usz), True) > TW - 150: usz -= 10      # long Urdu titles shrink to fit
-        draw_c(d, ur, urdu(usz), TW / 2, 110 + (210 - usz) // 3, (255, 255, 255, 255), True, stroke=6)
+        draw_c(d, ur, urdu(usz), TW / 2, (40 if sub_ur else 110) + (210 - usz) // 3, (255, 255, 255, 255), True, stroke=6)
     if en:
-        f = latin(92); lines = wrap(d, en, f, TW - 160)[:2]; y = 430 if ur else 250
+        f = latin(70 if sub_ur else 92); lines = wrap(d, en, f, TW - 160)[:2]; y = (385 if sub_ur else 430) if ur else 250
         for ln in lines:
-            draw_c(d, ln, f, TW / 2, y, (255, 214, 80, 255), False, stroke=7); y += 110
+            draw_c(d, ln, f, TW / 2, y, (255, 214, 80, 255), False, stroke=7); y += 86 if sub_ur else 110
     sub = data.get("thumb_sub", "")
-    if sub: draw_c(d, sub, latin(44), TW / 2, TH - 90, (255, 255, 255, 235), False, stroke=3)
+    if sub_ur: draw_c(d, sub_ur, urdu(54), TW / 2, TH - 215, (255, 255, 255, 240), True, stroke=4)
+    if sub: draw_c(d, sub, latin(34 if sub_ur else 44), TW / 2, TH - (75 if sub_ur else 90), (255, 255, 255, 235), False, stroke=3)
     Image.alpha_composite(base, ov).convert("RGB").save(out, quality=94)
 
 

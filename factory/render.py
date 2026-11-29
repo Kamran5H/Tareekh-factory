@@ -559,11 +559,19 @@ def short_cover(ep, data, sh, k, out):
     ov = Image.new("RGBA", (TW, TH), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     d.rectangle([0, 0, 16, TH], fill=(225, 170, 60, 255))
     en = sh["title"].replace("#Shorts", "").strip()
-    f = v2.latin(88); y = 560
-    for ln in v2.wrap(d, en, f, TW - 140)[:5]:
-        v2.draw_c(d, ln, f, TW / 2, y, (255, 214, 80, 255), False, stroke=7); y += 108
     ur = data.get("thumb_ur", "")
-    if ur: v2.draw_c(d, ur, v2.urdu(130), TW / 2, 200, (255, 255, 255, 255), True, stroke=6)
+    if ur: v2.draw_c(d, ur, v2.urdu(80), TW / 2, 130, (255, 214, 80, 255), True, stroke=5)          # the series name, small, at the top
+    try: tur = json.loads((EPIS / "cover_text.json").read_text(encoding="utf-8")).get(ep, {}).get("shorts_ur", [])[k - 1]
+    except Exception: tur = ""
+    y = 520
+    if tur:                                                                                           # the Short's own title: big Urdu
+        fu = v2.urdu(150)
+        for ln in v2.wrap(d, tur, fu, TW - 120, True)[:3]:
+            v2.draw_c(d, ln, fu, TW / 2, y, (255, 255, 255, 255), True, stroke=7); y += 230
+        y += 90
+    f = v2.latin(66 if tur else 88)
+    for ln in v2.wrap(d, en, f, TW - 140)[:4]:
+        v2.draw_c(d, ln, f, TW / 2, y, (255, 214, 80, 255), False, stroke=6); y += 82 if tur else 108
     v2.draw_c(d, "TAREEKH KI KAHANI", v2.latin(44), TW / 2, TH - 220, (255, 255, 255, 235), False, stroke=3)
     Image.alpha_composite(base, ov).convert("RGB").save(out, quality=94)
 
