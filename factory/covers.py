@@ -8,6 +8,9 @@ n = 0
 for e in sorted(render.EPIS.glob("tk*.json")):
     data = json.loads(e.read_text(encoding="utf-8")); ep = e.stem
     sh_dir = render.READY / ep / "Shorts"
+    if (render.READY / ep).exists():                                   # the long video's thumbnail too (now with Urdu subtitle)
+        try: render.thumbnail(ep, data, render.READY / ep / f"{ep}_thumbnail.jpg"); n += 1; print(f"  {ep} long video: thumbnail")
+        except Exception as ex: print(f"  {ep} thumbnail FAILED ({ex})")
     if not sh_dir.exists(): continue
     for k, sh in enumerate(data.get("shorts", []), 1):
         cv = sh_dir / f"{ep}_short{k}_cover.jpg"
