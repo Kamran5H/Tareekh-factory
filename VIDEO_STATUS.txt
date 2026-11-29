@@ -11,6 +11,7 @@ SCRIPT SAVED (waiting for RENDER.bat)
 ------------------------------------------------------------
 tk011 | New order 2. Khalid bin Walid | saved 2026-11-28
 tk012 | New order 3. Second Anglo-Afghan War | SCRIPT SAVED 2026-11-28
+tk013 | New order 4. Salahuddin Ayyubi | SCRIPT SAVED 2026-11-29
 tk010 | New order 1. First Anglo-Afghan War (1839-1842) | saved 2026-11-24
 tk009 | 9. Greco-Bactrian Kingdom - Greeks in Afghanistan | saved 2026-11-21
 tk008 | 8. Alexander the Great in Afghanistan and the Swat-Bajaur campaigns | saved 2026-11-16
@@ -19,7 +20,7 @@ tk006 | 6. Ancient Afghanistan - Aryana, Bactria and the Avesta | saved 2026-11-
 tk005 | 5. Tajiks, Hazaras, Uzbeks, Turkmen - peoples of Afghanistan | saved 2026-11-14
 tk004 | 4. Who are the Baloch? Origin and history | saved 2026-11-13
 
-REMAINING (110 topics)
+REMAINING (109 topics)
 ------------------------------------------------------------
 
 ERA 1 - ANCIENT LAND & PEOPLES

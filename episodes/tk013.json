@@ -1,0 +1,1776 @@
+{
+ "id": "tk013",
+ "format": 2,
+ "title": "Salahuddin Ayyubi – सलाहुद्दीन अय्यूबी – صلاح الدین ایوبی",
+ "thumb_text": "Salahuddin Ayyubi",
+ "thumb_ur": "صلاح الدین ایوبی",
+ "thumb_sub": "Hattin · Jerusalem · Third Crusade",
+ "scenes": [
+  {
+   "text_on_screen": "Damascus, 4 March 1193",
+   "narration_ur": "چار مارچ گیارہ سو ترانوے کو دمشق میں ایک سلطان کا انتقال ہوا، جس کی حکومت مصر سے شام اور شمالی عراق تک پھیلی ہوئی تھی۔ ان کے قریبی ساتھی اور سوانح نگار ابن شداد نے لکھا کہ خزانے میں صرف سینتالیس چاندی کے درہم اور سونے کا ایک سکہ ملا۔ نہ کوئی گھر تھا، نہ باغ، نہ زمین۔ یہ بات اس لیے حیرت کی ہے کہ وہ برسوں تک ایک بڑی سلطنت کے خزانوں کا مالک رہے تھے۔ یہ صلاح الدین ایوبی تھے، جنہیں مسلمان اور یورپی دونوں آج تک یاد کرتے ہیں۔ آج ہم دیکھیں گے کہ ایک کرد خاندان کا بیٹا مصر کا حکمران کیسے بنا، حطین اور بیت المقدس میں کیا ہوا، اور کون سے حصوں پر مؤرخ آج بھی بحث کرتے ہیں۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "On 4 March 1193 a sultan died in Damascus whose rule stretched from Egypt through Syria to northern Iraq.",
+    "His close companion and biographer Ibn Shaddad wrote that the treasury held only forty-seven silver dirhams and one gold coin.",
+    "He left no house, no garden, no land.",
+    "That is surprising because for years he had controlled the treasuries of a great realm.",
+    "This was Saladin, whom both Muslims and Europeans still remember today.",
+    "Today we see how the son of a Kurdish family became ruler of Egypt, what happened at Hattin and Jerusalem, and which parts historians still debate."
+   ],
+   "shots": [
+    {
+     "search": "Damascus",
+     "at": 1
+    },
+    {
+     "search": "Baha ad-Din ibn Shaddad",
+     "at": 2
+    },
+    {
+     "card": {
+      "ur": "۴۷ درہم",
+      "en": "47 dirhams"
+     },
+     "at": 3
+    },
+    {
+     "search": "Saladin",
+     "at": 4
+    },
+    {
+     "search": "Ayyubid dynasty",
+     "at": 5
+    },
+    {
+     "search": "Third Crusade",
+     "at": 6
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Damascus, 1193",
+    "ur": "دمشق، ۱۱۹۳"
+   },
+   "sfx": "hit",
+   "feel": "دھیمی اور سنجیدہ آواز۔ سینتالیس درہم والے جملے پر ٹھہریں۔ آخر میں تجسس رکھیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "سلطان"
+    },
+    {
+     "m": [
+      "stress",
+      "pause"
+     ],
+     "w": "سینتالیس"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "باغ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "حیرت"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ایوبی"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "حطین"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The world before Saladin",
+   "narration_ur": "سن ایک ہزار ننانوے میں صلیبی فوجوں نے بیت المقدس پر قبضہ کر لیا، اور ساحل کے ساتھ اپنی چھوٹی چھوٹی ریاستیں بنا لیں۔ مؤرخین کے مطابق اگلے پچاس برس مسلمان شہر ایک دوسرے سے بھی لڑتے رہے، اس لیے یہ ریاستیں قائم رہیں۔ پھر موصل کے حاکم عماد الدین زنگی ابھرے، اور ان کے بیٹے نور الدین نے گیارہ سو چون میں دمشق لے لیا۔ نور الدین حلب سے حکومت کرتے تھے، اور ان کا مقصد شام کے مسلمانوں کو ایک جگہ جمع کرنا تھا۔ مصر اس وقت فاطمی خلافت کے ہاتھ میں تھا، جو کمزور ہو چکی تھی، اور جس کے وزیر آپس میں لڑ رہے تھے۔ صلیبی بادشاہ اور نور الدین دونوں مصر پر نظر رکھتے تھے، کیونکہ جو مصر لیتا، اس کے پاس بہت دولت اور طاقت آ جاتی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In 1099 the Crusader armies took Jerusalem and set up small states along the coast.",
+    "According to historians, for the next fifty years the Muslim cities also fought one another, which is why these states survived.",
+    "Then Imad ad-Din Zengi, ruler of Mosul, rose, and his son Nur ad-Din took Damascus in 1154.",
+    "Nur ad-Din ruled from Aleppo, and his aim was to bring the Muslims of Syria together.",
+    "Egypt was then in the hands of the Fatimid caliphate, which had grown weak, and whose viziers were fighting one another.",
+    "The Crusader king and Nur ad-Din both had their eyes on Egypt, because whoever took it would gain great wealth and power."
+   ],
+   "shots": [
+    {
+     "search": "Siege of Jerusalem (1099)",
+     "at": 1
+    },
+    {
+     "search": "Crusader states",
+     "at": 2
+    },
+    {
+     "search": "Zengi",
+     "at": 3
+    },
+    {
+     "search": "Nur ad-Din Zangi",
+     "at": 4
+    },
+    {
+     "search": "Fatimid Caliphate",
+     "at": 5
+    },
+    {
+     "search": "Kingdom of Jerusalem",
+     "at": 6
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Crusaders and Zengids",
+    "ur": "صلیبی اور زنگی"
+   },
+   "feel": "سادہ، صاف آواز، جیسے استاد پس منظر سمجھا رہا ہو۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "قبضہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مسلمان"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "زنگی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "حلب"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "کمزور"
+    },
+    {
+     "m": [
+      "slow",
+      "pause"
+     ],
+     "w": "نظر"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "A young Kurd",
+   "narration_ur": "صلاح الدین کا اصل نام یوسف تھا، اور صلاح الدین ایک لقب ہے جس کا مطلب ہے دین کی بھلائی۔ وہ تقریباً گیارہ سو سینتیس میں عراق کے شہر تکریت میں پیدا ہوئے۔ ان کا خاندان کرد تھا، اور آرمینیا کے علاقے دوین کے قریب ایک گاؤں سے آیا تھا۔ ان کے والد ایوب تکریت کے قلعے کے نگران تھے، اور چچا اسد الدین شیرکوہ آگے چل کر ایک بڑے فوجی کمانڈر بنے۔ ابن شداد کے مطابق، خاندان اسی رات تکریت سے نکلا جس رات یوسف پیدا ہوئے۔ بعد میں یہ خاندان زنگی حکمرانوں کی خدمت میں آیا، اور صلاح الدین نے فوجی تربیت اپنے چچا شیرکوہ سے لی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Saladin's real name was Yusuf, and Salah ad-Din is an honorific meaning righteousness of the faith.",
+    "He was born around 1137 in the city of Tikrit in Iraq.",
+    "His family was Kurdish and came from a village near Dvin in Armenia.",
+    "His father Ayyub was the warden of the Tikrit fortress, and his uncle Asad ad-Din Shirkuh later became a great military commander.",
+    "According to Ibn Shaddad, the family left Tikrit on the very night Yusuf was born.",
+    "Later the family entered the service of the Zengid rulers, and Saladin took his military training from his uncle Shirkuh."
+   ],
+   "shots": [
+    {
+     "search": "Saladin",
+     "at": 1
+    },
+    {
+     "search": "Tikrit",
+     "at": 2
+    },
+    {
+     "search": "Kurds",
+     "at": 3
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Tikrit",
+        34.61,
+        43.68,
+        "Iraq"
+       ],
+       [
+        "Damascus",
+        33.51,
+        36.28,
+        "Syria"
+       ],
+       [
+        "Cairo",
+        30.04,
+        31.24,
+        "Egypt"
+       ]
+      ],
+      "title": "Tikrit, Damascus and Cairo",
+      "routes": "none"
+     },
+     "at": 4
+    },
+    {
+     "search": "Shirkuh",
+     "at": 5
+    },
+    {
+     "search": "Zengid dynasty",
+     "at": 6
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Yusuf, son of Ayyub",
+    "ur": "یوسف بن ایوب"
+   },
+   "feel": "گرم اور سادہ آواز۔ نسب اور تاریخیں صاف پڑھیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "یوسف"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "گیارہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کرد"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "شیرکوہ"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "رات"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "تربیت"
+    }
+   ],
+   "chapter": {
+    "n": 1,
+    "ur": "ایک کرد نوجوان",
+    "en": "A Young Kurd"
+   }
+  },
+  {
+   "text_on_screen": "Egypt, 1164 to 1169",
+   "narration_ur": "گیارہ سو چونسٹھ میں نور الدین نے شیرکوہ کو مصر بھیجا، اور نوجوان صلاح الدین بھی ان کے ساتھ گئے۔ شیرکوہ نے وزیر شاور کو اقتدار واپس دلایا، مگر شاور نے پھر یروشلم کے بادشاہ املرک سے اتحاد کر لیا۔ گیارہ سو چھیاسٹھ اور سڑسٹھ میں شیرکوہ دوبارہ آئے، مگر صلیبی اسکندریہ اور قاہرہ میں بیٹھ گئے۔ گیارہ سو انہتر میں شیرکوہ تیسری بار آئے، صلیبیوں کو نکالا، اور شاور مارے گئے۔ شاور کے قتل میں صلاح الدین کے کردار کے بارے میں روایتیں مختلف ہیں۔ اسی سال شیرکوہ کا انتقال ہو گیا، اور چھبیس مارچ گیارہ سو انہتر کو صلاح الدین وزیر بنے۔ اس وقت ان کی عمر تقریباً بتیس سال تھی، اور وہ ایک کمزور فاطمی خلیفہ کے نیچے طاقتور وزیر تھے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In 1164 Nur ad-Din sent Shirkuh to Egypt, and the young Saladin went with him.",
+    "Shirkuh restored the vizier Shawar to power, but Shawar then allied himself with Amalric, king of Jerusalem.",
+    "In 1166 and 1167 Shirkuh came again, but the Crusaders settled in Alexandria and Cairo.",
+    "In 1169 Shirkuh came a third time, drove out the Crusaders, and Shawar was killed.",
+    "Accounts differ about Saladin's role in Shawar's killing.",
+    "That same year Shirkuh died, and on 26 March 1169 Saladin became vizier.",
+    "He was about thirty-two years old, and a powerful vizier under a weak Fatimid caliph."
+   ],
+   "shots": [
+    {
+     "search": "Shirkuh",
+     "at": 1
+    },
+    {
+     "search": "Alexandria",
+     "at": 2
+    },
+    {
+     "search": "Cairo",
+     "at": 3
+    },
+    {
+     "search": "Amalric of Jerusalem",
+     "at": 4
+    },
+    {
+     "search": "Fatimid Caliphate",
+     "at": 5
+    },
+    {
+     "search": "Al-Adid",
+     "at": 6
+    },
+    {
+     "search": "Saladin",
+     "at": 7
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Into Egypt",
+    "ur": "مصر کی طرف"
+   },
+   "feel": "رفتار بڑھائیں مگر نام اور سال صاف رکھیں۔ شاور کے قتل والے جملے میں احتیاط رکھیں۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "شیرکوہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "املرک"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بیٹھ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تیسری"
+    },
+    {
+     "m": [
+      "slow",
+      "pause"
+     ],
+     "w": "کردار"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "چھبیس"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بتیس"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Ruler of Egypt",
+   "narration_ur": "تیرہ ستمبر گیارہ سو اکہتر کو آخری فاطمی خلیفہ العاضد کا انتقال ہوا، اور صلاح الدین نے فاطمی خلافت ختم کر دی۔ قاہرہ میں جمعے کے خطبے میں اب بغداد کے عباسی خلیفہ کا نام لیا جانے لگا۔ مصر دو سو سال سے فاطمی خلفاء کے ماتحت تھا، اس لیے یہ بہت بڑی تبدیلی تھی۔ نور الدین چاہتے تھے کہ یہ کام ہو، مگر صلاح الدین پہلے ہچکچاتے رہے۔ دونوں کے تعلقات بگڑنے لگے، اور آخر میں نور الدین کو صلاح الدین کی وفاداری پر شک ہوا، اور انہوں نے مصر پر چڑھائی کی تیاری شروع کی۔ نو اگست گیارہ سو تہتر کو صلاح الدین کے والد ایوب گھوڑے سے گرنے کے حادثے کے بعد فوت ہو گئے۔ پندرہ مئی گیارہ سو چوہتر کو نور الدین دمشق میں بخار سے فوت ہوئے، اور ان کا بیٹا ابھی کم عمر تھا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "On 13 September 1171 the last Fatimid caliph al-Adid died, and Saladin ended the Fatimid caliphate.",
+    "In Cairo the Friday sermon now named the Abbasid caliph of Baghdad.",
+    "Egypt had been under the Fatimid caliphs for two hundred years, so this was a very great change.",
+    "Nur ad-Din wanted this done, but Saladin hesitated at first.",
+    "Their relations began to sour, and in the end Nur ad-Din doubted Saladin's loyalty and began preparing to march on Egypt.",
+    "On 9 August 1173 Saladin's father Ayyub died after a riding accident.",
+    "On 15 May 1174 Nur ad-Din died of fever in Damascus, and his son was still young."
+   ],
+   "shots": [
+    {
+     "search": "Al-Adid",
+     "at": 1
+    },
+    {
+     "search": "Citadel of Cairo",
+     "at": 2
+    },
+    {
+     "search": "Abbasid Caliphate",
+     "at": 3
+    },
+    {
+     "card": {
+      "ur": "ایک بڑی تبدیلی",
+      "en": "A great change"
+     },
+     "at": 4
+    },
+    {
+     "search": "Al-Azhar Mosque",
+     "at": 5
+    },
+    {
+     "search": "Damascus",
+     "at": 6
+    },
+    {
+     "search": "Citadel of Damascus",
+     "at": 7
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Sultan of Egypt",
+    "ur": "مصر کا سلطان"
+   },
+   "feel": "ٹھہرے ہوئے انداز میں۔ دو بڑے واقعات، خلافت کا خاتمہ اور نور الدین کی وفات، صاف الگ رکھیں۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "العاضد"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "خطبے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "تبدیلی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ہچکچاتے"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "وفاداری"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "ایوب"
+    },
+    {
+     "m": [
+      "slow",
+      "pause"
+     ],
+     "w": "بخار"
+    }
+   ],
+   "chapter": {
+    "n": 2,
+    "ur": "مصر کا حکمران",
+    "en": "Ruler of Egypt"
+   }
+  },
+  {
+   "text_on_screen": "Syria, and a debate",
+   "narration_ur": "نور الدین کے بعد شام میں اقتدار کی کشمکش شروع ہوئی، اور صلاح الدین نومبر گیارہ سو چوہتر میں دمشق میں داخل ہوئے۔ دمشق کے گورنر نے خود انہیں بلایا تھا، اس لیے شہر میں لڑائی نہیں ہوئی۔ گیارہ سو پچھتر میں انہوں نے حما کے قریب زنگی فوجوں کو شکست دی، اور عباسی خلیفہ نے انہیں مصر اور شام کا سلطان مان لیا۔ گیارہ سو تراسی میں حلب بھی ان کے ہاتھ آ گیا، مگر موصل پر وہ قبضہ نہ کر سکے۔ یہاں ایک سوال اٹھتا ہے جس پر آج بھی بحث ہے، کہ وہ صلیبیوں سے پہلے مسلمان حاکموں سے کیوں لڑے۔ ان کے حامی کہتے ہیں کہ بکھرے ہوئے شہر صلیبیوں کا مقابلہ نہیں کر سکتے تھے، اس لیے اتحاد ضروری تھا۔ ناقدین کہتے ہیں کہ اس میں اپنی حکومت بڑھانے کا مقصد بھی تھا، اور نور الدین کے خاندان کے ساتھ انصاف نہیں ہوا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "After Nur ad-Din a struggle for power began in Syria, and Saladin entered Damascus in November 1174.",
+    "The governor of Damascus had himself invited him, so there was no fighting in the city.",
+    "In 1175 he defeated the Zengid forces near Hama, and the Abbasid caliph recognised him as Sultan of Egypt and Syria.",
+    "In 1183 Aleppo also came into his hands, but he could not take Mosul.",
+    "Here a question arises that is still debated: why did he fight Muslim rulers before the Crusaders.",
+    "His supporters say that divided cities could not face the Crusaders, so unity was necessary.",
+    "Critics say that extending his own rule was also a motive, and that Nur ad-Din's family was not treated fairly."
+   ],
+   "shots": [
+    {
+     "search": "Damascus",
+     "at": 1
+    },
+    {
+     "search": "Citadel of Damascus",
+     "at": 2
+    },
+    {
+     "search": "Battle of the Horns of Hama",
+     "at": 3
+    },
+    {
+     "search": "Aleppo",
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "ایک بحث",
+      "en": "A debate"
+     },
+     "at": 5
+    },
+    {
+     "search": "Ayyubid dynasty",
+     "at": 6
+    },
+    {
+     "search": "Mosul",
+     "at": 7
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Damascus and Aleppo",
+    "ur": "دمشق اور حلب"
+   },
+   "feel": "متوازن آواز۔ ناقدین اور حامیوں کی بات برابر وزن سے پڑھیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کشمکش"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "گورنر"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "حما"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "موصل"
+    },
+    {
+     "m": [
+      "stress",
+      "pause"
+     ],
+     "w": "بحث"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اتحاد"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ناقدین"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Facing the Crusaders",
+   "narration_ur": "پچیس نومبر گیارہ سو ستتر کو رملہ کے قریب مونٹ جیزار کی لڑائی ہوئی، جو صلاح الدین کی بڑی شکستوں میں سے ہے۔ یروشلم کا بادشاہ بالڈوِن چہارم اس وقت تقریباً سولہ سال کا تھا، اور اسے کوڑھ کی بیماری تھی۔ ٹیمپلر شہسواروں کی قیادت میں صلیبی فوج نے صلاح الدین کی فوج پر اچانک حملہ کیا، اور صلاح الدین کو مصر کی طرف پسپا ہونا پڑا۔ مؤرخ لکھتے ہیں کہ اس شکست کے بعد انہوں نے اپنی فوج اور اتحاد کو مضبوط کیا۔ اگلے برسوں میں صلح کے معاہدے چلتے رہے، مگر دونوں طرف کشیدگی باقی رہی۔ ان معاہدوں کو توڑنے والوں میں رینالڈ آف شاتیون کا نام سب سے زیادہ آتا ہے۔ صلاح الدین کے مطابق اس نے حاجیوں کے ایک قافلے پر حملہ کیا، اور اسی سے ان کا غصہ بڑھا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "On 25 November 1177 the Battle of Montgisard was fought near Ramla, one of Saladin's great defeats.",
+    "The king of Jerusalem, Baldwin IV, was then about sixteen years old, and he had leprosy.",
+    "A Crusader force led by Templar knights surprised Saladin's army, and Saladin had to retreat towards Egypt.",
+    "Historians write that after this defeat he strengthened his army and his alliances.",
+    "In the following years truces continued, but tension remained on both sides.",
+    "Among those who broke these truces, the name of Raynald of Châtillon comes up most.",
+    "According to Saladin, he raided a caravan of pilgrims, and this deepened Saladin's anger."
+   ],
+   "shots": [
+    {
+     "search": "Battle of Montgisard",
+     "at": 1
+    },
+    {
+     "search": "Baldwin IV of Jerusalem",
+     "at": 2
+    },
+    {
+     "search": "Ramla",
+     "at": 3
+    },
+    {
+     "search": "Knights Templar",
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "کشیدہ صلح",
+      "en": "A tense truce"
+     },
+     "at": 5
+    },
+    {
+     "search": "Raynald of Châtillon",
+     "at": 6
+    },
+    {
+     "search": "Hajj",
+     "at": 7
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Montgisard, 1177",
+    "ur": "مونٹ جیزار، ۱۱۷۷"
+   },
+   "feel": "تناؤ کے ساتھ۔ شکست کا ذکر ایمانداری سے، بغیر جوش کے۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "مونٹ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بالڈوِن"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "اچانک"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مؤرخ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "معاہدے"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "رینالڈ"
+    },
+    {
+     "m": [
+      "slow",
+      "pause"
+     ],
+     "w": "حاجیوں"
+    }
+   ],
+   "chapter": {
+    "n": 3,
+    "ur": "صلیبیوں کے سامنے",
+    "en": "Facing the Crusaders"
+   }
+  },
+  {
+   "text_on_screen": "Hattin, 4 July 1187",
+   "narration_ur": "تین جولائی گیارہ سو ستاسی کو صلیبی فوج سخت گرمی میں گلیل کی طرف چلی، جس میں تقریباً اٹھارہ سے بیس ہزار آدمی تھے۔ صلاح الدین کی فوج کا اندازہ بیس سے چالیس ہزار تک لگایا جاتا ہے، اور مؤرخین کے اندازے مختلف ہیں۔ صلیبیوں کا پانی تک پہنچنے کا راستہ بند ہو گیا، اور وہ ایک خشک سطح مرتفع پر رات گزارنے پر مجبور ہوئے۔ صلاح الدین کے آدمی طبریہ کی جھیل سے اونٹوں پر پانی لاتے رہے۔ رات کو خشک گھاس میں آگ لگائی گئی، اور صبح دھوئیں نے صلیبیوں کی آنکھیں اندھی کر دیں۔ چار جولائی کو حطین کے دو ٹیلوں کے پاس پیاسی اور تھکی ہوئی صلیبی فوج ٹوٹ گئی۔ ان کی مقدس صلیب بھی، جسے وہ سچی صلیب کا ٹکڑا مانتے تھے، مسلمانوں کے ہاتھ آ گئی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "On 3 July 1187 the Crusader army marched into Galilee in fierce heat, with about eighteen to twenty thousand men.",
+    "Saladin's army is estimated at twenty to forty thousand, and historians' estimates differ.",
+    "The Crusaders' route to water was cut off, and they were forced to spend the night on a dry plateau.",
+    "Saladin's men kept bringing water from the lake of Tiberias on camels.",
+    "At night the dry grass was set on fire, and in the morning the smoke blinded the Crusaders.",
+    "On 4 July near the two hills of Hattin the thirsty and exhausted Crusader army broke.",
+    "Their holy cross too, which they believed to be a piece of the True Cross, fell into Muslim hands."
+   ],
+   "shots": [
+    {
+     "search": "Galilee",
+     "at": 1
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Acre",
+        32.92,
+        35.07,
+        "Israel"
+       ],
+       [
+        "Tiberias",
+        32.79,
+        35.53,
+        "Israel"
+       ],
+       [
+        "Jerusalem",
+        31.78,
+        35.22,
+        "Israel"
+       ]
+      ],
+      "title": "Acre, Tiberias and Jerusalem",
+      "routes": "none"
+     },
+     "at": 2
+    },
+    {
+     "search": "Sea of Galilee",
+     "at": 3
+    },
+    {
+     "card": {
+      "ur": "پانی اور آگ",
+      "en": "Water and fire"
+     },
+     "at": 4
+    },
+    {
+     "search": "Horns of Hattin",
+     "at": 5
+    },
+    {
+     "search": "Battle of Hattin",
+     "at": 6
+    },
+    {
+     "search": "True Cross",
+     "at": 7
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Hattin, 1187",
+    "ur": "حطین، ۱۱۸۷"
+   },
+   "sfx": "hit",
+   "feel": "رفتار تیز، آواز میں شدت۔ پانی اور آگ کے جملے پر زور دیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "گلیل"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اندازہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پانی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اونٹوں"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "گھاس"
+    },
+    {
+     "m": [
+      "slow",
+      "pause"
+     ],
+     "w": "ٹیلوں"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مقدس"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "After Hattin",
+   "narration_ur": "حطین کے بعد قیدیوں کا فیصلہ ہونا تھا، اور یہاں تاریخ کے صفحات نرم نہیں ہیں۔ یروشلم کے بادشاہ گائے آف لوزینیاں کو دمشق لے جایا گیا، اور وہ گیارہ سو اٹھاسی میں رہا ہوئے۔ رینالڈ آف شاتیون کو صلاح الدین نے سزائے موت دی، کیونکہ ان کے بقول اس نے صلح توڑ کر قافلے پر حملہ کیا تھا۔ کچھ بیانوں میں صلاح الدین نے خود وار کیا، اور کچھ میں ان کے محافظوں نے۔ تقریباً دو سو ٹیمپلر اور ہاسپٹلر شہسواروں کے سر قلم کرائے گئے، مگر ٹیمپلر کا سربراہ بچا لیا گیا۔ بہت سے دوسرے قیدی غلام بنا کر بیچے گئے۔ اس کے بعد صلاح الدین نے تقریباً باون قلعے اور شہر لے لیے، جن میں عکہ، نابلس، یافا، صیدا، بیروت اور عسقلان شامل تھے۔ صور مزاحمت کرتا رہا، کیونکہ کانراڈ آف مونٹ فیراٹ وہاں پہنچ گیا تھا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "After Hattin the fate of the captives had to be decided, and here the pages of history are not gentle.",
+    "The king of Jerusalem, Guy of Lusignan, was taken to Damascus, and was released in 1188.",
+    "Saladin had Raynald of Châtillon put to death, because, he said, he had broken the truce by raiding the caravan.",
+    "In some accounts Saladin struck himself, and in others his guards did.",
+    "About two hundred Templar and Hospitaller knights were beheaded, but the Templar Grand Master was spared.",
+    "Many other captives were sold into slavery.",
+    "After this Saladin took about fifty-two forts and towns, including Acre, Nablus, Jaffa, Sidon, Beirut and Ascalon.",
+    "Tyre held out, because Conrad of Montferrat had arrived there."
+   ],
+   "shots": [
+    {
+     "search": "Guy of Lusignan",
+     "at": 1
+    },
+    {
+     "search": "Damascus",
+     "at": 2
+    },
+    {
+     "search": "Kerak Castle",
+     "at": 3
+    },
+    {
+     "search": "Knights Hospitaller",
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "باون قلعے اور شہر",
+      "en": "About fifty-two forts and towns"
+     },
+     "at": 5
+    },
+    {
+     "search": "Acre, Israel",
+     "at": 6
+    },
+    {
+     "search": "Tyre, Lebanon",
+     "at": 7
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "The captives",
+    "ur": "قیدی"
+   },
+   "feel": "سنجیدہ اور سیدھی آواز۔ قتل اور غلامی کے جملے بغیر مبالغے کے پڑھیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow",
+      "pause"
+     ],
+     "w": "قیدیوں"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "دمشق"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "صلح"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بیانوں"
+    },
+    {
+     "m": [
+      "stress",
+      "pause"
+     ],
+     "w": "ہاسپٹلر"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "غلام"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "باون"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کانراڈ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Jerusalem, October 1187",
+   "narration_ur": "بیس ستمبر گیارہ سو ستاسی کو صلاح الدین کی فوج نے بیت المقدس کا محاصرہ شروع کیا۔ شہر میں سپاہی بہت کم تھے، اور ہزاروں پناہ گزین اندر جمع تھے۔ بالیان آف ایبلین شہر کے دفاع کے سردار بنے، جنہیں پہلے صلاح الدین سے اپنے خاندان کو لینے کی اجازت ملی تھی۔ انتیس ستمبر کو دیوار میں شگاف پڑ گیا، اور بالیان نے ہتھیار ڈالنے کی بات شروع کی۔ صلاح الدین نے پہلے غیر مشروط ہتھیار ڈالنے کا مطالبہ کیا، مگر بات چیت کے بعد فدیہ طے ہوا۔ ہر مرد کے دس دینار، ہر عورت کے پانچ، اور ہر بچے کے دو دینار۔ غریبوں کے لیے الگ سودا ہوا، جس میں سات ہزار لوگ تیس ہزار دینار پر آزاد ہوئے۔ غلام بنائے جانے والوں کی تعداد پر ذرائع میں اختلاف ہے، گیارہ ہزار سے پندرہ ہزار تک۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "On 20 September 1187 Saladin's army began the siege of Jerusalem.",
+    "There were very few soldiers in the city, and thousands of refugees had gathered inside.",
+    "Balian of Ibelin became the leader of the defence; he had first obtained Saladin's permission to fetch his family.",
+    "On 29 September a breach opened in the wall, and Balian began talks of surrender.",
+    "Saladin first demanded unconditional surrender, but after negotiation a ransom was set.",
+    "Ten dinars for each man, five for each woman, and two for each child.",
+    "A separate deal was made for the poor, in which seven thousand people went free for thirty thousand dinars.",
+    "Sources disagree on how many were enslaved, from about eleven thousand to fifteen thousand."
+   ],
+   "shots": [
+    {
+     "search": "Siege of Jerusalem (1187)",
+     "at": 1
+    },
+    {
+     "search": "Jerusalem",
+     "at": 2
+    },
+    {
+     "search": "Balian of Ibelin",
+     "at": 3
+    },
+    {
+     "search": "Tower of David",
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "فدیہ",
+      "en": "The ransom"
+     },
+     "at": 5
+    },
+    {
+     "search": "Dinar",
+     "at": 6
+    },
+    {
+     "search": "Old City of Jerusalem",
+     "at": 7
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Jerusalem, 1187",
+    "ur": "بیت المقدس، ۱۱۸۷"
+   },
+   "feel": "سنجیدہ اور باوقار۔ فدیے کی رقم آہستہ اور واضح پڑھیں۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "محاصرہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "پناہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بالیان"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "شگاف"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "فدیہ"
+    },
+    {
+     "m": [
+      "stress",
+      "pause"
+     ],
+     "w": "دس"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "سات"
+    },
+    {
+     "m": [
+      "slow",
+      "pause"
+     ],
+     "w": "اختلاف"
+    }
+   ],
+   "chapter": {
+    "n": 4,
+    "ur": "بیت المقدس",
+    "en": "Jerusalem"
+   }
+  },
+  {
+   "text_on_screen": "Two cities, two ways",
+   "narration_ur": "سن ایک ہزار ننانوے میں جب صلیبیوں نے یروشلم لیا تھا، تو شہر میں بڑا قتل عام ہوا تھا۔ گیارہ سو ستاسی کا ہتھیار ڈالنا اس کے مقابلے میں بہت کم خونریز تھا، اور مؤرخین اس کا ذکر اکثر کرتے ہیں۔ کلیسائے مقبرۂ مقدس تین دن بند رہا، پھر صلاح الدین نے اسے گرانے کے بجائے دوبارہ کھول دیا۔ رومی کیتھولک زائرین سے فیس لی گئی، جبکہ آرتھوڈاکس اور دوسرے مشرقی عیسائی آزادی سے آ سکتے تھے۔ مسجد اقصیٰ کو دوبارہ مسلمانوں کی عبادت کے لیے تیار کیا گیا، اور قبۃ الصخرہ پر لگی سنہری صلیب اتار دی گئی۔ صلاح الدین نے یہودیوں کو بھی شہر میں دوبارہ بسنے کی اجازت دی۔ یورپ میں نئی صلیبی مہم کی تیاری شروع ہوئی، اور انگلستان اور فرانس نے اس کے لیے صلاح الدین ٹیکس لگایا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In 1099, when the Crusaders took Jerusalem, there was a great slaughter in the city.",
+    "The surrender of 1187 was far less bloody by comparison, and historians often point this out.",
+    "The Church of the Holy Sepulchre stayed closed for three days, and then Saladin chose to reopen it rather than destroy it.",
+    "Catholic pilgrims were charged a fee, while Orthodox and other Eastern Christians could come freely.",
+    "Al-Aqsa Mosque was prepared again for Muslim worship, and the golden cross on the Dome of the Rock was taken down.",
+    "Saladin also allowed Jews to resettle in the city.",
+    "In Europe preparation for a new Crusade began, and England and France levied the Saladin tithe to pay for it."
+   ],
+   "shots": [
+    {
+     "search": "Siege of Jerusalem (1099)",
+     "at": 1
+    },
+    {
+     "card": {
+      "ur": "دو شہر، دو انداز",
+      "en": "Two cities, two ways"
+     },
+     "at": 2
+    },
+    {
+     "search": "Church of the Holy Sepulchre",
+     "at": 3
+    },
+    {
+     "search": "Christian pilgrimage",
+     "at": 4
+    },
+    {
+     "search": "Al-Aqsa Mosque",
+     "at": 5
+    },
+    {
+     "search": "Dome of the Rock",
+     "at": 6
+    },
+    {
+     "search": "Saladin tithe",
+     "at": 7
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "1099 and 1187",
+    "ur": "۱۰۹۹ اور ۱۱۸۷"
+   },
+   "feel": "پرسکون آواز۔ موازنے میں کسی طرف جھکاؤ نہ دکھائیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "یروشلم"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "مقابلے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "گرانے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کیتھولک"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اقصیٰ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "یہودیوں"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ٹیکس"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The Third Crusade",
+   "narration_ur": "تیسری صلیبی جنگ گیارہ سو نواسی میں شروع ہوئی، اور اس میں تین بادشاہ شامل ہوئے۔ جرمنی کے شہنشاہ فریڈرک باربروسا، فرانس کے فلپ دوم، اور انگلستان کے رچرڈ اول۔ فریڈرک دس جون گیارہ سو نوے کو راستے میں ایک دریا میں ڈوب کر مر گئے، اور ان کی زیادہ تر فوج واپس چلی گئی۔ صلیبی گیارہ سو نواسی سے عکہ کا محاصرہ کیے ہوئے تھے، اور صلاح الدین کی فوج ان کے گرد تھی۔ فلپ اپریل میں اور رچرڈ جون گیارہ سو اکانوے میں پہنچے، اور بارہ جولائی کو عکہ صلیبیوں کے ہاتھ آ گیا۔ رچرڈ بہادری کے باعث یورپ میں شیر دل کہلاتے تھے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The Third Crusade began in 1189, and three kings took part.",
+    "Frederick Barbarossa, the emperor of Germany, Philip II of France, and Richard I of England.",
+    "Frederick drowned in a river on the way on 10 June 1190, and most of his army went home.",
+    "Since 1189 the Crusaders had been besieging Acre, and Saladin's army was around them.",
+    "Philip arrived in April and Richard in June 1191, and on 12 July Acre fell to the Crusaders.",
+    "Richard was called the Lionheart in Europe because of his courage."
+   ],
+   "shots": [
+    {
+     "search": "Third Crusade",
+     "at": 1
+    },
+    {
+     "search": "Richard I of England",
+     "at": 2
+    },
+    {
+     "search": "Philip II of France",
+     "at": 3
+    },
+    {
+     "search": "Frederick I, Holy Roman Emperor",
+     "at": 4
+    },
+    {
+     "search": "Siege of Acre (1189–1191)",
+     "at": 5
+    },
+    {
+     "search": "Old City of Acre",
+     "at": 6
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Three kings",
+    "ur": "تین بادشاہ"
+   },
+   "feel": "رفتار تیز۔ تینوں بادشاہوں کے نام صاف اور الگ پڑھیں۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تین"
+    },
+    {
+     "m": [
+      "slow",
+      "pause"
+     ],
+     "w": "فریڈرک"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "دریا"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "عکہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "رچرڈ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بہادری"
+    }
+   ],
+   "chapter": {
+    "n": 5,
+    "ur": "تیسری صلیبی جنگ",
+    "en": "The Third Crusade"
+   }
+  },
+  {
+   "text_on_screen": "Acre, August 1191",
+   "narration_ur": "عکہ کے سودے میں مسلمان قیدیوں کی رہائی کے بدلے فدیہ طے ہوا تھا۔ صلاح الدین نے رقم کی ادائیگی میں تاخیر کی۔ بیس اگست گیارہ سو اکانوے کو رچرڈ نے تقریباً ستائیس سو مسلمان قیدیوں کو قتل کرنے کا حکم دیا۔ مؤرخ لکھتے ہیں کہ جواب میں صلاح الدین نے بھی اپنے ہاں کے صلیبی قیدیوں کو مروا دیا۔ یہ واقعہ دونوں طرف کے لیے ایک سخت اخلاقی سوال ہے، اور اسے آج بھی تنقید کے ساتھ یاد کیا جاتا ہے۔ یعنی صلاح الدین کی رحم دلی کی کہانیاں اپنی جگہ، مگر جنگ میں دونوں طرف سخت فیصلے ہوئے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In the deal over Acre a ransom had been set in exchange for the release of Muslim captives.",
+    "Saladin delayed payment of the money.",
+    "On 20 August 1191 Richard ordered about twenty-seven hundred Muslim captives to be killed.",
+    "Historians write that in response Saladin also had the Crusader captives he held killed.",
+    "This episode is a hard moral question for both sides, and it is still remembered with criticism today.",
+    "So the stories of Saladin's mercy have their place, but in war both sides made harsh decisions."
+   ],
+   "shots": [
+    {
+     "card": {
+      "ur": "عکہ، ۱۱۹۱",
+      "en": "Acre, 1191"
+     },
+     "at": 1
+    },
+    {
+     "search": "Acre, Israel",
+     "at": 2
+    },
+    {
+     "card": {
+      "ur": "۲۰ اگست ۱۱۹۱",
+      "en": "20 August 1191"
+     },
+     "at": 3
+    },
+    {
+     "search": "Richard I of England",
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "ایک سخت سوال",
+      "en": "A hard question"
+     },
+     "at": 5
+    },
+    {
+     "search": "Saladin",
+     "at": 6
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Acre's prisoners",
+    "ur": "عکہ کے قیدی"
+   },
+   "feel": "بہت سنجیدہ اور برابر آواز۔ دونوں طرف کے فیصلے ایک ہی لہجے میں بتائیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "سودے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "رقم"
+    },
+    {
+     "m": [
+      "stress",
+      "pause"
+     ],
+     "w": "رچرڈ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مؤرخ"
+    },
+    {
+     "m": [
+      "slow",
+      "pause"
+     ],
+     "w": "اخلاقی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "رحم"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Arsuf and the road to Jerusalem",
+   "narration_ur": "سات ستمبر گیارہ سو اکانوے کو ارسوف کی لڑائی ہوئی، جس میں رچرڈ جیتے اور صلاح الدین کی فوج کو بھاری نقصان ہوا۔ رچرڈ نے یافا کو اپنا اڈا بنایا، اور بیت المقدس کی طرف بڑھے۔ مگر وہ دو بار شہر کے قریب پہنچ کر لوٹ گئے، پہلے خراب موسم اور گھیرے جانے کے خوف سے، پھر سرداروں کے اختلاف سے۔ صلاح الدین کے بھائی العادل رچرڈ سے بات چیت کرتے رہے۔ جولائی گیارہ سو بانوے میں صلاح الدین نے یافا لے لیا، مگر رچرڈ کے جوابی حملے میں انہیں شکست ہوئی۔ دونوں فوجیں تھک چکی تھیں، اور رچرڈ کو یورپ لوٹنے کی فکر تھی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "On 7 September 1191 the Battle of Arsuf was fought; Richard won and Saladin's army suffered heavy losses.",
+    "Richard made Jaffa his base and moved towards Jerusalem.",
+    "But twice they came close to the city and turned back, first because of bad weather and fear of being trapped, then because their leaders disagreed.",
+    "Saladin's brother al-Adil kept talking with Richard.",
+    "In July 1192 Saladin took Jaffa, but he was beaten in Richard's counterattack.",
+    "Both armies were worn out, and Richard was anxious to return to Europe."
+   ],
+   "shots": [
+    {
+     "search": "Battle of Arsuf",
+     "at": 1
+    },
+    {
+     "search": "Jaffa",
+     "at": 2
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Acre",
+        32.92,
+        35.07,
+        "Israel"
+       ],
+       [
+        "Arsuf",
+        32.2,
+        34.83,
+        "Israel"
+       ],
+       [
+        "Jaffa",
+        32.05,
+        34.75,
+        "Israel"
+       ],
+       [
+        "Jerusalem",
+        31.78,
+        35.22,
+        "Israel"
+       ]
+      ],
+      "title": "The coast road to Jerusalem",
+      "routes": "none"
+     },
+     "at": 3
+    },
+    {
+     "search": "Al-Adil I",
+     "at": 4
+    },
+    {
+     "search": "Battle of Jaffa (1192)",
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "بیت المقدس نہیں ملا",
+      "en": "Jerusalem was not taken"
+     },
+     "at": 6
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Arsuf, 1191",
+    "ur": "ارسوف، ۱۱۹۱"
+   },
+   "feel": "رفتار کے ساتھ، پھر آخری دو جملوں میں تھکن کا احساس۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ارسوف"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "یافا"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "لوٹ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "العادل"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "جوابی"
+    },
+    {
+     "m": [
+      "slow",
+      "pause"
+     ],
+     "w": "تھک"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Peace, and the end",
+   "narration_ur": "دو ستمبر گیارہ سو بانوے کو صلح کا معاہدہ ہوا، جسے رملہ یا یافا کا معاہدہ کہا جاتا ہے۔ بیت المقدس مسلمانوں کے پاس رہا، اور غیر مسلح عیسائی زائرین اور تاجروں کو آنے کی اجازت ملی۔ صور سے یافا تک کا ساحل صلیبیوں کے پاس رہا، اور عسقلان کے قلعے گرائے جانے تھے۔ تین سال کی جنگ بندی طے ہوئی، اور نو اکتوبر کو رچرڈ ارض مقدس سے روانہ ہو گئے۔ صلاح الدین دمشق لوٹ آئے، جہاں چار مارچ گیارہ سو ترانوے کو بخار سے ان کا انتقال ہو گیا۔ ان کی عمر تقریباً پچپن سال تھی، اور وہ اپنی دولت بانٹ چکے تھے۔ ابن شداد کے مطابق، خزانے میں صرف سینتالیس درہم اور ایک سونے کا سکہ رہ گیا تھا۔ ان کا مقبرہ دمشق میں اموی مسجد کے ساتھ ہے، جہاں ایک پرانا لکڑی کا تابوت اور ایک بعد کا سنگ مرمر کا تابوت رکھا ہے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "On 2 September 1192 a peace treaty was made, called the Treaty of Ramla or of Jaffa.",
+    "Jerusalem stayed with the Muslims, and unarmed Christian pilgrims and traders were allowed to visit.",
+    "The coast from Tyre to Jaffa stayed with the Crusaders, and the fortifications of Ascalon were to be demolished.",
+    "A three-year truce was agreed, and on 9 October Richard left the Holy Land.",
+    "Saladin returned to Damascus, where on 4 March 1193 he died of a fever.",
+    "He was about fifty-five years old, and he had given away his wealth.",
+    "According to Ibn Shaddad, only forty-seven dirhams and one gold coin were left in the treasury.",
+    "His mausoleum stands beside the Umayyad Mosque in Damascus, where an old wooden coffin and a later marble one are kept."
+   ],
+   "shots": [
+    {
+     "search": "Treaty of Ramla",
+     "at": 1
+    },
+    {
+     "card": {
+      "ur": "زائرین کو اجازت",
+      "en": "Pilgrims allowed"
+     },
+     "at": 2
+    },
+    {
+     "search": "Ascalon",
+     "at": 3
+    },
+    {
+     "search": "Damascus",
+     "at": 4
+    },
+    {
+     "search": "Baha ad-Din ibn Shaddad",
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "۴۷ درہم",
+      "en": "47 dirhams"
+     },
+     "at": 6
+    },
+    {
+     "search": "Mausoleum of Saladin",
+     "at": 7
+    },
+    {
+     "search": "Umayyad Mosque",
+     "at": 8
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Peace and death",
+    "ur": "صلح اور وفات"
+   },
+   "feel": "پرسکون اور آہستہ۔ آخری جملے وقار اور خاموشی کے ساتھ۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "صلح"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مسلمانوں"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ساحل"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "جنگ"
+    },
+    {
+     "m": [
+      "soft",
+      "slow"
+     ],
+     "w": "لوٹ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "دولت"
+    },
+    {
+     "m": [
+      "stress",
+      "pause"
+     ],
+     "w": "سینتالیس"
+    },
+    {
+     "m": [
+      "soft",
+      "slow"
+     ],
+     "w": "اموی"
+    }
+   ],
+   "chapter": {
+    "n": 6,
+    "ur": "صلح اور وفات",
+    "en": "Peace and Death"
+   }
+  },
+  {
+   "text_on_screen": "Hero and evidence",
+   "narration_ur": "صلاح الدین کے بعد ان کے بیٹے الافضل اور العزیز عثمان وارث بنے، اور ایوبی خاندان نے مصر پر تقریباً اسی سال حکومت کی۔ آج انہیں کرد، عرب، ترک اور مسلمان، سب اپنا ہیرو مانتے ہیں۔ یورپ کے قرون وسطیٰ اور رومانوی ادب میں انہیں سخاوت اور شرافت کی مثال سمجھا گیا۔ مگر مؤرخین کچھ سوال بھی اٹھاتے ہیں، جیسے شاور کے قتل کا الزام، فلسفی سہروردی کی سزا، اور مصر میں اپنے مخالفین کا غصہ۔ حطین اور عکہ میں قیدیوں کے ساتھ سلوک پر بھی ہر طرف سے تنقید ہوتی ہے۔ کسی بھی بڑی شخصیت کو سمجھنے کے لیے اس کی کہانی اور اس کے ثبوت دونوں دیکھنے پڑتے ہیں۔ اگلی ویڈیو میں ہم ڈیورنڈ لائن کی کہانی دیکھیں گے، جو پاکستان اور افغانستان کی سرحد ہے۔ اگر ویڈیو پسند آئی تو چینل کو سبسکرائب کریں، اور بتائیں کہ صلاح الدین کی کون سی بات آپ کو سب سے زیادہ متاثر کرتی ہے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "After Saladin his sons al-Afdal and al-Aziz Uthman succeeded him, and the Ayyubid family ruled Egypt for about eighty years.",
+    "Today Kurds, Arabs, Turks and Muslims all regard him as their hero.",
+    "In European medieval and Romantic literature he was seen as a model of generosity and chivalry.",
+    "But historians also raise some questions, such as the accusation over Shawar's killing, the punishment of the philosopher al-Suhrawardi, and the anger of his opponents in Egypt.",
+    "The treatment of captives at Hattin and Acre is also criticised from every side.",
+    "To understand any great figure one has to look at both the story and the evidence.",
+    "In the next video we will look at the story of the Durand Line, the border between Pakistan and Afghanistan.",
+    "If you liked the video, subscribe to the channel, and tell us which thing about Saladin impresses you most."
+   ],
+   "shots": [
+    {
+     "search": "Ayyubid dynasty",
+     "at": 1
+    },
+    {
+     "search": "Saladin",
+     "at": 2
+    },
+    {
+     "search": "Citadel of Cairo",
+     "at": 3
+    },
+    {
+     "card": {
+      "ur": "ہیرو اور ثبوت",
+      "en": "The hero and the evidence"
+     },
+     "at": 4
+    },
+    {
+     "search": "Mausoleum of Saladin",
+     "at": 5
+    },
+    {
+     "search": "Durand Line",
+     "at": 6
+    },
+    {
+     "search": "Khyber Pass",
+     "at": 7
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Saladin's legacy",
+    "ur": "صلاح الدین کی میراث"
+   },
+   "feel": "گرم اور سادہ، جیسے بات سمیٹ رہے ہوں۔ آخری جملہ دوستانہ۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "الافضل"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "کرد"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "سخاوت"
+    },
+    {
+     "m": [
+      "slow",
+      "pause"
+     ],
+     "w": "سوال"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "قیدیوں"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کہانی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ڈیورنڈ"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "چینل"
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "title": "Hattin 1187: The Battle Without Water #Shorts",
+   "scenes": [
+    {
+     "image": "08a",
+     "text_on_screen": "Galilee, July 1187",
+     "narration_ur": "تین جولائی گیارہ سو ستاسی کو صلیبی فوج سخت گرمی میں گلیل کی طرف چلی۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "08c",
+     "text_on_screen": "No water",
+     "narration_ur": "ان کا پانی کا راستہ بند ہو گیا، جبکہ صلاح الدین کے آدمی جھیل سے پانی لاتے رہے۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "08e",
+     "text_on_screen": "The Horns of Hattin",
+     "narration_ur": "رات کو خشک گھاس میں آگ لگائی گئی، اور صبح دھوئیں نے صلیبیوں کی آنکھیں اندھی کر دیں۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "08f",
+     "text_on_screen": "4 July 1187",
+     "narration_ur": "چار جولائی کو حطین کے ٹیلوں کے پاس پیاسی صلیبی فوج ٹوٹ گئی۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "08g",
+     "text_on_screen": "The True Cross",
+     "narration_ur": "ان کی مقدس صلیب بھی مسلمانوں کے ہاتھ آ گئی۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "09a",
+     "text_on_screen": "After Hattin",
+     "narration_ur": "اس کے بعد صلاح الدین نے تقریباً باون قلعے اور شہر لے لیے۔ مکمل کہانی ویڈیو میں دیکھیں۔",
+     "narration_roman": ""
+    }
+   ]
+  },
+  {
+   "title": "Jerusalem 1187: What Saladin Did After Winning #Shorts",
+   "scenes": [
+    {
+     "image": "10a",
+     "text_on_screen": "20 September 1187",
+     "narration_ur": "بیس ستمبر گیارہ سو ستاسی کو بیت المقدس کا محاصرہ شروع ہوا۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "10c",
+     "text_on_screen": "Balian of Ibelin",
+     "narration_ur": "شہر کے سردار بالیان نے آخر میں ہتھیار ڈالنے کی بات شروع کی۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "10f",
+     "text_on_screen": "The ransom",
+     "narration_ur": "فدیہ طے ہوا: مرد کے دس، عورت کے پانچ، اور بچے کے دو دینار۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "11c",
+     "text_on_screen": "The Holy Sepulchre",
+     "narration_ur": "کلیسائے مقبرۂ مقدس تین دن بند رہا، مگر گرایا نہیں گیا۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "11f",
+     "text_on_screen": "The Dome of the Rock",
+     "narration_ur": "قبۃ الصخرہ پر لگی سنہری صلیب اتار دی گئی۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "11g",
+     "text_on_screen": "Europe responds",
+     "narration_ur": "یورپ نے نئی صلیبی مہم کی تیاری شروع کی۔ مکمل کہانی ویڈیو میں دیکھیں۔",
+     "narration_roman": ""
+    }
+   ]
+  },
+  {
+   "title": "47 Dirhams: The Death of Saladin, 1193 #Shorts",
+   "scenes": [
+    {
+     "image": "15a",
+     "text_on_screen": "Treaty, September 1192",
+     "narration_ur": "دو ستمبر گیارہ سو بانوے کو رچرڈ اور صلاح الدین کے درمیان صلح ہوئی۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "15c",
+     "text_on_screen": "The coast",
+     "narration_ur": "ساحل صلیبیوں کے پاس رہا، اور بیت المقدس مسلمانوں کے پاس۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "15d",
+     "text_on_screen": "Damascus, 1193",
+     "narration_ur": "صلاح الدین دمشق لوٹے، اور چار مارچ گیارہ سو ترانوے کو بخار سے فوت ہو گئے۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "15e",
+     "text_on_screen": "Ibn Shaddad",
+     "narration_ur": "ابن شداد کے مطابق، خزانے میں صرف سینتالیس درہم اور ایک سونے کا سکہ رہ گیا تھا۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "15g",
+     "text_on_screen": "The tomb",
+     "narration_ur": "ان کا مقبرہ دمشق میں اموی مسجد کے ساتھ ہے۔",
+     "narration_roman": ""
+    },
+    {
+     "image": "16a",
+     "text_on_screen": "The Ayyubids",
+     "narration_ur": "ان کے بعد ایوبی خاندان نے مصر پر حکومت کی۔ مکمل کہانی ویڈیو میں دیکھیں۔",
+     "narration_roman": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+TK013 - UPLOAD DETAILS  (topic: new order #4 - Salahuddin Ayyubi)
+===========================================================
+
+TITLE (best, already used as the file name)
+Salahuddin Ayyubi – सलाहुद्दीन अय्यूबी – صلاح الدین ایوبی
+
+OTHER TITLE OPTIONS
+2. Saladin: Hero and Evidence – सलाहुद्दीन: हीरो और सबूत – صلاح الدین: ہیرو اور ثبوت
+3. What Happened at Hattin? – हत्तीन में क्या हुआ – حطین میں کیا ہوا؟
+4. Jerusalem, 1187 – बैतुल मक़दिस, ११८७ – بیت المقدس، ۱۱۸۷
+5. 47 Dirhams: Saladin's Last Treasury – ४७ दिरहम – سینتالیس درہم
+
+THUMBNAIL
+Made by RENDER.bat: big Urdu words صلاح الدین ایوبی + "SALAHUDDIN AYYUBI" + "Hattin · Jerusalem · Third Crusade".
+(Neutral pictures only: Damascus Citadel, Sea of Galilee, Horns of Hattin, coins, maps, Saladin's mausoleum. No faces of the Prophet or his companions; no flags of any banned group.)
+
+DESCRIPTION  (paste; replace the CHAPTERS block with the file tk013_chapters.txt made by RENDER.bat)
+-----------------------------------------------------------
+Saladin (Salah ad-Din Yusuf ibn Ayyub, c. 1137-1193) was born in Tikrit to a Kurdish family and became Sultan of Egypt and Syria. This video follows his rise in Egypt, the end of the Fatimid caliphate in 1171, the Battle of Hattin (4 July 1187), the surrender of Jerusalem (2 October 1187), the Third Crusade, the peace of 1192 and his death in Damascus in 1193. Both Muslim and Crusader sources are used, and the disputed points (numbers, the captives at Hattin and Acre, his wars with other Muslim rulers) are marked as disputed.
+सलाहुद्दीन अय्यूबी (लगभग ११३७-११९३) तिक्रित में एक कुर्द परिवार में पैदा हुए और मिस्र और शाम के सुल्तान बने। यह वीडियो मिस्र में उनके उभार, ११७१ में फ़ातिमी ख़िलाफ़त के अंत, हत्तीन की जंग (४ जुलाई ११८७), बैतुल मक़दिस के समर्पण (२ अक्टूबर ११८७), तीसरी सलीबी जंग, ११९२ की सुलह और ११९३ में दमिश्क़ में उनकी वफ़ात को देखता है। जिन बातों पर इतिहासकारों में इख़्तिलाफ़ है, उन्हें साफ़ बताया गया है।
+صلاح الدین ایوبی (تقریباً ۱۱۳۷ تا ۱۱۹۳) تکریت میں ایک کرد خاندان میں پیدا ہوئے اور مصر و شام کے سلطان بنے۔ یہ ویڈیو مصر میں ان کے عروج، ۱۱۷۱ میں فاطمی خلافت کے خاتمے، حطین کی لڑائی (۴ جولائی ۱۱۸۷)، بیت المقدس کے ہتھیار ڈالنے (۲ اکتوبر ۱۱۸۷)، تیسری صلیبی جنگ، ۱۱۹۲ کی صلح اور ۱۱۹۳ میں دمشق میں ان کی وفات کو دیکھتی ہے۔ جن باتوں پر مؤرخین میں اختلاف ہے، انہیں صاف بتایا گیا ہے۔
+
+CHAPTERS
+(paste from tk013_chapters.txt)
+
+SOURCES (main)
+- Wikipedia: Saladin; Battle of Hattin; Siege of Jerusalem (1187); Third Crusade; Nur ad-Din Zangi; Battle of Montgisard; Treaty of Ramla; Ayyubid dynasty; Baha ad-Din ibn Shaddad
+- Baha ad-Din ibn Shaddad, The Rare and Excellent History of Saladin (trans. D. S. Richards, Ashgate 2001); excerpts: https://colorado.pressbooks.pub/warandsocietysourcebook/chapter/the-life-of-saladin/ and https://erenow.org/postclassical/muslims-and-crusaders-christianitys-wars-in-the-middle-east-1095-1382/26.php
+- Jonathan Phillips, The Life and Legend of the Sultan Saladin (Yale University Press, 2019)
+- Encyclopaedia Britannica, "Saladin" (for a second check of dates)
+- World History Encyclopedia, "Saladin": https://worldhistory.org/Saladin
+
+#Saladin #SalahuddinAyyubi #Hattin #Jerusalem #TareekhKiKahani #History
+
+TAGS (15)
+salahuddin ayyubi, saladin urdu, saladin history, battle of hattin, fall of jerusalem 1187, third crusade, richard the lionheart, ayyubid dynasty, saladin and richard, nur ad din zangi, treaty of ramla, islamic history urdu, crusades urdu, tareekh ki kahani, urdu documentary
+
+PINNED COMMENT
+آپ کے خیال میں صلاح الدین کی سب سے بڑی خوبی کیا تھی؟ احترام کے ساتھ لکھیں، اور کسی قوم یا مذہب کی توہین سے بچیں۔
+Main sources: Baha ad-Din ibn Shaddad (translated by D. S. Richards), Wikipedia articles on Saladin, Hattin, Jerusalem 1187 and the Third Crusade, Jonathan Phillips. Full list in the description.
+
+SUBTITLES TO UPLOAD (YouTube Studio > Subtitles > Add language)
+- Urdu: tk013_subtitles_Urdu.srt
+- English: tk013_subtitles_English.srt
+
+FACT-CHECK TABLE
+Claim | Source | Confidence
+Died 4 March 1193 in Damascus of a fever; buried next to the Umayyad Mosque; later marble sarcophagus beside the wooden one | Wikipedia (Saladin) | high
+Treasury held 47 Nasiri dirhams and one Tyrian gold piece | Baha ad-Din ibn Shaddad (Richards trans.; Hillenbrand) | high (the "no money for the funeral" story is a later telling, so the script says "later accounts" only in the notes, not in the narration)
+Born about 1137 in Tikrit; Kurdish family from near Dvin; father Ayyub warden of Tikrit; uncle Shirkuh | Wikipedia (Saladin; Ayyubid dynasty) | high ("about" used)
+Family left Tikrit the night he was born | Baha ad-Din via Wikipedia | medium (said "according to Ibn Shaddad")
+Egypt 1164, 1166-67, 1169; Shawar, Amalric; Shirkuh died 1169; Saladin vizier 26 March 1169 | Wikipedia (Nur ad-Din; Saladin) | high
+Saladin's role in Shawar's killing differs by source | Wikipedia (Saladin) | medium (said as disputed)
+Al-Adid died 13 Sept 1171; Fatimid caliphate ended; Abbasid name in the sermon | Wikipedia (Saladin) | high
+Nur ad-Din doubted Saladin's loyalty and prepared an expedition; died 15 May 1174 | Wikipedia (Nur ad-Din) | medium-high
+Father Ayyub died 9 Aug 1173 after a riding accident | Wikipedia (Saladin) | high
+Damascus Nov 1174 at the governor's request; Horns of Hama 1175; Abbasid recognition; Aleppo 1183; no Mosul | Wikipedia (Saladin) | high
+Montgisard 25 Nov 1177; Baldwin IV about 16 | Wikipedia | high (age from his birth year 1161, so "about")
+Raynald broke a truce by raiding a pilgrim caravan (Saladin's view) | Wikipedia (Hattin) | medium
+Hattin 3-4 July 1187; army sizes 18-20k vs 20-40k; no water, fire and smoke; True Cross captured | Wikipedia (Hattin) | high on dates, disputed numbers (said so)
+Raynald executed; accounts differ on who struck; about 200 Templars and Hospitallers beheaded, Grand Master spared; others sold as slaves | Wikipedia (Hattin) | medium-high
+About 52 towns taken; Acre, Nablus, Jaffa, Sidon, Beirut, Ascalon by mid-Sept; Tyre held | Wikipedia (Hattin) | high
+Jerusalem siege 20 Sept - 2 Oct 1187; wall breach 29 Sept; ransom 10/5/2 dinars; 7,000 for 30,000 dinars; enslaved 11,000 to 15,000 | Wikipedia (Siege of Jerusalem 1187) | high on terms, disputed on numbers (said so)
+Holy Sepulchre closed three days then reopened; Catholic pilgrims charged a fee; Dome of the Rock cross removed; Jews allowed to resettle | Wikipedia (Siege of Jerusalem 1187; Saladin) | medium-high
+1099 conquest was far bloodier | Wikipedia (Siege of Jerusalem 1187) | high
+Saladin tithe in England and France; Third Crusade 1189 with three leaders | Wikipedia | high
+Frederick drowned 10 June 1190; Philip joined 20 April 1191; Richard June 1191; Acre fell 12 July 1191 | Wikipedia (Third Crusade) | high (Richard's arrival month from general knowledge, checked against Britannica)
+20 Aug 1191: Richard ordered about 2,700 Muslim prisoners killed; Saladin then killed Christian prisoners | Wikipedia (Third Crusade) | medium-high (numbers vary by source; said "about")
+Arsuf 7 Sept 1191; two failed advances on Jerusalem; Jaffa July 1192 | Wikipedia (Third Crusade) | high
+Treaty 2 Sept 1192: Jerusalem stays Muslim, unarmed pilgrims allowed, Tyre-Jaffa coast Crusader, Ascalon demolished, three-year truce; Richard left 9 Oct 1192 | Wikipedia (Third Crusade) | high
+Called Treaty of Ramla or of Jaffa | Wikipedia (Third Crusade; Saladin) | medium (said "called ... or")
+Sons al-Afdal (Syria) and al-Aziz Uthman (Egypt) succeeded him; Ayyubids ruled Egypt until 1250 | Wikipedia (Saladin; Ayyubid dynasty) | high
+Regarded as a hero by Kurds, Arabs, Turks and Muslims; chivalry in Western literature | Wikipedia (Saladin) | high
+Disputed: Shawar's killing, al-Suhrawardi's execution | Wikipedia (Saladin) | medium

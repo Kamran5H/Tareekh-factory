@@ -27,4 +27,6 @@ tk011 | new order 2 | Khalid bin Walid: The Sword of Allah – ख़ालि�
 
 tk012 | new order 3 | The Second Anglo-Afghan War – दूसरी एंग्लो-अफ़ग़ान जंग – دوسری اینگلو افغان جنگ | 2026-11-28
 
-NEXT: tk013 = Salahuddin Ayyubi
+tk013 | new order 4 | Salahuddin Ayyubi – सलाहुद्दीन अय्यूबी – صلاح الدین ایوبی | 2026-11-29
+
+NEXT: tk014 = The Durand Line
