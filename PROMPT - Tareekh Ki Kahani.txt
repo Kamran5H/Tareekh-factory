@@ -78,6 +78,11 @@ PICTURES AND VIDEO (Google Flow first, real pictures as proof)
 - No "AI" or "reconstruction" label on screen. On YouTube, "Altered or synthetic content" is set automatically
   (factory\upload_settings.txt ai_label=auto) - that is YouTube's rule for realistic generated scenes, not a screen tag.
 
+VISUAL QUALITY (his rules, Dec 2026)
+- The first 30-60 seconds must be attractive, shocking, full of suspense and visually perfect (Flow shots first).
+- Pictures, voice and Flow videos form one cohesive, well organised whole: every shot fits its sentence and the 16:9
+  screen. Claude checks every real picture by eye before he renders, and drops or replaces any strange one.
+
 AFTER THE RECORDING (Claude, when he says "transcribed tkNNN")
 A. Read FLOW FOLDER\tkNNN\transcript.json. Check every sentence, especially the words he ADDED himself: facts, names,
    numbers, dates. List every line that is wrong with the scene number and the correct wording, and tell him which

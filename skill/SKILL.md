@@ -48,6 +48,17 @@ Claude cannot press Run in Colab: the user runs the boxes; Claude reads the resu
 5. Add `{"flow": N, "at": S}` after the existing shots with at <= S. Keep maps, cards, real proof pictures. Commit.
 6. Tell him: make the 20 in Google Flow, save as `01.jpg ... 20.mp4` in that folder, then Colab box 3 RENDER.
 
+## QUALITY RULES (user feedback on tk015, Dec 2026 - always apply)
+1. OPENING (first 30-60 s): attractive, shocking, full of suspense, perfect visuals. Put Flow videos/images there;
+   no weak Wikipedia photos, magazine covers or maps as the first shots.
+2. Whole video cohesive and organised: every picture, Flow shot and card matches its sentence and fits 16:9.
+3. Real pictures: only where an exact, landscape, historical picture exists; prefer "url" to a specific Commons
+   file over a loose "search" (lead images are often wrong: magazine covers, modern skylines, military photos,
+   animals, graphic medical photos). Never a photo that contradicts the facts (e.g. coins for "shekel").
+4. BEFORE telling him to render: run `TK_ALLOW_MISSING_FLOW=1 python factory/pics_only.py tkNNN` on the laptop,
+   LOOK at every downloaded real picture in `images\tkNNN\` (and SHOTLIST), and add `"skip": true` or fix the
+   url for every one that is wrong, odd, modern, graphic or portrait-shaped where it would look strange.
+
 ## Step 6 - after RENDER
 - RENDER stops (renders nothing) if a Flow number is missing, and names the numbers.
 - Check `Ready to Upload\tkNNN\`: video, `Shorts\`, thumbnail, Urdu + English .srt, chapters, what_you_said, and
