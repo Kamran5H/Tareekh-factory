@@ -136,7 +136,7 @@ def scene_text(ep, i, sc, a48, rec_file, cache_dir):
     for j in range(n):
         mine = [t for t in toks if t[3] == j]
         added = sum(1 for t in mine if t[4])
-        if mine and added >= 4:
+        if mine and added >= 4 and not sc.get("spoken_en"):        # Claude's exact English (spoken_en) makes this unnecessary
             try:
                 tr = translate(a48, mine[0][1] - 0.1, mine[-1][2] + 0.1)
                 if tr: en[str(j)] = tr
@@ -170,6 +170,23 @@ def _chunks(words, maxw=9):
     return out
 
 
+def _chunk_words_text(sent, maxw=9):
+    """Cut an Urdu sentence (plain text) into subtitle pieces: after a comma when possible, else every ~maxw words."""
+    words = sent.split(); out, cur = [], []
+    for w in words:
+        cur.append(w)
+        if (len(cur) >= 4 and w.endswith("،")) or len(cur) >= maxw: out.append(" ".join(cur)); cur = []
+    if cur:
+        if out and len(cur) < 3 and len(out[-1].split()) + len(cur) <= maxw + 2: out[-1] += " " + " ".join(cur)
+        else: out.append(" ".join(cur))
+    return out
+
+
+def sentence_text(d, j):
+    """What was really said in sentence j (script spelling where it matched, heard words where added)."""
+    return " ".join(t[0] for t in d["tokens"] if t[3] == j)
+
+
 def _chunk_chars(sent, limit=84):
     out, cur = [], ""
     for w in sent.split():
@@ -184,14 +201,23 @@ def cues(d, sc, total):
     toks = d["tokens"]; n = d["n"]
     if not toks: return [], []
     en_list = sc.get("subtitle_en") or []
+    sp_ur = sc.get("spoken_ur") or []                              # checked by Claude after listening: exact Urdu per sentence
+    sp_en = sc.get("spoken_en") or []                              # exact English of what was really said, per sentence
     ur_cues, en_cues = [], []
     for j in range(n):
         mine = [t for t in toks if t[3] == j]
         if not mine: continue
-        for ch in _chunks(mine):
-            a = ch[0][1]; b = ch[-1][2] + 0.25
-            ur_cues.append([a, b, " ".join(t[0] for t in ch), ""])
-        e = d.get("en", {}).get(str(j)) or (en_list[j] if j < len(en_list) else "")
+        fixed = sp_ur[j].strip() if j < len(sp_ur) and isinstance(sp_ur[j], str) else ""
+        if fixed:                                                  # exact Urdu text, spread over the real time of that sentence
+            a, b = mine[0][1], mine[-1][2] + 0.25
+            parts = _chunk_words_text(fixed); tot = sum(len(p) for p in parts) or 1; t = a
+            for p in parts:
+                dd = (b - a) * len(p) / tot; ur_cues.append([t, t + dd, p, ""]); t += dd
+        else:
+            for ch in _chunks(mine):
+                a = ch[0][1]; b = ch[-1][2] + 0.25
+                ur_cues.append([a, b, " ".join(t[0] for t in ch), ""])
+        e = (sp_en[j].strip() if j < len(sp_en) and isinstance(sp_en[j], str) else "")             or d.get("en", {}).get(str(j)) or (en_list[j] if j < len(en_list) else "")
         if e:
             a, b = mine[0][1], mine[-1][2] + 0.25
             parts = _chunk_chars(e); tot = sum(len(p) for p in parts) or 1; t = a

@@ -484,6 +484,12 @@ def render(ep_file):
             for f in old: f.unlink()
             shutil.rmtree(sh_dir, ignore_errors=True); old = []
             if data.get("reupload"): (out_dir / "uploaded.json").unlink(missing_ok=True)   # new version replaces the live one
+    if data.get("format") == 2 and old:
+        import v2
+        if v2.flow_newer(ep, data, min(f.stat().st_mtime for f in old)):
+            print(f"  {ep}: new Google Flow pictures/videos - making the video again")
+            for f in old: f.unlink()
+            shutil.rmtree(sh_dir, ignore_errors=True); old = []
     if fetch_pictures(ep) and old:
         print(f"  {ep}: new pictures downloaded - making the video again")
         for f in old: f.unlink()

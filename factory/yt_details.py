@@ -1,7 +1,7 @@
 """Tareekh Ki Kahani - DETAILS (YouTube API, no browser clicking, fast).
 You upload the video files in YouTube Studio by hand (any way, the title may be just the file name).
 DETAILS.bat then finds each video on the channel and fills in: title, description + chapters, tags, category, language,
-'not made for kids', 'not AI/altered', thumbnail, Urdu + English subtitles and the publish schedule.
+'not made for kids', 'altered content' (yes when Google Flow visuals are used), thumbnail, Urdu + English subtitles and the publish schedule.
 Videos it already finished are remembered (meta_done.json in each episode folder), so running it again is safe.
 Needs a Google 'OAuth client' file (client_secret.json) - the same one as for the Chestha channel works."""
 import os, sys, json, re, time, shutil, traceback, datetime as dt
@@ -150,6 +150,23 @@ def utc_iso(local_naive):
     return local_naive.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
 
 
+def uses_ai_visuals(ep):
+    """'Altered or synthetic content' (YouTube): realistic Google Flow pictures/videos of real history must be declared.
+    factory/upload_settings.txt:  ai_label=auto (default: yes when the episode uses Flow shots) | yes | no"""
+    mode = "auto"
+    try:
+        for ln in (HERE / "upload_settings.txt").read_text(encoding="utf-8").splitlines():
+            if ln.strip().startswith("ai_label="): mode = ln.split("=", 1)[1].split("#")[0].strip().lower()
+    except Exception: pass
+    if mode in ("yes", "no"): return mode == "yes"
+    try:
+        d = json.loads((ROOT / "episodes" / f"{ep}.json").read_text(encoding="utf-8"))
+        def ai_shot(sh):                                    # Flow output, marked AI, or a Higgsfield picture link (.../hf_...)
+            return isinstance(sh, dict) and (sh.get("flow") is not None or sh.get("ai") or "/hf_" in str(sh.get("url", "")))
+        return any(ai_shot(sh) for sc in d.get("scenes", []) for sh in (sc.get("shots") or []))
+    except Exception: return False
+
+
 def set_details(yt, v, t, when):
     """title, description, tags, language, category, kids/AI flags, and the schedule (only if still an unscheduled private video)."""
     from googleapiclient.errors import HttpError
@@ -164,14 +181,15 @@ def set_details(yt, v, t, when):
     elif st.get("publishAt"): status["publishAt"] = st["publishAt"]
     snippet = {"title": m["title"], "description": fit_bytes(m.get("desc") if t["kind"] == "short" else m["desc"]),
                "tags": m["tags"], "categoryId": CATEGORY, "defaultLanguage": "ur", "defaultAudioLanguage": "ur"}
-    body = {"id": vid, "snippet": snippet, "status": dict(status, containsSyntheticMedia=False)}   # real voice + real pictures: NOT AI
+    ai = uses_ai_visuals(t["ep"])                       # Flow pictures/videos -> declared; real voice + real pictures only -> not
+    body = {"id": vid, "snippet": snippet, "status": dict(status, containsSyntheticMedia=ai)}
     try:
         call(yt.videos().update(part="snippet,status", body=body))
     except HttpError as e:
         if e.resp.status != 400: raise
         body["status"] = status                          # this API version does not know the AI flag: set it once by hand
         call(yt.videos().update(part="snippet,status", body=body))
-        log("  (AI/altered flag could not be set by the API - check 'Altered content: No' in Studio once)")
+        log(f"  (AI/altered flag could not be set by the API - set 'Altered content: {'Yes' if ai else 'No'}' in Studio by hand)")
     return can_schedule
 
 

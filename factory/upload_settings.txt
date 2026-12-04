@@ -5,3 +5,5 @@ shorts_time=13:00
 gap_minutes=120
 days_between_episodes=1
 first_day_offset=0
+# YouTube "Altered or synthetic content": auto = Yes when the episode uses Google Flow pictures/videos, else No. (yes / no to force)
+ai_label=auto

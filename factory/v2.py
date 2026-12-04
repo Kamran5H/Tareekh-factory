@@ -471,9 +471,56 @@ def find_vid(ep, stem):
     return None
 
 
+FLOW = ROOT / "Flow"
+_MEDIA = (".jpg", ".jpeg", ".png", ".webp", ".mp4", ".mov", ".webm", ".mkv")
+
+
+def flow_file(ep, n):
+    """Flow/tkNNN/07.jpg or 07.mp4 ... = the Google Flow output number n (saved by hand)."""
+    try: n = f"{int(n):02d}"
+    except (TypeError, ValueError): return None
+    for ext in _MEDIA:
+        p = FLOW / ep / f"{n}{ext}"
+        if p.exists() and p.stat().st_size > 1000: return p
+    return None
+
+
+def take_flow(ep, stem, n):
+    """Copy Flow output n into images/tkNNN/<stem>.<ext> (only when it is new or changed). Returns the copy or None."""
+    src = flow_file(ep, n)
+    if not src: return None
+    folder = IMGS / ep; folder.mkdir(parents=True, exist_ok=True)
+    dst = folder / f"{stem}{src.suffix.lower()}"
+    if dst.exists() and dst.stat().st_size == src.stat().st_size and dst.stat().st_mtime >= src.stat().st_mtime: return dst
+    for e in _MEDIA: (folder / f"{stem}{e}").unlink(missing_ok=True)
+    shutil.copy2(src, dst); return dst
+
+
+def flow_newer(ep, data, t):
+    """True if a Flow output used by this episode was saved after time t (the video must be made again)."""
+    for si, sc in enumerate(data.get("scenes", []), 1):
+        for sh in norm_shots(si, sc):
+            if sh.get("flow") is None: continue
+            p = flow_file(ep, sh["flow"])
+            if p and p.stat().st_mtime > t: return True
+    return False
+
+
+def vid_seconds(src):
+    r = subprocess.run([ffmpeg(), "-hide_banner", "-i", str(src)], capture_output=True, text=True, errors="ignore")
+    m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", r.stderr or "")
+    return int(m[1]) * 3600 + int(m[2]) * 60 + float(m[3]) if m else 0.0
+
+
 def video_clip(src, frames, out):
-    vf = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},{GRADE},noise=alls=5:allf=t,format=yuv420p"
-    run(["-stream_loop", "-1", "-i", src, "-vf", vf, "-frames:v", frames, "-an", "-c:v", "libx264", "-preset", PRESET,
+    """A video clip (e.g. from Google Flow) for one shot. It is never looped (a restart looks cheap): if the clip is
+    shorter than the shot it is slowed down a little (max 1.6x) and its last frame is held."""
+    need = frames / FPS; have = vid_seconds(src)
+    slow = min(max(need / have, 1.0), 1.6) if have > 0 else 1.0
+    pre = f"setpts={slow:.4f}*PTS," if slow > 1.001 else ""
+    vf = (f"{pre}fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},{GRADE},noise=alls=5:allf=t,"
+          f"tpad=stop_mode=clone:stop_duration={need + 1:.2f},format=yuv420p")
+    run(["-i", src, "-vf", vf, "-frames:v", frames, "-an", "-c:v", "libx264", "-preset", PRESET,
          "-crf", CRF, "-pix_fmt", "yuv420p", "-r", FPS, out])
 
 
@@ -841,6 +888,15 @@ def fetch_pictures(ep, scenes):
     credits_file = folder / "credits.txt"
     credits = credits_file.read_text(encoding="utf-8").splitlines() if credits_file.exists() else []
     shotlist, got, miss = [], 0, 0
+    flow_missing = []
+    for si, sc in enumerate(scenes, 1):                                 # Google Flow outputs (Flow/tkNNN/NN.jpg or .mp4) come first
+        for sh in norm_shots(si, sc):
+            if sh.get("flow") is not None and not take_flow(ep, sh["stem"], sh["flow"]):
+                flow_missing.append(f"{int(sh['flow']):02d}")
+    if flow_missing and os.environ.get("TK_ALLOW_MISSING_FLOW") != "1":
+        miss_list = ", ".join(sorted(set(flow_missing)))
+        raise RuntimeError(f"Google Flow files missing in the folder Flow/{ep}: {miss_list}. Save them with exactly these numbers "
+                           f"(e.g. 07.jpg or 07.mp4) and run RENDER again. Nothing was rendered.")
     need = any(not (find_pic(ep, sh["stem"]) or find_vid(ep, sh["stem"])) and sh.get("search") and not sh.get("card")
                for si, sc in enumerate(scenes, 1) for sh in norm_shots(si, sc))
     if need and not net_check():
@@ -851,6 +907,7 @@ def fetch_pictures(ep, scenes):
         for sh in norm_shots(si, sc):
             stem = sh["stem"]; have = find_pic(ep, stem) or find_vid(ep, stem)
             note = "picture/video in folder" if have else ""
+            if have and sh.get("flow") is not None and flow_file(ep, sh["flow"]): note = f"Google Flow {int(sh['flow']):02d}"
             if not have and sh.get("url"):                               # ready-made illustration (AI picture) for this exact sentence
                 print(f"  picture {stem}: downloading illustration ...", end=" ", flush=True)
                 try:
@@ -1397,6 +1454,9 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
         if anchored:                                                    # "at": N = this picture appears when sentence N starts (picture matches the words)
             st = transcribe.sentence_starts(texts[i], len(a) / SR) if texts.get(i) else sentence_starts(sc, voiced_mask(a))
             b = [0 if k == 0 or not st else int(round(st[min(max(s["at"], 1), len(st)) - 1] * FPS)) for k, s in enumerate(shots)]
+            for k in range(len(b) - 1):                                 # same sentence: the first shot (e.g. the real picture) stays "secs" s (default 2)
+                if shots[k + 1]["at"] == shots[k]["at"]:
+                    b[k + 1] = max(b[k + 1], b[k] + int(round(float(shots[k].get("secs", 2.0)) * FPS)))
             b = [min(x, body_fr - 2 * XF) for x in b]
             vis = np.array([b[k + 1] - b[k] if k + 1 < len(b) else body_fr - b[k] for k in range(len(b))], int)
             vis = np.maximum(vis, 2 * XF); vis[-1] += body_fr - vis.sum()

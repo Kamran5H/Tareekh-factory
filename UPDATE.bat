@@ -12,7 +12,7 @@ echo Getting the newest factory files from GitHub ...
 git fetch origin main
 if errorlevel 1 ( echo Could not reach GitHub. Check internet / sign-in. & pause & exit /b 1 )
 git checkout -f -B main origin/main
-del "factory\.ready3" 2>nul
+del "factory\.ready*" 2>nul
 call "%~dp0factory\setup.bat"
 echo.
 echo UPDATED. Your pictures, recordings and finished videos were not touched.

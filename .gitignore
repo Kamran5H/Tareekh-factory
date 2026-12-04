@@ -20,3 +20,12 @@ factory/client_secret*.json
 factory/yt_token.json
 **/meta_done.json
 Phone recordings/
+
+# Google Flow outputs (pictures/videos) - too big for git; the prompts and transcripts stay
+Flow/**/*.jpg
+Flow/**/*.jpeg
+Flow/**/*.png
+Flow/**/*.webp
+Flow/**/*.mov
+Flow/**/*.webm
+Flow/**/*.mkv
