@@ -497,9 +497,10 @@ def flow_file(ep, n):
     """Flow/tkNNN/07.jpg or 07.mp4 ... = the Google Flow output number n (saved by hand)."""
     try: n = f"{int(n):02d}"
     except (TypeError, ValueError): return None
-    for ext in _MEDIA:
-        p = FLOW / ep / f"{n}{ext}"
-        if p.exists() and p.stat().st_size > 1000: return p
+    for name in (n, n.lstrip("0") or "0"):                       # 07.jpg, or 7.jpg if the zero was forgotten
+        for ext in _MEDIA:
+            p = FLOW / ep / f"{name}{ext}"
+            if p.exists() and p.stat().st_size > 1000: return p
     return None
 
 
