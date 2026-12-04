@@ -40,7 +40,8 @@ Claude cannot press Run in Colab: the user runs the boxes; Claude reads the resu
 3. Write per scene `"spoken_ur"`, `"spoken_en"` (one string per script sentence, "" = automatic) and
    `"spoken_for"` = transcript.json stamps[scene] (recording size; a re-recorded scene then falls back to automatic).
    spoken_ur = his exact words, fixing only Whisper spelling. spoken_en = faithful English of exactly that Urdu.
-   Leave a sentence with a fact error "" until it is re-recorded. Do not change narration_ur.
+   WRONG WORD OR FACT SPOKEN: subtitles (Urdu + English), prompts and visuals show the CORRECT version, never the
+   spoken mistake (never leave it "" = automatic). Still list it so he can re-record. Do not change narration_ur.
 4. Write `Flow pictures and videos\tkNNN\PROMPTS.txt`: 20 prompts (15 IMAGE + 5 VIDEO), master-prompt format,
    "when you say: <his first Urdu words>", spread evenly, videos never adjacent, videos on sentences of 5-10 s,
    prefer sentences with no shot yet. Details true to the sources. No gore, no injured children.

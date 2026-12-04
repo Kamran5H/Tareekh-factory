@@ -84,7 +84,8 @@ A. Read FLOW FOLDER\tkNNN\transcript.json. Check every sentence, especially the 
    scenes to record again (then he runs RECORD + TRANSCRIBE again). Example of a real slip: "Balochistan, a small area of
    Pakistan" - it is the LARGEST province.
 B. EXACT SUBTITLES: for every scene write "spoken_ur" (exact Urdu of what he said, one string per script sentence,
-   same count as the sentences in narration_ur; fix only Whisper's spelling mistakes, keep his words) and "spoken_en"
+   same count as the sentences in narration_ur; fix Whisper's spelling mistakes, keep his words - but a WRONG word or
+   fact he said is written CORRECTLY, and prompts/visuals follow the correct facts too, even if he never re-records) and "spoken_en"
    (exact natural English of that Urdu, same count). A skipped sentence gets "". Also set "spoken_for" to that
    scene's number in transcript.json "stamps" (the recording size): if he records the scene again, the old exact
    subtitles are ignored automatically until you write new ones.
