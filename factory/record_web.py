@@ -8,7 +8,8 @@ from pathlib import Path
 from urllib.parse import urlparse, parse_qs
 
 ROOT = Path(__file__).resolve().parent.parent
-EPIS, RECS, READY = ROOT / "episodes", ROOT / "recordings", ROOT / "Ready to Upload"
+sys.path.insert(0, str(Path(__file__).resolve().parent)); import paths
+EPIS, RECS, READY = ROOT / "episodes", ROOT / "recordings", paths.READY
 PORT = 8765
 
 

@@ -1,62 +1,66 @@
-TK015 - Google Flow prompts (20)
-Save each file in this folder as 01, 02, 03 ... 20 (pictures .jpg, videos .mp4). Aspect ratio 16:9.
+TAREEKH KI KAHANI - tk015 - THE STORY OF SURGERY - 20 GOOGLE FLOW PROMPTS (15 pictures + 5 videos)
 
-=== 01 | VIDEO | scene 1 | when you say: اکتیس ہزار سال پہلے
-Misty dense rainforest of Borneo 31,000 years ago at dawn, towering limestone cliffs and a large cave entrance with a small campfire, early humans in simple natural clothing; camera glides toward the cave. Photorealistic cinematic historical reconstruction, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags. Slow smooth camera movement, realistic motion, no speech, no music.
+HOW: open Google Flow, set aspect ratio 16:9. Make each prompt below.
+Save each output in this folder as 01 ... 20 (pictures .jpg, videos .mp4).
+Example: prompt 05 is a VIDEO -> save it as 05.mp4.  Prompt 06 is a picture -> 06.jpg
+If one picture looks wrong (extra fingers, modern things, text), just make it again.
 
-=== 02 | IMAGE | scene 1 | when you say: وہ بچہ زندہ بچ گیا
-Inside a firelit limestone cave 31,000 years ago, a recovering child with the lower left leg wrapped in leaves rests on woven mats while a caring adult offers water; hopeful mood. Photorealistic cinematic historical reconstruction, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
+=== 01 | VIDEO | scene 1 | when you say: اگر کسی جانور نے حملہ کیا ہوتا تو ہڈی ...
+Dawn in the dense tropical rainforest of East Kalimantan, Borneo, during the last Ice Age, about 31,000 years ago. Mist drifts between giant trees and hanging vines; the camera glides slowly forward through the forest towards the dark mouth of a limestone cave in a karst cliff, with a small campfire glowing just inside the entrance. No people in close-up. Photorealistic cinematic historical scene, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags. Slow smooth camera movement, realistic motion, no speech, no music.
 
-=== 03 | IMAGE | scene 2 | when you say: نہ بے ہوشی کی دوا تھی
-An ancient healer's hut at night, a worried patient lying awake on a mat, family holding his hand, healer preparing simple stone tools and herbs by oil lamp. Photorealistic cinematic historical reconstruction, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
+=== 02 | IMAGE | scene 1 | when you say: یعنی انسان نے پتھر کے زمانے میں ہی جسم ...
+Inside a limestone cave in Borneo 31,000 years ago, by firelight. An elderly Stone Age healer with dark skin, wearing bark-cloth and a shell necklace, kneels on the cave floor and carefully lays out a sharp knapped stone blade, bundles of medicinal leaves, plant fibre bandages and a bowl of crushed herbs on a large leaf. A family sits calmly in the background. Warm orange firelight, deep shadows, close-medium shot. Photorealistic cinematic historical scene, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
 
-=== 04 | IMAGE | scene 3 | when you say: درہ بولان کے دامن میں
-Neolithic farming village of Mehrgarh 9,000 years ago below the bare brown mountains of the Bolan Pass, mud-brick houses, wheat and barley fields, villagers working, golden evening. Photorealistic cinematic historical reconstruction, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
+=== 03 | IMAGE | scene 2 | when you say: مریض پورے ہوش میں ہر کٹ محسوس کرتا تھا، ...
+An ancient operation thousands of years before anaesthesia, in a dim mud-brick room lit by oil lamps. A tense, fully awake man lies on a wooden bench gripping a leather strap between his teeth, his eyes wide, while two helpers hold his shoulders and arms firmly. The healer stands with his back to the camera; no instruments touching skin, nothing graphic. Dramatic chiaroscuro light, sense of fear and courage. Photorealistic cinematic historical scene, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
 
-=== 05 | VIDEO | scene 3 | when you say: چکماک پتھر کی نوک
-Close view of a Neolithic craftsman's hands turning a bow drill with a tiny flint tip against a loose human molar tooth fixed in clay on a work stone, Mehrgarh village softly behind. Photorealistic cinematic historical reconstruction, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags. Slow smooth camera movement, realistic motion, no speech, no music.
+=== 04 | IMAGE | scene 3 | when you say: یہ دنیا کے قدیم ترین کاشتکار گاؤں میں سے ...
+Mehrgarh, at the foot of the Bolan Pass in Balochistan, about 9,000 years ago. A Neolithic farming village of small rectangular mud-brick houses with flat roofs, fields of young wheat and barley around it, a few goats and humped zebu cattle, villagers in simple woven wool and cotton clothes carrying baskets of grain. Dry brown mountains of the Bolan Pass behind, golden late-afternoon sun, wide establishing shot. Photorealistic cinematic historical scene, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
 
-=== 06 | IMAGE | scene 4 | when you say: فرانس کے گاؤں
-Neolithic village in eastern France 7,000 years ago, timber longhouse, a man about fifty with a cloth head band sitting calmly by the fire, a healer beside him with flint tools. Photorealistic cinematic historical reconstruction, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
+=== 05 | VIDEO | scene 3 | when you say: ماہرین کا خیال یہ ہے کہ چقماق پتھر کی ...
+Mehrgarh, Balochistan, about 9,000 years ago. Extreme close-up of an ancient bow drill: a wooden shaft with a tiny sharp flint tip, spun quickly back and forth by a leather bowstring pulled by a hand, drilling a small hole into a single molar tooth held in a clay holder on a wooden table. Fine dust rises, warm oil-lamp light, shallow depth of field. Photorealistic cinematic historical scene, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags. Slow smooth camera movement, realistic motion, no speech, no music.
 
-=== 07 | IMAGE | scene 5 | when you say: سرجری کی سب سے پرانی لکھی ہوئی کتاب
-Ancient Egyptian scribe around 1600 BC writing on a very long papyrus scroll in a sunlit temple room, reed pen, ink palette, painted columns. Photorealistic cinematic historical reconstruction, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
+=== 06 | IMAGE | scene 4 | when you say: اس کا مطلب ہے کہ آدمی آپریشن کے بعد ...
+A Neolithic village near Ensisheim in Alsace, eastern France, about 7,000 years ago. A man of about fifty with a short beard, wearing a leather and woven-wool tunic, sits peacefully outside a long timber-and-thatch longhouse, a healed smooth scar visible on his shaved scalp, carving a wooden tool. Children and dogs in the background, green fields and forest, soft morning light. Photorealistic cinematic historical scene, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
 
-=== 08 | IMAGE | scene 5 | when you say: پہلے معائنہ، پھر تشخیص
-Ancient Egyptian physician carefully examining the bandaged arm of a seated worker while an assistant holds a papyrus scroll, warm light. Photorealistic cinematic historical reconstruction, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
+=== 07 | IMAGE | scene 5 | when you say: یہ تقریباً سولہ سو قبلِ مسیح میں لکھی گئی، ...
+An Egyptian scribe in a temple workshop at Thebes around 1600 BCE, seated cross-legged with a reed pen and a palette of black and red ink, carefully copying hieratic writing from a cracked, yellowed older papyrus scroll onto a fresh pale papyrus roll. Linen kilt, shaved head, limestone columns with carved hieroglyphs behind, shafts of sunlight with floating dust. Photorealistic cinematic historical scene, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
 
-=== 09 | IMAGE | scene 6 | when you say: بادشاہ حمورابی
-Ancient Babylon 1750 BC, King Hammurabi watching a stonemason carve cuneiform laws into a tall dark stone pillar, ziggurat in the distance. Photorealistic cinematic historical reconstruction, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
+=== 08 | IMAGE | scene 5 | when you say: ہر کیس میں پہلے معائنہ، پھر تشخیص، اور پھر ...
+An ancient Egyptian physician around 1600 BCE examining an injured labourer's arm held in a simple wooden splint, gently feeling the forearm, while an assistant holds an open papyrus scroll with hieratic notes. Workers' village setting, mud-brick walls, linen clothes, jars of honey and linen bandages on a table, warm daylight, medium shot. Photorealistic cinematic historical scene, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
 
-=== 10 | IMAGE | scene 7 | when you say: سشروت
-Ancient Indian surgeon-teacher in simple robes in an open courtyard of old Kashi beside the Ganges, teaching students, palm-leaf manuscript and small metal instruments on cloth. Photorealistic cinematic historical reconstruction, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
+=== 09 | IMAGE | scene 6 | when you say: سوچیے، ایسے قانون کے ساتھ کون سرجن بننے کی ...
+Babylon, Mesopotamia (today's Iraq), around 1750 BCE. A nervous young Babylonian surgeon with a curled beard and a fringed wool robe stands in a courtyard holding a small bronze lancet, looking up uncertainly at a tall black basalt stele carved with dense cuneiform laws, with the carved figure of King Hammurabi before the sun god at its top. Mud-brick walls, hard noon light, tense mood. Photorealistic cinematic historical scene, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
 
-=== 11 | IMAGE | scene 7 | when you say: سرجن کو پہلے مشق کرنی چاہیے
-Ancient Indian medical students practising careful incisions on gourds and melons with small metal blades while their teacher watches. Photorealistic cinematic historical reconstruction, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
+=== 10 | IMAGE | scene 7 | when you say: اس کتاب کی تاریخ پر اختلاف ہے: کچھ لوگ ...
+An old manuscript room in ancient India: several scribes sitting on mats under oil lamps copying Sanskrit text with styluses onto long, narrow palm-leaf manuscripts tied with cord, stacks of older brown palm-leaf bundles around them, showing a medical text being copied again and again over centuries. Carved wooden pillars, warm golden light, calm and scholarly. Photorealistic cinematic historical scene, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
 
-=== 12 | IMAGE | scene 8 | when you say: پتے سے ناک کا ناپ
-Ancient Indian surgeon gently holding a green leaf over a seated patient's nose to measure its shape, patient calm and unhurt, soft daylight. Photorealistic cinematic historical reconstruction, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
+=== 11 | IMAGE | scene 8 | when you say: قدیم ہندوستان میں ناک کاٹنا ایک عام سزا تھی، ...
+Courtyard of a healer's house in ancient India, about 2,000 years ago. Several men and women sit waiting quietly on a stone veranda, each covering the middle of the face with a cloth or the end of a shawl, looking hopeful and anxious. Neem tree, brass water pots, clay walls, soft morning light. Nothing graphic, faces partly hidden by cloth. Photorealistic cinematic historical scene, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
 
-=== 13 | VIDEO | scene 9 | when you say: قرطبہ کے قریب
-Tenth century Cordoba, the surgeon al-Zahrawi, bearded scholar in turban, arranging polished surgical instruments on a table beside a large Arabic manuscript, arched Andalusian window; camera moves along the instruments. Photorealistic cinematic historical reconstruction, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags. Slow smooth camera movement, realistic motion, no speech, no music.
+=== 12 | VIDEO | scene 9 | when you say: انہوں نے تقریباً پچاس سال لگا کر تیس جلدوں ...
+Madinat al-Zahra near Cordoba, Andalusia, around 1000 CE. The Andalusian physician Abu al-Qasim al-Zahrawi, an older man with a white turban and grey beard in a dark robe, sits at a low wooden desk in a room with horseshoe arches and geometric tiles, writing Arabic script with a reed pen in a large bound book, stacks of manuscripts beside him. Oil lamp flickers; the camera pushes in slowly. Photorealistic cinematic historical scene, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags. Slow smooth camera movement, realistic motion, no speech, no music.
 
-=== 14 | IMAGE | scene 10 | when you say: طلیطلہ
-Twelfth century Toledo translation room, an Italian scholar and an Arab-speaking colleague translating a large Arabic medical manuscript into Latin by candlelight, shelves of books. Photorealistic cinematic historical reconstruction, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
+=== 13 | IMAGE | scene 9 | when you say: اس کی آخری جلد صرف سرجری پر ہے، کیونکہ ...
+A hospital hall in Cordoba, Andalusia, around 1000 CE. Al-Zahrawi, older man with white turban and grey beard, teaches a group of young students in robes around a wooden table, holding up a polished steel scalpel; on a cloth before them lie neatly arranged surgical instruments of brass and steel - scalpels, hooks, forceps, cautery irons, a bone saw. Horseshoe arches, sunlight through carved wooden screens. Photorealistic cinematic historical scene, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
 
-=== 15 | IMAGE | scene 11 | when you say: انڈے کی زردی
-Sixteenth century French army surgeon in a candlelit field tent mixing egg yolk, rose oil and turpentine in a bowl, resting soldiers with clean bandages behind. Photorealistic cinematic historical reconstruction, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
+=== 14 | IMAGE | scene 10 | when you say: یورپ کے سرجن الزہراوی کو 'ابولقاسس' کے نام سے ...
+A medieval European university lecture hall in the 13th-14th century (like Bologna or Montpellier). A master in a red academic gown reads aloud from a large handwritten Latin surgery book with illuminated drawings of surgical instruments, while students in dark robes sit on wooden benches taking notes. Gothic stone arches, stained-glass windows, candles. Photorealistic cinematic historical scene, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
 
-=== 16 | VIDEO | scene 12 | when you say: ہاناؤکا
-Japan in 1804, physician Hanaoka Seishu in kimono grinding medicinal herbs and flowers in a wooden room, steam rising from a bowl, sliding paper doors. Photorealistic cinematic historical reconstruction, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags. Slow smooth camera movement, realistic motion, no speech, no music.
+=== 15 | IMAGE | scene 11 | when you say: اگلی صبح وہ حیران رہ گئے: مرہم والے سپاہی ...
+A French army field camp in Italy in 1537, early morning. Inside a canvas tent, the young barber-surgeon Ambroise Paré in a 16th-century doublet stands amazed, holding a lantern: on one side wounded soldiers with clean white bandages rest calmly on straw beds, on the other side soldiers lie restless, sweating and in pain. Bandages only, no blood. Soft blue dawn light through the tent opening. Photorealistic cinematic historical scene, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
 
-=== 17 | IMAGE | scene 12 | when you say: بوسٹن
-Boston 1846, wooden surgical amphitheatre, a dentist holding a glass ether inhaler to a calmly sleeping man in a chair, surgeons in black frock coats watching. Photorealistic cinematic historical reconstruction, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
+=== 16 | IMAGE | scene 12 | when you say: مگر جاپان اس وقت دنیا سے کٹا ہوا تھا، ...
+Edo-period Japan, early 1800s, during the sakoku isolation. A quiet country village in Kii province with a traditional wooden clinic house with tiled roof, paper shoji screens and a sign of medicinal herbs drying on racks; beyond it, a calm empty sea with no foreign ships, misty mountains. Physician's students in kimono carrying herb baskets. Soft overcast light, peaceful and closed-off mood. Photorealistic cinematic historical scene, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
 
-=== 18 | IMAGE | scene 13 | when you say: ہاتھ دھوئیں
-Mid nineteenth century European hospital, a doctor washing his hands thoroughly in a basin before approaching a ward patient, medical students watching. Photorealistic cinematic historical reconstruction, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
+=== 17 | VIDEO | scene 12 | when you say: سرجن جان وارن نے اس کی گردن کی رسولی ...
+Boston, Massachusetts General Hospital, 16 October 1846, the domed surgical amphitheatre. A tiered wooden gallery full of doctors and students in dark 1840s frock coats watches in silence as a patient lies peacefully asleep in an old operating chair, a glass ether inhaler beside him; the surgeon in a frock coat bends over his neck. Daylight from the glass dome above. Slow camera move along the gallery showing amazed faces. No blood. Photorealistic cinematic historical scene, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags. Slow smooth camera movement, realistic motion, no speech, no music.
 
-=== 19 | IMAGE | scene 14 | when you say: کیپ ٹاؤن
-1967 operating theatre in Cape Town, surgical team in period gowns and masks around a covered patient, vintage monitors, bright round lamp, patient fully draped. Photorealistic cinematic historical reconstruction, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
+=== 18 | IMAGE | scene 13 | when you say: درد کا علاج تو مل گیا، مگر اب بھی ...
+A crowded hospital ward in the mid-1800s, before germs were understood. Rows of iron beds with grey blankets, tired patients, and doctors in dark frock coats walking straight from one patient to the next without washing their hands; a single unused washbasin in the corner. Tall windows with dirty glass, dim grey daylight, gloomy mood. Nothing graphic. Photorealistic cinematic historical scene, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.
 
-=== 20 | VIDEO | scene 14 | when you say: روبوٹ کے بازوؤں
-Modern operating theatre, robotic surgical arms moving precisely over a fully draped patient while a surgeon works at a control console, cool blue light. Photorealistic cinematic historical reconstruction, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags. Slow smooth camera movement, realistic motion, no speech, no music.
+=== 19 | VIDEO | scene 14 | when you say: برنارڈ کے بعد مریضوں میں سے کچھ بیس سال ...
+Cape Town, South Africa, in the 1980s. A healthy, smiling man in his sixties, a heart transplant patient years after his operation, walks slowly along the seafront path with his wife, Table Mountain in the background, warm golden evening light. The camera follows them gently from the side. Photorealistic cinematic historical scene, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags. Slow smooth camera movement, realistic motion, no speech, no music.
+
+=== 20 | IMAGE | scene 15 | when you say: علم ترجموں کے ذریعے ایک زبان سے دوسری زبان ...
+A symbolic chain of scholars through history: a long candle-lit library table where scholars from different eras and lands sit side by side - an Indian scribe with palm leaves, an Arab scholar with an Arabic book, a medieval European monk with a Latin manuscript - each passing the same glowing book of medicine to the next. Warm golden light, painterly but photorealistic, inspiring mood. Photorealistic cinematic historical scene, natural light, rich detail, 16:9 widescreen. No text, no watermark, no blood, no open wounds, no flags.

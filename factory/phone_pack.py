@@ -10,7 +10,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-EPIS, RECS, PH = ROOT / "episodes", ROOT / "recordings", ROOT / "Phone recordings"
+import paths
+EPIS, RECS, PH = ROOT / "episodes", ROOT / "recordings", paths.PHONE
 AUDIO = {".m4a", ".mp3", ".wav", ".aac", ".ogg", ".opus", ".amr", ".3gp", ".mp4", ".wma", ".flac", ".webm"}
 
 

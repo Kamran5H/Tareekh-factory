@@ -16,7 +16,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 ROOT = HERE.parent
-EPIS, RECS, FLOW = ROOT / "episodes", ROOT / "recordings", ROOT / "Flow"
+import paths
+EPIS, RECS, FLOW = ROOT / "episodes", ROOT / "recordings", paths.FLOW
 
 
 def mmss(t):
@@ -39,17 +40,18 @@ def main():
         print(f"  No recordings found in recordings\\{ep}\\ (record with RECORD, or import the phone files first)."); return 1
     import v2, transcribe
     if not transcribe.ON: print("  TK_TRANSCRIBE=0 is set - listening is switched off."); return 1
-    work = HERE / "_work" / f"{ep}_listen"; work.mkdir(parents=True, exist_ok=True)
+    work = paths.WORK / f"{ep}_listen"; work.mkdir(parents=True, exist_ok=True)
     out = FLOW / ep; out.mkdir(parents=True, exist_ok=True)
     lines = [f"{ep} - WHAT YOU SAID (exact words, sentence by sentence)",
              "Format:  scene.sentence [time inside the scene]  words.   + = words you added yourself (not in the script)", ""]
-    items = []
+    items, stamps = [], {}
     for i in have:
         sc = scenes[i - 1]
         print(f"  scene {i}/{len(scenes)}: cleaning ...", flush=True)
         a, who = v2.scene_voice(ep, i, sc, work, rec)
         d = transcribe.scene_text(ep, i, sc, a, rec / f"{i:02d}.wav", rec / "_text")
         dur = len(a) / v2.SR
+        if d: stamps[str(i)] = str(d.get("stamp", "")).split("|")[1]   # wav size: Claude copies it into spoken_for
         lines.append(f"===== SCENE {i:02d}  ({mmss(dur)} long)")
         if not d:
             lines.append("  (nothing heard - is the recording silent?)"); lines.append(""); continue
@@ -67,10 +69,10 @@ def main():
         lines.append("")
     if gone: lines.append("NOT RECORDED YET: scene " + ", ".join(f"{i:02d}" for i in gone))
     (out / "TRANSCRIPT.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    (out / "transcript.json").write_text(json.dumps({"ep": ep, "missing_scenes": gone, "sentences": items},
+    (out / "transcript.json").write_text(json.dumps({"ep": ep, "missing_scenes": gone, "stamps": stamps, "sentences": items},
                                                     ensure_ascii=False, indent=1), encoding="utf-8")
     shutil.rmtree(work, ignore_errors=True)
-    print(f"\n  DONE: Flow\\{ep}\\TRANSCRIPT.txt")
+    print(f"\n  DONE: {FLOW.name} / {ep} / TRANSCRIPT.txt")
     if gone: print("  Still not recorded: scene " + ", ".join(f"{i:02d}" for i in gone))
     print(f"  Now tell Claude:  transcribed {ep}")
     return 0

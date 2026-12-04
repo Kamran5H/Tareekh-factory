@@ -55,8 +55,25 @@ def ffmpeg():
     return imageio_ffmpeg.get_ffmpeg_exe()
 
 
+NVENC = os.environ.get("TK_NVENC") == "1"      # Colab GPU: encode with the graphics card (h264_nvenc) instead of libx264
+
+
+def gpu_args(args):
+    """libx264 -preset P -crf N  ->  h264_nvenc -preset p4 -rc vbr -cq N -b:v 0 (same look, much faster on a GPU)."""
+    a = [str(x) for x in args]
+    if not NVENC or "libx264" not in a: return a
+    out, i = [], 0
+    while i < len(a):
+        if a[i] == "libx264": out.append("h264_nvenc")
+        elif a[i] == "-preset" and i + 1 < len(a): out += ["-preset", "p4"]; i += 1
+        elif a[i] == "-crf" and i + 1 < len(a): out += ["-rc", "vbr", "-cq", a[i + 1], "-b:v", "0"]; i += 1
+        else: out.append(a[i])
+        i += 1
+    return out
+
+
 def run(args, capture=False):
-    r = subprocess.run([ffmpeg(), "-hide_banner", "-loglevel", "error", "-y"] + [str(a) for a in args],
+    r = subprocess.run([ffmpeg(), "-hide_banner", "-loglevel", "error", "-y"] + gpu_args(args),
                        capture_output=capture)
     if r.returncode:
         raise RuntimeError("ffmpeg failed: " + " ".join(map(str, args[:8])) + ((" | " + r.stderr.decode(errors="ignore")[-300:]) if capture else ""))
@@ -471,7 +488,8 @@ def find_vid(ep, stem):
     return None
 
 
-FLOW = ROOT / "Flow"
+import paths as _paths
+FLOW = _paths.FLOW
 _MEDIA = (".jpg", ".jpeg", ".png", ".webp", ".mp4", ".mov", ".webm", ".mkv")
 
 

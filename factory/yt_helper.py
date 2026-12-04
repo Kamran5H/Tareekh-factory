@@ -8,7 +8,8 @@ from pathlib import Path
 from urllib.parse import urlparse, parse_qs
 
 ROOT = Path(__file__).resolve().parent.parent
-READY = (ROOT / "Ready to Upload").resolve()
+import sys; sys.path.insert(0, str(Path(__file__).resolve().parent)); import paths
+READY = paths.READY.resolve()
 PORT = 8766
 ALLOWED = ("https://studio.youtube.com", "https://www.youtube.com")
 

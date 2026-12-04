@@ -30,12 +30,18 @@ def _model(name):
         raise RuntimeError("faster-whisper could not be installed")
     from faster_whisper import WhisperModel
     print(f"  loading the speech model '{name}' (first time: downloads about 1.5 GB, please wait) ...", flush=True)
+    dev, ct = "cpu", "int8"
     try:
-        m = WhisperModel(name, device="cpu", compute_type="int8")
+        import ctranslate2
+        if ctranslate2.get_cuda_device_count() > 0: dev, ct = "cuda", "float16"     # Colab GPU: about 10x faster
+    except Exception: pass
+    print(f"    (speech model on {dev.upper()})", flush=True)
+    try:
+        m = WhisperModel(name, device=dev, compute_type=ct)
     except Exception as e:                                       # Hugging Face blocked or slow: try the mirror
         print(f"    (download failed: {e}; trying the mirror ...)", flush=True)
         os.environ["HF_ENDPOINT"] = "https://hf-mirror.com"
-        m = WhisperModel(name, device="cpu", compute_type="int8")
+        m = WhisperModel(name, device=dev, compute_type=ct)
     _M[name] = m
     return m
 
@@ -122,7 +128,7 @@ def scene_text(ep, i, sc, a48, rec_file, cache_dir):
     cache_dir = Path(cache_dir); cache_dir.mkdir(parents=True, exist_ok=True)
     cf = cache_dir / f"{i:02d}.json"
     st = Path(rec_file).stat(); stamp = f"{VERSION}|{st.st_size}|{int(st.st_mtime)}|{len(a48)}|{zlib.crc32(sc.get('narration_ur', '').encode('utf-8'))}"
-    if cf.exists():
+    if cf.exists() and os.environ.get("TK_RELISTEN") != "1":      # TK_RELISTEN=1: listen again even if a result is saved
         try:
             d = json.loads(cf.read_text(encoding="utf-8"))
             if d.get("stamp") == stamp: return d
@@ -203,6 +209,10 @@ def cues(d, sc, total):
     en_list = sc.get("subtitle_en") or []
     sp_ur = sc.get("spoken_ur") or []                              # checked by Claude after listening: exact Urdu per sentence
     sp_en = sc.get("spoken_en") or []                              # exact English of what was really said, per sentence
+    rec_size = (str(d.get("stamp", "")).split("|") + ["", ""])[1]  # size of the .wav: changes when the scene is recorded again
+    if sc.get("spoken_for") and str(sc["spoken_for"]) != rec_size:  # written for an older recording of this scene: ignore
+        print(f"    (scene recorded again: Claude's exact subtitles are old - using the automatic ones. Tell Claude: transcribed)")
+        sp_ur, sp_en = [], []
     ur_cues, en_cues = [], []
     for j in range(n):
         mine = [t for t in toks if t[3] == j]

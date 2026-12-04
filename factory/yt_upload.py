@@ -6,7 +6,8 @@ import os, json, re, sys, time, traceback, datetime as dt
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-READY = ROOT / "Ready to Upload"
+sys.path.insert(0, str(Path(__file__).resolve().parent)); import paths
+READY = paths.READY
 DEBUG = ROOT / "yt_debug"
 CHANNEL_ID = "UCH8-mvkGTGLKKYIV4q1rX_Q"
 if (ROOT / "factory" / "channel.txt").exists():

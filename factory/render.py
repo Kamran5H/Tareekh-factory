@@ -9,7 +9,8 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 ROOT = Path(__file__).resolve().parent.parent
 EPIS = ROOT / "episodes"; IMGS = ROOT / "images"; RECS = ROOT / "recordings"
-READY = ROOT / "Ready to Upload"; MUSIC = ROOT / "music"; WORK = ROOT / "factory" / "_work"
+import paths
+READY = paths.READY; MUSIC = ROOT / "music"; WORK = paths.WORK
 W, H, FPS = 1920, 1080, 30
 VOICE_HI = os.environ.get("TK_VOICE", "hi-IN-MadhurNeural")  # male Hindi voice (reads narration_hi); female: hi-IN-SwaraNeural
 VOICE_UR = "ur-PK-AsadNeural"                            # only for old episodes that have no narration_hi
@@ -25,7 +26,10 @@ def ffmpeg():
 
 
 def run(args):
-    r = subprocess.run([ffmpeg(), "-hide_banner", "-loglevel", "error", "-y"] + [str(a) for a in args])
+    try:
+        import v2; a = v2.gpu_args(args)
+    except Exception: a = [str(x) for x in args]
+    r = subprocess.run([ffmpeg(), "-hide_banner", "-loglevel", "error", "-y"] + a)
     if r.returncode: raise RuntimeError("ffmpeg failed: " + " ".join(map(str, args[:6])))
 
 

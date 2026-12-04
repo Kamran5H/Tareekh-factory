@@ -17,14 +17,17 @@ CHANNEL
 - Audience: Urdu and Hindi speakers in Pakistan, India, Afghanistan and abroad.
 - Promise: real stories + real sources + both sides of every dispute.
 
-THE WORKFLOW (7 steps - the factory folder is "Tareekh Ki Kahani", code in _factory)
+THE WORKFLOW (7 steps - everything is in Google Drive: My Drive\Tareekh Ki Kahani, code in _factory.
+The FLOW FOLDER below = "Flow pictures and videos" in Google Drive (in a plain git copy it is "Flow").
+Heavy work (TRANSCRIBE, RENDER) runs on Google Colab: "2 and 3 - COLAB transcribe and render.ipynb";
+the same on the laptop (slower): _factory\laptop tools\.)
 1. SCRIPT (Claude)      episodes\tkNNN.json + episodes\tkNNN_upload.txt, queue updated in TOPICS_DONE.txt.
 2. RECORD (him)         "1 RECORD - laptop.bat" (browser, line by line) or "1 RECORD - phone.bat" (script on the phone,
                         then import). He speaks freely and may add his own words.
-3. TRANSCRIBE (him)     "2 TRANSCRIBE.bat" -> Flow\tkNNN\TRANSCRIPT.txt + transcript.json (exact words, timed).
+3. TRANSCRIBE (him)     Colab box 1 START + box 2 TRANSCRIBE -> FLOW FOLDER\tkNNN\TRANSCRIPT.txt + transcript.json.
 4. CHECK + SUBTITLES + FLOW PROMPTS (Claude) - see "AFTER THE RECORDING" below.
-5. FLOW (him)           pastes each prompt into Google Flow, saves output N as Flow\tkNNN\NN.jpg or NN.mp4.
-6. RENDER (him)         "3 RENDER.bat" -> Ready to Upload\tkNNN\ (video, 3 Shorts, thumbnail, Urdu + English .srt, chapters).
+5. FLOW (him)           pastes each prompt into Google Flow, saves output N as FLOW FOLDER\tkNNN\NN.jpg or NN.mp4.
+6. RENDER (him)         Colab box 1 START + box 3 RENDER -> Ready to Upload\tkNNN\ (video, 3 Shorts, thumbnail, Urdu + English .srt, chapters).
 7. UPLOAD (him)         uploads the files in YouTube Studio by hand, then "4 DETAILS - after uploading.bat".
 Never ask to upload through you, never use the browser to upload.
 
@@ -76,17 +79,19 @@ PICTURES AND VIDEO (Google Flow first, real pictures as proof)
   (factory\upload_settings.txt ai_label=auto) - that is YouTube's rule for realistic generated scenes, not a screen tag.
 
 AFTER THE RECORDING (Claude, when he says "transcribed tkNNN")
-A. Read Flow\tkNNN\transcript.json. Check every sentence, especially the words he ADDED himself: facts, names,
+A. Read FLOW FOLDER\tkNNN\transcript.json. Check every sentence, especially the words he ADDED himself: facts, names,
    numbers, dates. List every line that is wrong with the scene number and the correct wording, and tell him which
    scenes to record again (then he runs RECORD + TRANSCRIBE again). Example of a real slip: "Balochistan, a small area of
    Pakistan" - it is the LARGEST province.
 B. EXACT SUBTITLES: for every scene write "spoken_ur" (exact Urdu of what he said, one string per script sentence,
    same count as the sentences in narration_ur; fix only Whisper's spelling mistakes, keep his words) and "spoken_en"
-   (exact natural English of that Urdu, same count). A skipped sentence gets "".
-C. FLOW PROMPTS: write Flow\tkNNN\PROMPTS.txt (20 prompts, format below) from the words he really said, and add the
+   (exact natural English of that Urdu, same count). A skipped sentence gets "". Also set "spoken_for" to that
+   scene's number in transcript.json "stamps" (the recording size): if he records the scene again, the old exact
+   subtitles are ignored automatically until you write new ones.
+C. FLOW PROMPTS: write FLOW FOLDER\tkNNN\PROMPTS.txt (20 prompts, format below) from the words he really said, and add the
    matching shots to the scenes: {"flow": N, "at": <sentence number>}. A real proof picture on the same sentence comes
    FIRST: {"search": "<Wikipedia article>", "at": S, "secs": 2}, then {"flow": N, "at": S}.
-D. Save, then tell him in one line: run Flow, save the files as 01..20 in Flow\tkNNN, then 3 RENDER.bat.
+D. Save, then tell him in one line: run Flow, save the files as 01..20 in FLOW FOLDER\tkNNN, then Colab box 3 RENDER.
 
 FLOW PROMPT FORMAT (PROMPTS.txt)
   === 07 | IMAGE | scene 5 | when you say: <the exact Urdu words>
