@@ -318,3 +318,20 @@ RULES ADDED 15 NOV 2026 (from tk007 on; the user's instructions - be critical ab
 SHORTS RULES (added 15 NOV 2026)
 - Every Short has its own 6 lines: he must record them in RECORD.bat (tabs Short 1, 2, 3), otherwise the AI voice is used. Say this at the top of every script message.
 - Every Short frame shows a red SUBSCRIBE button with a bell at the bottom-left (like the Chestha Shorts), with a small line beside it; the last scene shows a bigger one (render.py subscribe_button).
+
+RULES ADDED 4 DEC 2026 (from tk015 on) - HOOK, STRONG LINES, PRONUNCIATION
+1. HOOK = SUSPENSE. Open with the most striking EXACT fact, then ask the question, then reveal it piece by piece
+   in short sentences. Model (tk015): "An event from 31,000 years ago, published only in 2022 in Nature. What happened
+   31,000 years ago? ... It was not an animal attack. [the proof why not] ... And the most surprising thing? The child
+   survived." Short questions stand alone as their own sentence. End the hook with what this video will answer.
+2. EXACT AND PROVEN: say HOW we know (carbon dating of what, which journal, which year, which document) and WHY an
+   alternative is ruled out, in one plain sentence. Numbers, names and dates exactly as in the source.
+3. NO WEAK LINES: no filler ("this is very interesting", "let us see", general statements anyone could say). Every
+   sentence must add a fact, a question or a turn in the story. Each scene ends with a pull into the next one.
+4. PRONUNCIATION: every difficult proper noun (foreign names, places, books, terms) gets its sound in braces RIGHT
+   AFTER the word, e.g. "آمبرواز پارے {آم-برواز پا-رے}". Put these in the scene field "narration_say" (RECORD.bat and
+   the phone script show it). Keep "narration_ur" clean without braces, because the Urdu subtitles are made from it.
+   Same for the Shorts scenes. Write foreign names in Urdu script the way they are really pronounced.
+5. PICTURES FOR THE PROOF: when a study or paper is the source, show its own figure if it is open-licence (CC BY):
+   {"url": "<figure link>", "search": "<fallback article>", "at": N}. When the narration says "surgery", "operation"
+   etc., the picture shows that subject.

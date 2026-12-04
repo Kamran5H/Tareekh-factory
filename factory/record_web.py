@@ -61,7 +61,7 @@ class H(BaseHTTPRequestHandler):
                 for p in parts(data):
                     d = rec_dir(ep, p["id"])
                     res.append({"id": p["id"], "name": p["name"], "scenes": [
-                        {"n": i, "roman": s.get("narration_roman", ""), "hi": s.get("narration_hi", ""), "ur": s.get("narration_ur", ""),
+                        {"n": i, "roman": s.get("narration_roman", ""), "hi": s.get("narration_hi", ""), "ur": s.get("narration_say") or s.get("narration_ur", ""),
                          "title": s.get("text_on_screen", ""), "dl": s.get("delivery"), "feel": s.get("feel", ""), "done": (d / f"{i:02d}.wav").exists()}
                         for i, s in enumerate(p["scenes"], 1)]})
                 rendered = bool(list((READY / ep).glob("*.mp4"))) if (READY / ep).exists() else False

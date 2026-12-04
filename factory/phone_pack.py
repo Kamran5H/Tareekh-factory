@@ -80,7 +80,7 @@ idb().then(loadAll).then(draw);
 def script(ep):
     d = load(ep)
     data = [{"id": pid, "short": ("Long" if pid == "long" else pid.replace("short", "Short ")), "name": name.split(":")[0],
-             "scenes": [{"ur": html.escape(s.get("narration_ur", "")), "feel": html.escape(s.get("feel", ""))} for s in scenes]}
+             "scenes": [{"ur": html.escape(s.get("narration_say") or s.get("narration_ur", "")), "feel": html.escape(s.get("feel", ""))} for s in scenes]}
             for pid, name, scenes in parts(d)]
     page = PAGE.replace("__EP__", ep).replace("__TITLE__", html.escape(d.get("title", ep))).replace("__DATA__", json.dumps(data, ensure_ascii=False))
     PH.mkdir(exist_ok=True)
