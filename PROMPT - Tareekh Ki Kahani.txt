@@ -100,7 +100,8 @@ C. FLOW PROMPTS: write FLOW FOLDER\tkNNN\PROMPTS.txt (20 prompts, format below) 
 D. Save, then tell him in one line: run Flow, save the files as 01..20 in FLOW FOLDER\tkNNN, then Colab box 3 RENDER.
 
 FLOW PROMPT FORMAT (PROMPTS.txt)
-  === 07 | IMAGE | scene 5 | when you say: <the exact Urdu words>
+  === 07 | IMAGE | scene 5 | sentence 4 | when you say: <the exact Urdu words>
+  (scene + sentence are required: the factory places the shot from this line by itself)
   <one paragraph in English: who, where, when (year/era), what is happening, clothes, light, camera; real details from
   the sources> Photorealistic cinematic historical scene, natural light, rich detail, 16:9 widescreen. No text, no
   watermark, no blood, no open wounds, no flags.

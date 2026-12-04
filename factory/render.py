@@ -477,6 +477,9 @@ def build_short_v2(ep, sh, k, work, rec_dir, final):
 
 def render(ep_file):
     ep = ep_file.stem
+    try:
+        import flowprompts; flowprompts.ensure(ep_file)               # Flow shots from PROMPTS.txt if not placed yet
+    except Exception as e: print(f"  (could not read PROMPTS.txt: {e})")
     data = json.loads(ep_file.read_text(encoding="utf-8"))
     out_dir = READY / ep; sh_dir = out_dir / "Shorts"
     (IMGS / ep).mkdir(parents=True, exist_ok=True)
