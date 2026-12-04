@@ -335,3 +335,24 @@ RULES ADDED 4 DEC 2026 (from tk015 on) - HOOK, STRONG LINES, PRONUNCIATION
 5. PICTURES FOR THE PROOF: when a study or paper is the source, show its own figure if it is open-licence (CC BY):
    {"url": "<figure link>", "search": "<fallback article>", "at": N}. When the narration says "surgery", "operation"
    etc., the picture shows that subject.
+
+RULES ADDED 4 DEC 2026 (part 2, from tk015 on) - HIS OWN VOICE, HD PICTURES, MOTION, MAPS
+1. SUBTITLES COME FROM HIS RECORDED VOICE. He adds his own words while recording. RENDER.bat now listens to each
+   recording (factory\transcribe.py, faster-whisper "large-v3-turbo", runs on his laptop, cached in
+   recordings\tkNNN\_text). Urdu subtitles = the words he really said (names keep the script spelling). English
+   subtitles = the script line, plus a machine translation where he added 4+ words. Pictures change at his real
+   sentence starts. Report: out\tkNNN_what_you_said.txt. Still write subtitle_en for every sentence (fallback).
+2. PAUSES: silences longer than 0.5 s are cut down to about 0.4 s (TK_PAUSE_MAX / TK_PAUSE_KEEP). Wrong words in the
+   audio cannot be changed automatically: he re-records that scene in RECORD.bat.
+3. A PICTURE FOR EVERY NAME: every city named gets a MODERN photo of that city today (search = its Wikipedia title,
+   e.g. "Córdoba, Spain", "Varanasi"); every doctor, patient or person named gets their portrait / painting
+   (search = their article title). Old names are explained with today's name and country on screen and on the map:
+   "Kashi = Varanasi (India)", "Andalus = Spain today".
+4. HD / 4K: pictures are fetched at up to 3840 px and small ones are AI-upscaled (factory\enhance.py, FSRCNN) and
+   sharpened - never pixelated. Ancient moments with no photo get an AI 3D cinematic picture (Higgsfield z_image,
+   16:9, "cinematic 3D render ... ultra detailed, 4K, documentary style"), given as {"url": ..., "search": fallback}.
+   No injuries, blood or children's wounds in AI prompts (they get blocked).
+5. MOTION: faster zoom in / zoom out / pans (TK_ZOOM 0.34). A picture held longer than 5.5 s is split into two moves.
+   Give 6-10 shots per scene so the screen changes every few seconds.
+6. MAPS: every place has its country as 4th item; the map fills that country with a soft gold and draws its border
+   in gold. Kashmir is never filled (India, Pakistan, China are outlined only). Use "highlight": false to switch off.

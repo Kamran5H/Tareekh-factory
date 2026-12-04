@@ -44,7 +44,7 @@ BURN = [x.strip() for x in os.environ.get("TK_BURN", "").split(",") if x.strip()
 TEST = os.environ.get("TK_TEST") == "1"
 MUSIC_GAIN = float(os.environ.get("TK_MUSIC", "0.55"))      # 0.7 = quieter music, 1.4 = louder
 AI_VOICE = os.environ.get("TK_VOICE_UR", "ur-PK-AsadNeural")
-UA = "TareekhKiKahani/1.0 (history documentary channel; sibghattranslator@gmail.com)"
+UA = "TareekhKiKahani/1.0 (history documentary channel; " + os.environ.get("TK_CONTACT", "https://www.youtube.com/@TareekhKiKahaniTV") + ")"
 
 
 # ----------------------------------------------------------------------------- basics
@@ -499,21 +499,34 @@ def cover2x(src, dst, w=W, h=H):
         bg = im.resize((tw, int(im.height * tw / im.width) + 1), Image.BILINEAR)
         t = (bg.height - th) // 2; bg = bg.crop((0, t, tw, t + th)).filter(ImageFilter.GaussianBlur(60))
         bg = Image.blend(bg, Image.new("RGB", bg.size, (0, 0, 0)), 0.45)
-        fh = int(th * 0.94); fg = im.resize((int(im.width * fh / im.height), fh), Image.LANCZOS)
+        fh = int(th * 0.94)
+        if fh / im.height > 1.2:
+            try:
+                import enhance; im = enhance.upscale(im, fh / im.height)
+            except Exception as e: print(f"    (sharp enlarging skipped: {e})")
+        fg = im.resize((int(im.width * fh / im.height), fh), Image.LANCZOS)
         bg.paste(fg, ((tw - fg.width) // 2, (th - fh) // 2)); bg.save(dst, quality=93); return
     r = max(tw / im.width, th / im.height)
+    if r > 1.2:                                                  # small picture: AI super-resolution first, so it does not look blurred or blocky
+        try:
+            import enhance; im = enhance.upscale(im, r)
+        except Exception as e: print(f"    (sharp enlarging skipped: {e})")
+        r = max(tw / im.width, th / im.height)
     im = im.resize((int(im.width * r) + 1, int(im.height * r) + 1), Image.LANCZOS)
     l, t = (im.width - tw) // 2, (im.height - th) // 2
     im.crop((l, t, l + tw, t + th)).save(dst, quality=93)
 
 
+ZOOM = float(os.environ.get("TK_ZOOM", "0.34"))          # how far a picture zooms during one shot (0.24 = the old, slower move)
+SPLIT_S = float(os.environ.get("TK_SPLIT", "5.5"))        # a picture shown longer than this (seconds) gets a second, different move
+_Z = f"{ZOOM:.3f}"; _P = f"{1 + ZOOM * 0.8:.3f}"
 MOTIONS = [
-    ("min(1+0.24*on/{F},1.24)", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),            # slow push in
-    ("1.2", "(iw-iw/zoom)*on/{F}", "ih/2-(ih/zoom/2)"),                             # pan right
-    ("max(1.24-0.24*on/{F},1)", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),            # pull out
-    ("1.2", "(iw-iw/zoom)*(1-on/{F})", "ih/2-(ih/zoom/2)"),                         # pan left
-    ("min(1+0.2*on/{F},1.2)", "(iw-iw/zoom)*0.25", "(ih-ih/zoom)*(0.9-0.8*on/{F})"),  # drift up-left
-    ("min(1+0.2*on/{F},1.2)", "(iw-iw/zoom)*0.75", "(ih-ih/zoom)*(0.1+0.8*on/{F})"),  # drift down-right
+    (f"min(1+{_Z}*on/{{F}},1+{_Z})", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),                     # push in
+    (_P, "(iw-iw/zoom)*on/{F}", "ih/2-(ih/zoom/2)"),                                              # pan right
+    (f"max(1+{_Z}-{_Z}*on/{{F}},1)", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),                     # pull out
+    (_P, "(iw-iw/zoom)*(1-on/{F})", "ih/2-(ih/zoom/2)"),                                          # pan left
+    (f"min(1+{_Z}*on/{{F}},1+{_Z})", "(iw-iw/zoom)*0.25", "(ih-ih/zoom)*(0.9-0.8*on/{F})"),       # drift up-left
+    (f"min(1+{_Z}*on/{{F}},1+{_Z})", "(iw-iw/zoom)*0.75", "(ih-ih/zoom)*(0.1+0.8*on/{F})"),       # drift down-right
 ]
 TRANS = ["fade", "smoothleft", "dissolve", "smoothright", "slideleft", "fadeblack", "wipeleft", "circleopen"]
 GRADE = "eq=contrast=1.06:saturation=1.10:gamma=0.97,vignette=PI/5"
@@ -709,7 +722,7 @@ def wiki_search(query, used, want_landscape=True):
     for i in range(0, min(len(titles), 40), 20):
         chunk = titles[i:i + 20]
         try:
-            ij = json.loads(_http_get(base + "prop=imageinfo&iiprop=url|size|mime|extmetadata&iiurlwidth=2400&titles=" + quote("|".join(chunk))).decode("utf-8", "ignore"))
+            ij = json.loads(_http_get(base + "prop=imageinfo&iiprop=url|size|mime|extmetadata&iiurlwidth=3840&titles=" + quote("|".join(chunk))).decode("utf-8", "ignore"))
         except Exception: continue
         pages = sorted((ij.get("query", {}).get("pages", {})).values(), key=lambda p: chunk.index(p["title"]) if p.get("title") in chunk else 99)
         for p in pages:
@@ -749,7 +762,7 @@ def wiki_lead(query, used):
     titles = [t for t in titles if t not in used and not _BAN.search(t) and not _JUNK.search(t)][:20]
     if not titles: return None
     try:
-        ij = json.loads(_http_get(base + "prop=imageinfo&iiprop=url|size|mime|extmetadata&iiurlwidth=2400&titles=" + quote("|".join(titles))).decode("utf-8", "ignore"))
+        ij = json.loads(_http_get(base + "prop=imageinfo&iiprop=url|size|mime|extmetadata&iiurlwidth=3840&titles=" + quote("|".join(titles))).decode("utf-8", "ignore"))
     except Exception: return None
     norm = {n.get("to"): n.get("from") for n in ij.get("query", {}).get("normalized", [])}
     def pos(p):
@@ -773,7 +786,7 @@ def commons_search(query, used, want_landscape=True, limit=12):
     if hit or _COMMONS_DEAD[0]: return hit
     api = ("https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6"
            f"&gsrlimit={limit}&gsrsearch={quote(query + ' filetype:bitmap')}"
-           "&prop=imageinfo&iiprop=url|size|mime|extmetadata&iiurlwidth=2400")
+           "&prop=imageinfo&iiprop=url|size|mime|extmetadata&iiurlwidth=3840")
     data = None
     for attempt in range(3):
         try: data = json.loads(_http_get(api).decode("utf-8", "ignore")); break
@@ -936,7 +949,8 @@ def denoise(a, strength=None):
     return out.astype(np.float32)
 
 
-PAUSE_MAX = float(os.environ.get("TK_PAUSE_MAX", "1.1"))              # seconds; longer pauses inside a take are shortened to 0.8 s
+PAUSE_MAX = float(os.environ.get("TK_PAUSE_MAX", "0.5"))              # seconds; longer pauses inside a take are shortened to about 0.4 s
+PAUSE_KEEP = float(os.environ.get("TK_PAUSE_KEEP", "0.2"))            # seconds of silence kept on each side of a shortened pause
 
 
 def trim_pauses(a, maxp=None):
@@ -950,7 +964,7 @@ def trim_pauses(a, maxp=None):
             k = j
             while k < end and not v[k]: k += 1
             if (k - j) * hop / SR > maxp:
-                cut0 = j * hop + int(0.40 * SR); cut1 = k * hop - int(0.40 * SR)
+                cut0 = j * hop + int(PAUSE_KEEP * SR); cut1 = k * hop - int(PAUSE_KEEP * SR)
                 if cut1 > cut0: keep[cut0:cut1] = False
             j = k
         else: j += 1
@@ -1313,6 +1327,29 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
     for i in idx:
         voices_raw[i] = scene_voice(ep, i, scenes[i - 1], work, rec_dir)
 
+    # 2b. listen to your voice: subtitles of what you REALLY said, pictures timed on your real sentences
+    texts = {}
+    try:
+        import transcribe
+        if transcribe.ON and any(w == "your voice" for _, w in voices_raw.values()):
+            log("  listening to your voice for the subtitles (first time takes a while) ...")
+            for i in idx:
+                a_, who_ = voices_raw[i]
+                if who_ != "your voice": continue
+                try: texts[i] = transcribe.scene_text(ep, i, scenes[i - 1], a_, rec_dir / f"{i:02d}.wav", rec_dir / "_text")
+                except Exception as e:
+                    log(f"    (listening failed - script subtitles used from here on: {e})"); break
+            if texts:
+                lines = []
+                for i in sorted(texts):
+                    if not texts[i]: continue
+                    add = [t[0] for t in texts[i]["tokens"] if t[4]]
+                    lines.append(f"Scene {i}\nHEARD: {texts[i].get('heard', '')}\nYOUR OWN ADDED WORDS: {' '.join(add) or '-'}\n")
+                out_dir.mkdir(parents=True, exist_ok=True)
+                (out_dir / f"{ep}_what_you_said.txt").write_text("\n".join(lines), encoding="utf-8")
+    except Exception as e:
+        log(f"  (speech recognition not available - script subtitles used: {e})")
+
     # 3. build every scene
     segs, timeline, voice_items, hit_items, riser_items = [], [], [], [], []
     cues_ur_all, cues_en_all = [], []
@@ -1358,13 +1395,21 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
         anchored = bool(shots) and all(isinstance(s.get("at"), int) for s in shots) \
             and all(shots[k]["at"] <= shots[k + 1]["at"] for k in range(len(shots) - 1))
         if anchored:                                                    # "at": N = this picture appears when sentence N starts (picture matches the words)
-            st = sentence_starts(sc, voiced_mask(a))
+            st = transcribe.sentence_starts(texts[i], len(a) / SR) if texts.get(i) else sentence_starts(sc, voiced_mask(a))
             b = [0 if k == 0 or not st else int(round(st[min(max(s["at"], 1), len(st)) - 1] * FPS)) for k, s in enumerate(shots)]
             b = [min(x, body_fr - 2 * XF) for x in b]
             vis = np.array([b[k + 1] - b[k] if k + 1 < len(b) else body_fr - b[k] for k in range(len(b))], int)
             vis = np.maximum(vis, 2 * XF); vis[-1] += body_fr - vis.sum()
             if vis[-1] < 2 * XF:                                        # sentences too close together: share the time equally instead
                 vis = np.maximum(np.round(np.ones(len(shots)) / len(shots) * body_fr).astype(int), 2 * XF); vis[-1] += body_fr - vis.sum()
+            if SPLIT_S > 0:                                             # a picture longer than SPLIT_S seconds gets a second, different move
+                s2, v2_ = [], []
+                for s_, v_ in zip(shots, vis):
+                    if s_.get("map") or find_vid(ep, s_["stem"]) or v_ <= SPLIT_S * FPS: s2.append(s_); v2_.append(int(v_)); continue
+                    parts = int(math.ceil(v_ / (SPLIT_S * FPS))); base_ = int(v_ // parts)
+                    for q in range(parts):
+                        s2.append(s_ if q == 0 else dict(s_, _again=True)); v2_.append(int(base_ if q < parts - 1 else v_ - base_ * (parts - 1)))
+                shots, vis = s2, np.array(v2_, int)
         else:
             if len(shots) < ns:                                         # not enough shots listed: repeat the last picture with another move
                 while len(shots) < ns: shots.append(dict(shots[-1], stem=shots[-1]["stem"], w=1.0))
@@ -1403,12 +1448,13 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
             clip = sdir / f"shot{k}.mp4"; shot_clip(c2, fr, shot_no, clip); clips.append(clip)
         # subtitles + key panel
         mask = voiced_mask(a)
-        cues_ur, cues_en = make_cues(sc, mask) if sc.get("narration_ur") else ([], [])
+        if texts.get(i): cues_ur, cues_en = transcribe.cues(texts[i], sc, len(a) / SR)
+        else: cues_ur, cues_en = make_cues(sc, mask) if sc.get("narration_ur") else ([], [])
         ov = []
         if OVERLAYS_ON:                                                 # name + title of every person, small locator map for every place
             has_map = any(s.get("map") for s in shots); t0s = np.concatenate([[0], np.cumsum(vis)]) / FPS; loc_end = 0.0
             for k, s in enumerate(shots):
-                if not s.get("search"): continue
+                if not s.get("search") or s.get("_again"): continue
                 ta, tb = float(t0s[k]), float(t0s[k + 1])
                 try:
                     pe = overlays.person_for(s["search"]); pl = None if pe else overlays.place_for(s["search"])

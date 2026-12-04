@@ -4,7 +4,7 @@ In an episode:  {"map": {"places": [["Badakhshan", 36.7, 70.8], ["Egypt", 26.8, 
   places : [name, latitude, longitude]   (the first one is where the line starts)
   routes : optional [[0, 1], [1, 2]] = which place goes to which (default: from the first place to every other)
   title  : optional small heading
-Only land, sea, lakes and big rivers are drawn - no modern borders (they did not exist then, and nobody can argue about them).
+Land, sea, lakes, big rivers and today's borders are drawn; the country of every place (4th value) is filled lightly and outlined in gold.
 Map shapes: Natural Earth (public domain), factory/world_map.json.
 """
 import json, math, shutil
@@ -63,6 +63,19 @@ def _arc(a, b, n=60):
             for t in (i / n for i in range(n + 1))]
 
 
+_C = [None]
+
+
+def _country_rings(name):
+    """Today's outline of a country (Natural Earth, simplified; the disputed Kashmir area is never filled)."""
+    if _C[0] is None:
+        try: _C[0] = json.loads((Path(__file__).resolve().parent / "countries.json").read_text(encoding="utf-8"))
+        except Exception: _C[0] = {"countries": {}, "outline_only": {}, "alias": {}}
+    c = _C[0]; name = c["alias"].get(name, name)
+    if name in c.get("outline_only", {}): return [], c["outline_only"][name]     # Pakistan, India, China: gold outline only, nothing inside Kashmir
+    return c["countries"].get(name, []), []
+
+
 def _find_line(name):
     if name != "durand": return None
     for r in _world().get("borders", []):                   # the border piece that runs from Chaman (south) to Torkham (north)
@@ -88,6 +101,15 @@ def map_frames(spec, frames, folder, W=1920, H=1080, fps=30):
     base, xy = _base(view, W, H, minx=3.0 if tight else 16.0, miny=1.8 if tight else 9.0)
     pts = [xy(p[1], p[2]) for p in places]
     rpoly = [[xy(la, lo) for la, lo in r["poly"]] for r in regions]
+    # today's country of each place: filled lightly and outlined in gold when the place lights up ("highlight": false = off)
+    cpoly, cfirst = {}, {}
+    if spec.get("highlight", True):
+        for j, p in enumerate(places):
+            cn = str(p[3]) if len(p) > 3 and p[3] else ""
+            if cn and cn not in cpoly:
+                rings, segs = _country_rings(cn)
+                if rings or segs:
+                    cpoly[cn] = ([[xy(la, lo) for lo, la in r] for r in rings], [[xy(la, lo) for lo, la in r] for r in segs]); cfirst[cn] = j
     bpts = [xy(la, lo) for lo, la in bline][::-1] if bline else []
     arcs = [_arc(pts[a], pts[b]) if i % 2 == 0 else [(x, 2 * (pts[a][1] + (pts[b][1] - pts[a][1]) * n / 60) - y) for n, (x, y) in enumerate(_arc(pts[a], pts[b]))]
             for i, (a, b) in enumerate(routes)]              # every second line bends the other way, so lines do not lie on each other
@@ -129,6 +151,16 @@ def map_frames(spec, frames, folder, W=1920, H=1080, fps=30):
                 if p < 1: d.ellipse([hx - 13, hy - 13, hx + 13, hy + 13], fill=WHITE + (255,))
                 if spec.get("line_label"):
                     mx, my = bpts[len(bpts) // 2]; d.text((mx + 40, my - 20), spec["line_label"], font=f_reg, fill=WHITE + (int(255 * min(1, p * 2)),), stroke_width=5, stroke_fill=(0, 0, 0, 240))
+        for cn, polys in cpoly.items():
+            a = _ease((t - shown_at.get(cfirst[cn], 0.0) + 0.2) / 0.6)
+            if a <= 0: continue
+            fills, outl = polys
+            for poly in fills:
+                if len(poly) < 3: continue
+                d.polygon(poly, fill=GOLD + (int(48 * a),))
+                d.line(poly + [poly[0]], fill=GOLD + (int(235 * a),), width=5, joint="curve")
+            for ol in outl:
+                d.line(ol, fill=GOLD + (int(235 * a),), width=6, joint="curve")
         for i, poly in enumerate(rpoly):                       # coloured areas: "this part goes to them"
             a = _ease((t - t_reg - i * 1.4) / 0.9)
             if a <= 0: continue

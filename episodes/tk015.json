@@ -29,7 +29,7 @@
    "shots": [
     {
      "card": {
-      "ur": "اکتیس ہزار سال پہلے",
+      "ur": "۳۱,۰۰۰ سال پہلے",
       "en": "31,000 years ago"
      },
      "at": 1
@@ -37,6 +37,11 @@
     {
      "search": "Nature (journal)",
      "at": 1
+    },
+    {
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-022-05160-8/MediaObjects/41586_2022_5160_Fig1_HTML.png",
+     "search": "Borneo",
+     "at": 2
     },
     {
      "map": {
@@ -48,21 +53,25 @@
         "Indonesia"
        ]
       ],
-      "title": "Borneo, 31,000 years ago",
+      "title": "Borneo (Indonesia), 31,000 years ago",
       "routes": "none"
      },
      "at": 3
     },
     {
+     "search": "Borneo rainforest",
+     "at": 3
+    },
+    {
      "card": {
-      "ur": "جانور کا حملہ؟",
-      "en": "An animal attack?"
+      "ur": "جانور کا حملہ؟ نہیں",
+      "en": "An animal attack? No"
      },
      "at": 4
     },
     {
      "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-022-05160-8/MediaObjects/41586_2022_5160_Fig3_HTML.png",
-     "search": "Borneo",
+     "search": "Amputation",
      "at": 6
     },
     {
@@ -73,11 +82,21 @@
      "at": 8
     },
     {
-     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-022-05160-8/MediaObjects/41586_2022_5160_Fig2_HTML.png",
+     "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KGCnMB16KWzA8Q6BPP7UezXx6L/hf_20261204_125257_b58e9255-3084-455f-aa26-6a29e37640a2.png",
+     "search": "Prehistoric medicine",
+     "at": 9
+    },
+    {
+     "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KGCnMB16KWzA8Q6BPP7UezXx6L/hf_20261204_125412_ccca4aff-c610-40a4-aaaf-adb4d73f1747.png",
+     "search": "Liang Tebo",
+     "at": 10
+    },
+    {
      "search": "East Kalimantan",
      "at": 10
     },
     {
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-022-05160-8/MediaObjects/41586_2022_5160_Fig2_HTML.png",
      "search": "Radiocarbon dating",
      "at": 11
     },
@@ -224,13 +243,13 @@
     },
     {
      "card": {
-      "ur": "کن ہاتھوں نے؟",
+      "ur": "کس کے ہاتھ؟",
       "en": "Whose hands?"
      },
      "at": 5
     },
     {
-     "search": "Balochistan",
+     "search": "Balochistan, Pakistan",
      "at": 6
     }
    ],
@@ -311,9 +330,13 @@
         "Pakistan"
        ]
       ],
-      "title": "Mehrgarh, Balochistan",
+      "title": "Mehrgarh, near Quetta (Pakistan)",
       "routes": "none"
      },
+     "at": 1
+    },
+    {
+     "search": "Quetta",
      "at": 1
     },
     {
@@ -326,10 +349,15 @@
     },
     {
      "card": {
-      "ur": "نو لوگ، گیارہ داڑھیں",
+      "ur": "۹ لوگ، ۱۱ داڑھیں",
       "en": "9 people, 11 drilled molars"
      },
      "at": 3
+    },
+    {
+     "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KGCnMB16KWzA8Q6BPP7UezXx6L/hf_20261204_125725_ec620f17-2764-4628-9f98-723a8fbe0ff0.png",
+     "search": "Mehrgarh",
+     "at": 4
     },
     {
      "search": "Bow drill",
@@ -419,7 +447,7 @@
         "France"
        ]
       ],
-      "title": "Ensisheim, 7,000 years ago",
+      "title": "Ensisheim, France",
       "routes": "none"
      },
      "at": 2
@@ -430,7 +458,7 @@
     },
     {
      "card": {
-      "ur": "کھوپڑی کے دو سوراخ، دونوں بھر گئے",
+      "ur": "دو سوراخ، دونوں بھر گئے",
       "en": "Two holes in the skull, both healed"
      },
      "at": 3
@@ -509,6 +537,29 @@
      "at": 1
     },
     {
+     "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KGCnMB16KWzA8Q6BPP7UezXx6L/hf_20261204_125912_9df69ca4-3e8d-4df1-8e2d-8c6bb5355c03.png",
+     "search": "Ancient Egyptian medicine",
+     "at": 2
+    },
+    {
+     "card": {
+      "ur": "۴۸ کیس",
+      "en": "48 cases"
+     },
+     "at": 3
+    },
+    {
+     "search": "Ancient Egyptian medicine",
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "۱۴ کیس: علاج نہ کرو",
+      "en": "14 cases: do not treat"
+     },
+     "at": 5
+    },
+    {
      "map": {
       "places": [
        [
@@ -521,25 +572,11 @@
       "title": "Luxor, Egypt",
       "routes": "none"
      },
-     "at": 2
+     "at": 6
     },
     {
-     "card": {
-      "ur": "اڑتالیس کیس",
-      "en": "48 cases"
-     },
-     "at": 3
-    },
-    {
-     "search": "Ancient Egyptian medicine",
-     "at": 4
-    },
-    {
-     "card": {
-      "ur": "چودہ کیس: علاج نہ کیا جائے",
-      "en": "14 cases: do not treat"
-     },
-     "at": 5
+     "search": "Luxor",
+     "at": 6
     },
     {
      "search": "Imhotep",
@@ -621,13 +658,19 @@
         "Iraq"
        ],
        [
+        "Baghdad",
+        33.31,
+        44.36,
+        "Iraq"
+       ],
+       [
         "Luxor",
         25.69,
         32.64,
         "Egypt"
        ]
       ],
-      "title": "Babylon and Egypt",
+      "title": "Babylon (Iraq) and Egypt",
       "routes": "none"
      },
      "at": 1
@@ -635,6 +678,14 @@
     {
      "search": "Babylon",
      "at": 1
+    },
+    {
+     "search": "Baghdad",
+     "at": 1
+    },
+    {
+     "search": "Hammurabi",
+     "at": 2
     },
     {
      "search": "Code of Hammurabi",
@@ -645,6 +696,11 @@
       "ur": "دس شیکل چاندی",
       "en": "Ten shekels of silver"
      },
+     "at": 3
+    },
+    {
+     "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KGCnMB16KWzA8Q6BPP7UezXx6L/hf_20261204_130022_aeb5f8d3-c7ac-4325-992b-9f21e1278ec7.png",
+     "search": "Bronze Age",
      "at": 3
     },
     {
@@ -731,7 +787,7 @@
         "India"
        ]
       ],
-      "title": "Kashi (Varanasi), India",
+      "title": "Kashi = Varanasi (India)",
       "routes": "none"
      },
      "at": 1
@@ -745,12 +801,17 @@
      "at": 2
     },
     {
+     "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KGCnMB16KWzA8Q6BPP7UezXx6L/hf_20261204_130040_934179d5-076a-460f-a8ab-779721d06ccb.png",
+     "search": "Sushruta",
+     "at": 2
+    },
+    {
      "search": "Sushruta Samhita",
      "at": 3
     },
     {
      "card": {
-      "ur": "تین سو آپریشن، ایک سو اکیس اوزار",
+      "ur": "۳۰۰ آپریشن، ۱۲۱ اوزار",
       "en": "300 operations, 121 instruments"
      },
      "at": 4
@@ -830,13 +891,17 @@
     },
     {
      "card": {
-      "ur": "پتے سے ناپ، ماتھے سے کھال",
+      "ur": "پتے سے ناپ، ماتھے کی جلد",
       "en": "Measured with a leaf, skin from the forehead"
      },
      "at": 3
     },
     {
      "search": "Pune",
+     "at": 4
+    },
+    {
+     "search": "Cowasjee",
      "at": 4
     },
     {
@@ -866,7 +931,15 @@
      "at": 5
     },
     {
+     "search": "London",
+     "at": 5
+    },
+    {
      "search": "The Gentleman's Magazine",
+     "at": 5
+    },
+    {
+     "search": "Joseph Constantine Carpue",
      "at": 5
     },
     {
@@ -943,16 +1016,21 @@
         "Spain"
        ]
       ],
-      "title": "Andalus (Spain)",
+      "title": "Andalus = Spain today",
       "routes": "none"
      },
      "at": 1
+    },
+    {
+     "search": "Córdoba, Spain",
+     "at": 2
     },
     {
      "search": "Medina Azahara",
      "at": 2
     },
     {
+     "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KGCnMB16KWzA8Q6BPP7UezXx6L/hf_20261204_130059_72edab38-d693-43b5-9068-38142e09d636.png",
      "search": "Al-Zahrawi",
      "at": 2
     },
@@ -961,14 +1039,11 @@
      "at": 3
     },
     {
-     "card": {
-      "ur": "دو سو سے زیادہ اوزار",
-      "en": "More than 200 instruments"
-     },
+     "search": "Al-Zahrawi",
      "at": 5
     },
     {
-     "search": "Córdoba, Spain",
+     "search": "Mosque–Cathedral of Córdoba",
      "at": 6
     }
    ],
@@ -1038,10 +1113,6 @@
    ],
    "shots": [
     {
-     "search": "Gerard of Cremona",
-     "at": 1
-    },
-    {
      "map": {
       "places": [
        [
@@ -1063,7 +1134,7 @@
         "Italy"
        ]
       ],
-      "title": "Cordoba to Toledo to Italy",
+      "title": "Cordoba to Toledo (Spain) to Cremona (Italy)",
       "routes": [
        [
         0,
@@ -1078,12 +1149,20 @@
      "at": 1
     },
     {
-     "search": "Latin translations of the 12th century",
+     "search": "Toledo, Spain",
+     "at": 1
+    },
+    {
+     "search": "Gerard of Cremona",
+     "at": 1
+    },
+    {
+     "search": "Cremona",
      "at": 2
     },
     {
      "card": {
-      "ur": "صدیوں تک درسی کتاب",
+      "ur": "صدیوں تک نصابی کتاب",
       "en": "A textbook for centuries"
      },
      "at": 3
@@ -1125,10 +1204,11 @@
      "at": 5
     },
     {
-     "card": {
-      "ur": "بارود کے زخم",
-      "en": "Gunpowder wounds"
-     },
+     "search": "Baghdad",
+     "at": 5
+    },
+    {
+     "search": "Gunpowder",
      "at": 6
     }
    ],
@@ -1201,6 +1281,11 @@
      "at": 2
     },
     {
+     "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KGCnMB16KWzA8Q6BPP7UezXx6L/hf_20261204_130116_367ed1bf-3270-476c-9628-64f51d77839e.png",
+     "search": "Ambroise Paré",
+     "at": 3
+    },
+    {
      "card": {
       "ur": "انڈے کی زردی، گلاب کا تیل، تارپین",
       "en": "Egg yolk, rose oil, turpentine"
@@ -1208,16 +1293,12 @@
      "at": 3
     },
     {
-     "search": "Barber surgeon",
-     "at": 4
-    },
-    {
      "search": "Ligature (medicine)",
      "at": 5
     },
     {
      "card": {
-      "ur": "میں نے پٹی کی، خدا نے شفا دی",
+      "ur": "میں نے پٹی کی، اللہ نے شفا دی",
       "en": "I bandaged him, God healed him"
      },
      "at": 6
@@ -1302,6 +1383,11 @@
      "at": 2
     },
     {
+     "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KGCnMB16KWzA8Q6BPP7UezXx6L/hf_20261204_130139_40e83eef-c331-4706-8d35-6d28942b0dc4.png",
+     "search": "Hanaoka Seishū",
+     "at": 2
+    },
+    {
      "map": {
       "places": [
        [
@@ -1317,18 +1403,30 @@
         "United States"
        ]
       ],
-      "title": "Japan 1804, Boston 1846",
+      "title": "Wakayama (Japan) 1804, Boston (USA) 1846",
       "routes": "none"
      },
      "at": 3
+    },
+    {
+     "search": "Wakayama",
+     "at": 3
+    },
+    {
+     "search": "Boston",
+     "at": 5
     },
     {
      "search": "William T. G. Morton",
      "at": 5
     },
     {
-     "search": "Diethyl ether",
+     "search": "First Operation Under Ether",
      "at": 5
+    },
+    {
+     "search": "John Collins Warren",
+     "at": 6
     },
     {
      "search": "Ether Dome",
@@ -1397,11 +1495,29 @@
    ],
    "shots": [
     {
-     "card": {
-      "ur": "زخم کا زہر",
-      "en": "Wound infection"
-     },
+     "search": "Wound infection",
      "at": 1
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Vienna",
+        48.21,
+        16.37,
+        "Austria"
+       ],
+       [
+        "Glasgow",
+        55.86,
+        -4.25,
+        "United Kingdom"
+       ]
+      ],
+      "title": "Vienna (Austria) and Glasgow (UK)",
+      "routes": "none"
+     },
+     "at": 2
     },
     {
      "search": "Ignaz Semmelweis",
@@ -1409,10 +1525,14 @@
     },
     {
      "card": {
-      "ur": "ہاتھ دھوئیں",
+      "ur": "ہاتھ دھوؤ",
       "en": "Wash your hands"
      },
      "at": 3
+    },
+    {
+     "search": "Glasgow",
+     "at": 4
     },
     {
      "search": "Joseph Lister",
@@ -1425,6 +1545,10 @@
     {
      "search": "The Lancet",
      "at": 5
+    },
+    {
+     "search": "Operating theater",
+     "at": 6
     }
    ],
    "mood": "tense",
@@ -1488,7 +1612,7 @@
    ],
    "shots": [
     {
-     "search": "Operating theater",
+     "search": "Anesthesia",
      "at": 1
     },
     {
@@ -1501,9 +1625,17 @@
         "South Africa"
        ]
       ],
-      "title": "Cape Town, 1967",
+      "title": "Cape Town, South Africa, 1967",
       "routes": "none"
      },
+     "at": 2
+    },
+    {
+     "search": "Cape Town",
+     "at": 2
+    },
+    {
+     "search": "Groote Schuur Hospital",
      "at": 2
     },
     {
@@ -1511,7 +1643,7 @@
      "at": 2
     },
     {
-     "search": "Groote Schuur Hospital",
+     "search": "Louis Washkansky",
      "at": 3
     },
     {
@@ -1520,6 +1652,11 @@
       "en": "Eighteen days"
      },
      "at": 4
+    },
+    {
+     "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KGCnMB16KWzA8Q6BPP7UezXx6L/hf_20261204_130203_ded67858-db57-4696-a4ce-861e1e01d469.png",
+     "search": "Da Vinci Surgical System",
+     "at": 6
     },
     {
      "search": "Da Vinci Surgical System",
@@ -1850,7 +1987,7 @@
    "title": "The World's First Dentists Were in Balochistan? #Shorts",
    "scenes": [
     {
-     "image": "03b",
+     "image": "03d",
      "text_on_screen": "Mehrgarh, Balochistan",
      "narration_ur": "کوئٹہ کے قریب درۂ بولان کے دامن میں مہر گڑھ کا قدیم گاؤں ہے۔",
      "narration_roman": "",
@@ -1863,26 +2000,26 @@
      "narration_roman": ""
     },
     {
-     "image": "03d",
+     "image": "03f",
      "text_on_screen": "11 drilled molars",
      "narration_ur": "قبروں میں نو لوگوں کی گیارہ داڑھیں ملیں، جن میں سوراخ کیے گئے تھے۔",
      "narration_roman": ""
     },
     {
-     "image": "03e",
+     "image": "03g",
      "text_on_screen": "A bow drill",
      "narration_ur": "شاید چقماق کی نوک والی کمان ڈرل سے، اور مریض زندہ تھا۔",
      "narration_roman": ""
     },
     {
-     "image": "03f",
+     "image": "03h",
      "text_on_screen": "Nature, 2006",
      "narration_ur": "دو ہزار چھ میں جریدہ نیچر نے اسے دندان سازی کا سب سے پرانا ثبوت کہا۔",
      "narration_roman": "",
      "narration_say": "دو ہزار چھ میں جریدہ نیچر {نے-چَر} نے اسے دندان سازی کا سب سے پرانا ثبوت کہا۔"
     },
     {
-     "image": "02f",
+     "image": "03b",
      "text_on_screen": "Our Balochistan",
      "narration_ur": "یعنی دنیا کے پہلے دانتوں کے ڈاکٹر شاید ہمارے بلوچستان میں تھے۔ پوری کہانی ویڈیو میں۔",
      "narration_roman": ""
@@ -1899,28 +2036,28 @@
      "narration_roman": ""
     },
     {
-     "image": "06c",
+     "image": "06d",
      "text_on_screen": "Code of Hammurabi",
      "narration_ur": "بادشاہ حمورابی نے ان کے لیے قانون پتھر پر لکھوایا۔",
      "narration_roman": "",
      "narration_say": "بادشاہ حمورابی {حَم-مو-را-بی} نے ان کے لیے قانون پتھر پر لکھوایا۔"
     },
     {
-     "image": "06d",
+     "image": "06e",
      "text_on_screen": "10 shekels",
      "narration_ur": "کامیاب آپریشن کی فیس: دس شیکل چاندی۔",
      "narration_roman": "",
      "narration_say": "کامیاب آپریشن کی فیس: دس شیکل {شے-کَل} چاندی۔"
     },
     {
-     "image": "06e",
+     "image": "06g",
      "text_on_screen": "2 shekels",
      "narration_ur": "اگر مریض غلام ہو تو صرف دو شیکل۔",
      "narration_roman": "",
      "narration_say": "اگر مریض غلام ہو تو صرف دو شیکل {شے-کَل}۔"
     },
     {
-     "image": "06f",
+     "image": "06h",
      "text_on_screen": "The hand is cut off",
      "narration_ur": "لیکن اگر معزز مریض مر جائے، تو سرجن کا ہاتھ کاٹ دیا جاتا۔",
      "narration_roman": ""
@@ -1937,41 +2074,41 @@
    "title": "Ether Day 1846: The First Surgery Without Pain #Shorts",
    "scenes": [
     {
-     "image": "12a",
+     "image": "12b",
      "text_on_screen": "The biggest problem: pain",
      "narration_ur": "ہزاروں سال تک ہر آپریشن درد سے بھرا ہوتا تھا۔",
      "narration_roman": ""
     },
     {
-     "image": "12b",
+     "image": "12c",
      "text_on_screen": "Japan, 1804",
      "narration_ur": "اٹھارہ سو چار میں جاپان کے ہاناؤکا سیشو نے جڑی بوٹیوں سے بے ہوش کر کے آپریشن کیا۔",
      "narration_roman": "",
      "narration_say": "اٹھارہ سو چار میں جاپان کے ہاناؤکا سیشو {ہا-نا-او-کا سے-شُو} نے جڑی بوٹیوں سے بے ہوش کر کے آپریشن کیا۔"
     },
     {
-     "image": "12d",
+     "image": "12g",
      "text_on_screen": "William Morton",
      "narration_ur": "پھر سولہ اکتوبر اٹھارہ سو چھیالیس کو بوسٹن میں ولیم مورٹن نے ایتھر سنگھایا۔",
      "narration_roman": "",
      "narration_say": "پھر سولہ اکتوبر اٹھارہ سو چھیالیس کو بوسٹن میں ولیم مورٹن {وِل-یَم مور-ٹَن} نے ایتھر سنگھایا۔"
     },
     {
-     "image": "12e",
+     "image": "12h",
      "text_on_screen": "Ether",
      "narration_ur": "مریض گلبرٹ ایبٹ سو گیا، اور سرجن نے اس کی گردن کی رسولی نکالی۔",
      "narration_roman": "",
      "narration_say": "مریض گلبرٹ ایبٹ {گِل-بَرٹ اے-بَٹ} سو گیا، اور سرجن نے اس کی گردن کی رسولی نکالی۔"
     },
     {
-     "image": "12f",
+     "image": "12j",
      "text_on_screen": "The Ether Dome",
      "narration_ur": "یہ کمرہ آج 'ایتھر ڈوم' کہلاتا ہے۔",
      "narration_roman": "",
      "narration_say": "یہ کمرہ آج 'ایتھر ڈوم {ای-تھر ڈوم}' کہلاتا ہے۔"
     },
     {
-     "image": "14f",
+     "image": "14h",
      "text_on_screen": "Full story",
      "narration_ur": "پتھر کے چاقو سے روبوٹ تک، سرجری کی پوری کہانی ویڈیو میں دیکھیں۔",
      "narration_roman": ""
