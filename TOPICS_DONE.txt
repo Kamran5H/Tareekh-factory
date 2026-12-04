@@ -31,4 +31,6 @@ tk013 | new order 4 | Salahuddin Ayyubi – सलाहुद्दीन अ�
 
 tk014 | new order 5 | The Durand Line – डूरंड लाइन – ڈیورنڈ لائن | 2026-11-29
 
-NEXT: tk015 = Tariq bin Ziyad
+tk015 | special story | The First Surgery in History – सर्जरी की शुरुआत – سرجری کی شروعات | 2026-12-04
+
+NEXT: tk016 = Tariq bin Ziyad (moved from tk015 on 2026-12-04, when the surgery story was added)
