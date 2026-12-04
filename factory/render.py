@@ -516,6 +516,9 @@ def render(ep_file):
     for k, sh in enumerate(data.get("shorts", []), 1):   # vertical Shorts made from the same pictures
         sfinal = sh_dir / (safe_name(sh["title"]) + ".mp4")
         if sfinal.exists(): continue
+        sdir = RECS / ep / f"short{k}"
+        if any((RECS / ep).glob("*.wav")) and not (sdir.exists() and any(sdir.glob("*.wav"))):
+            print(f"  Short {k}: not recorded yet - skipped (record it in RECORD.bat, then run RENDER.bat again)"); continue
         sh_dir.mkdir(parents=True, exist_ok=True)
         if data.get("format") == 2:
             build_short_v2(ep, sh, k, work / f"short{k}", RECS / ep / f"short{k}", sfinal)
@@ -582,6 +585,7 @@ def missing_takes(e):
     if not (d.exists() and any(d.rglob("*.wav"))): return []
     data = json.loads(e.read_text(encoding="utf-8")); out = []
     for name, folder, scenes in [("Long video", d, data["scenes"])] + [(f"Short {k}", d / f"short{k}", sh["scenes"]) for k, sh in enumerate(data.get("shorts", []), 1)]:
+        if name != "Long video" and not (folder.exists() and any(folder.glob("*.wav"))): continue   # Short not recorded yet: it waits
         gone = [i for i in range(1, len(scenes) + 1) if not (folder / f"{i:02d}.wav").exists()]
         if gone: out.append(f"{name}: no recording for box " + ", ".join(f"{i:02d}" for i in gone) + f" ({len(scenes) - len(gone)} of {len(scenes)} found)")
     return out
