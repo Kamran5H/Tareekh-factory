@@ -36,7 +36,9 @@
     },
     {
      "search": "Nature (journal)",
-     "at": 1
+     "at": 1,
+     "skip": true,
+     "skip_why": "Nature cover is about a planet"
     },
     {
      "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-022-05160-8/MediaObjects/41586_2022_5160_Fig1_HTML.png",
@@ -97,7 +99,9 @@
     },
     {
      "search": "East Kalimantan",
-     "at": 10
+     "at": 10,
+     "skip": true,
+     "skip_why": "coal mine"
     },
     {
      "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-022-05160-8/MediaObjects/41586_2022_5160_Fig2_HTML.png",
@@ -694,7 +698,9 @@
     },
     {
      "search": "Luxor",
-     "at": 6
+     "at": 6,
+     "skip": true,
+     "skip_why": "hotel street"
     },
     {
      "search": "Imhotep",
@@ -816,7 +822,9 @@
     },
     {
      "search": "Baghdad",
-     "at": 1
+     "at": 1,
+     "skip": true,
+     "skip_why": "modern US Army photo"
     },
     {
      "search": "Hammurabi",
@@ -840,7 +848,9 @@
     },
     {
      "search": "Shekel",
-     "at": 4
+     "at": 4,
+     "skip": true,
+     "skip_why": "coins (a shekel was a weight)"
     },
     {
      "card": {
@@ -952,7 +962,9 @@
     },
     {
      "search": "Varanasi",
-     "at": 1
+     "at": 1,
+     "skip": true,
+     "skip_why": "cremation photo"
     },
     {
      "search": "Sushruta",
@@ -980,7 +992,9 @@
     },
     {
      "search": "Ayurveda",
-     "at": 6
+     "at": 6,
+     "skip": true,
+     "skip_why": "modern expo statue"
     }
    ],
    "mood": "calm",
@@ -1066,7 +1080,9 @@
    "shots": [
     {
      "search": "Rhinoplasty",
-     "at": 1
+     "at": 1,
+     "skip": true,
+     "skip_why": "graphic operation photo"
     },
     {
      "flow": 11,
@@ -1081,11 +1097,15 @@
     },
     {
      "search": "Pune",
-     "at": 4
+     "at": 4,
+     "skip": true,
+     "skip_why": "modern skyline"
     },
     {
      "search": "Cowasjee",
-     "at": 4
+     "at": 4,
+     "skip": true,
+     "skip_why": "wrong hotel photo"
     },
     {
      "map": {
@@ -1115,7 +1135,9 @@
     },
     {
      "search": "London",
-     "at": 5
+     "at": 5,
+     "skip": true,
+     "skip_why": "modern skyline"
     },
     {
      "search": "The Gentleman's Magazine",
@@ -1223,7 +1245,9 @@
     },
     {
      "search": "Córdoba, Spain",
-     "at": 2
+     "at": 2,
+     "skip": true,
+     "skip_why": "modern city air photo"
     },
     {
      "search": "Medina Azahara",
@@ -1434,7 +1458,9 @@
     },
     {
      "search": "Baghdad",
-     "at": 5
+     "at": 5,
+     "skip": true,
+     "skip_why": "military base palace"
     },
     {
      "search": "Gunpowder",
@@ -1520,7 +1546,9 @@
    "shots": [
     {
      "search": "Cauterization",
-     "at": 1
+     "at": 1,
+     "skip": true,
+     "skip_why": "modern electric pen"
     },
     {
      "search": "Ambroise Paré",
@@ -1677,7 +1705,9 @@
     },
     {
      "search": "Wakayama",
-     "at": 3
+     "at": 3,
+     "skip": true,
+     "skip_why": "modern art museum"
     },
     {
      "flow": 16,
@@ -1693,7 +1723,9 @@
     },
     {
      "search": "First Operation Under Ether",
-     "at": 5
+     "at": 5,
+     "skip": true,
+     "skip_why": "skeleton"
     },
     {
      "search": "John Collins Warren",
@@ -1788,7 +1820,9 @@
    "shots": [
     {
      "search": "Wound infection",
-     "at": 1
+     "at": 1,
+     "skip": true,
+     "skip_why": "graphic wound photo"
     },
     {
      "flow": 18,
@@ -1828,7 +1862,9 @@
     },
     {
      "search": "Glasgow",
-     "at": 4
+     "at": 4,
+     "skip": true,
+     "skip_why": "modern city air photo"
     },
     {
      "search": "Joseph Lister",
@@ -1926,7 +1962,9 @@
    "shots": [
     {
      "search": "Anesthesia",
-     "at": 1
+     "at": 1,
+     "skip": true,
+     "skip_why": "wolf photo"
     },
     {
      "map": {
