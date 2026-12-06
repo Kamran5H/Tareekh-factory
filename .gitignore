@@ -6,6 +6,7 @@ drafts/
 Voice Samples/
 samples/
 factory/_work/
+factory/models/depth/
 factory/yt_chrome/
 factory/.ready*
 yt_debug/
@@ -29,3 +30,10 @@ Flow/**/*.webp
 Flow/**/*.mov
 Flow/**/*.webm
 Flow/**/*.mkv
+
+# old channel archive: media stays in Drive only
+_old */recordings/
+_old */images_*/
+_old */Ready to Upload */
+_old */Flow */**/*.jpg
+_old */Flow */**/*.png

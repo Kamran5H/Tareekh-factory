@@ -1,27 +1,34 @@
 """AI HELP: do the "Claude steps" with ANY AI chat (ChatGPT, Gemini, Claude.ai ...).
 
     python factory/ai_help.py script            -> copies a full request for a NEW SCRIPT to the clipboard
-    python factory/ai_help.py prompts 16        -> copies a request for the FACT CHECK + 20 FLOW PROMPTS of tk016
+    python factory/ai_help.py prompts 16        -> copies a request for the FACT CHECK + 20-24 FLOW PROMPTS of ev016
     python factory/ai_help.py save 16           -> reads the AI's answer from the clipboard and saves it in the right place
 
 The answer may contain: the episode JSON (new script), the upload file, PROMPTS.txt, and/or exact subtitle fixes.
 """
-import datetime, json, re, subprocess, sys, tempfile
+import datetime
+import json
+import re
+import subprocess
+import sys
+import tempfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 ROOT = HERE.parent
-import paths, flowprompts
+import channel
+import flowprompts
+import paths
 
 EPIS = ROOT / "episodes"
-MASTER = ROOT / "PROMPT - Tareekh Ki Kahani.txt"
+MASTER = next(ROOT.glob("PROMPT - *.txt"))
+EXAMPLES = ROOT / "examples"
 SPLIT = re.compile(r"[۔؟!?]")
 
 
 def ep_name(arg):
-    d = re.sub(r"\D", "", arg or "")
-    return "tk" + d.zfill(3) if d else ""
+    return channel.ep(arg)
 
 
 def n_sentences(ur):
@@ -45,9 +52,9 @@ def from_clipboard():
 
 def latest_example():
     """A short example episode (first 2 scenes, without recording fields) so the AI copies the exact JSON shape."""
-    d = json.loads((EPIS / "tk015.json").read_text(encoding="utf-8"))
+    d = json.loads((EXAMPLES / "example_episode.json").read_text(encoding="utf-8"))
     d = dict(d); d["scenes"] = []
-    for sc in json.loads((EPIS / "tk015.json").read_text(encoding="utf-8"))["scenes"][:2]:
+    for sc in json.loads((EXAMPLES / "example_episode.json").read_text(encoding="utf-8"))["scenes"][:2]:
         sc = {k: v for k, v in sc.items() if not k.startswith("spoken")}
         sc["shots"] = [s for s in sc.get("shots", []) if s.get("flow") is None and not s.get("skip")]
         d["scenes"].append(sc)
@@ -57,8 +64,8 @@ def latest_example():
 
 def req_script():
     topics = (ROOT / "TOPICS_DONE.txt").read_text(encoding="utf-8")
-    up = (EPIS / "tk015_upload.txt").read_text(encoding="utf-8")
-    return f"""You are the script writer of the Urdu YouTube documentary channel "Tareekh Ki Kahani".
+    up = (EXAMPLES / "example_upload.txt").read_text(encoding="utf-8")
+    return f"""You are the script writer of the Urdu YouTube explainer documentary channel "{channel.NAME}".
 Follow EVERY rule of the MASTER PROMPT below exactly. Write the NEXT video (the NEXT line of TOPICS_DONE),
 unless I name another topic here: ____________
 
@@ -74,10 +81,10 @@ VERY IMPORTANT for my computer, at the end give exactly these two blocks and not
 ===== TOPICS_DONE.txt =====
 {topics}
 
-===== EXAMPLE JSON (only the first 2 scenes of tk015, copy this shape) =====
+===== EXAMPLE JSON (only the first 2 scenes of an earlier video, copy this shape) =====
 {latest_example()}
 
-===== EXAMPLE UPLOAD FILE (tk015_upload.txt) =====
+===== EXAMPLE UPLOAD FILE =====
 {up}
 """
 
@@ -92,10 +99,10 @@ def req_prompts(ep):
         nxt = rows[k + 1] if k + 1 < len(rows) and rows[k + 1]["scene"] == x["scene"] else None
         length = f"{nxt['start'] - x['start']:.0f}s" if nxt else "last"
         shots = [s for s in d["scenes"][x["scene"] - 1].get("shots", []) if s.get("at") == x["sentence"] and s.get("flow") is None and not s.get("skip")]
-        kinds = ", ".join("map" if s.get("map") else "card" if s.get("card") else "photo:" + str(s.get("search") or "url") for s in shots) or "none"
+        kinds = ", ".join("map" if s.get("map") else "card" if s.get("card") else "photo:" + str(s.get("commons") or s.get("search") or "url") for s in shots) or "none"
         lines.append(f"{x['scene']}.{x['sentence']} | {length} | shots already: {kinds}\n   SAID: {x['said']}\n   SCRIPT: {x['script']}"
                      + (f"\n   ADDED BY HIM: {x['added']}" if x.get("added") else ""))
-    return f"""You help the Urdu YouTube documentary channel "Tareekh Ki Kahani" ({ep}: {d.get('title','')}).
+    return f"""You help the Urdu YouTube explainer documentary channel "{channel.NAME}" ({ep}: {d.get('title','')}).
 The narrator recorded the script and spoke freely. Below is EXACTLY what he said, sentence by sentence
 (scene.sentence | how long the sentence lasts | pictures already planned there).
 Follow the MASTER PROMPT rules (SAFETY, PICTURES AND VIDEO, VISUAL QUALITY, AFTER THE RECORDING, FLOW PROMPT FORMAT).
@@ -103,12 +110,13 @@ Follow the MASTER PROMPT rules (SAFETY, PICTURES AND VIDEO, VISUAL QUALITY, AFTE
 Give me, in this order:
 A) FACT CHECK: every wrong word, name, number, date or fact he said (scene.sentence, what he said, the correct
    wording, source) and which scenes he should record again.
-B) The 20 Google Flow prompts (15 IMAGE + 5 VIDEO) inside ONE ```text code block. Each header line MUST be exactly:
+B) 20 to 24 Google Flow prompts (8-10 VIDEO + 12-16 IMAGE) inside ONE ```text code block. Each header line MUST be exactly:
    === 07 | IMAGE | scene 5 | sentence 4 | when you say: <his first Urdu words of that sentence>
-   then one paragraph prompt. Spread them evenly over the whole video; the first 30-60 seconds must have the most
-   shocking, beautiful Flow shots; VIDEO only on sentences of 5-10 s, never two videos next to each other;
-   prefer sentences with "shots already: none". Start the block with these two lines:
-   Save each output in this folder as 01 ... 20 (pictures .jpg, videos .mp4). Aspect ratio 16:9.
+   then one paragraph prompt. Spread them evenly over the whole video; the hook sentence of scene 1 (sentence 1)
+   MUST be paired with the strongest, most shocking Flow VIDEO (so the first 30-45 seconds open with Flow first);
+   VIDEO only on sentences of 5-10 s, NEVER two videos next to each other;
+   prefer sentences with "shots already: none". Start the block with this line:
+   Save each output in this folder as 01 ... NN (pictures .jpg, videos .mp4). Aspect ratio 16:9.
 C) Corrected subtitles ONLY for sentences where he said something WRONG (the subtitles must show the correct
    fact) inside ONE ```json code block like:  {{"spoken": {{"2.6": ["correct Urdu sentence", "correct English sentence"]}}}}
 
@@ -163,7 +171,7 @@ def save(ep_arg):
     d = find_json(text, "scenes")
     if d:
         ep = ep_name(str(d.get("id", ""))) or ep_name(ep_arg)
-        if not ep: sys.exit("  The script JSON has no \"id\" - ask the AI to add \"id\": \"tk016\".")
+        if not ep: sys.exit(f"  The script JSON has no \"id\" - ask the AI to add \"id\": \"{channel.ep(1)}\".")
         d["id"] = ep; d.setdefault("format", 2)
         bad = [f"scene {i}: {n_sentences(sc.get('narration_ur'))} Urdu sentences but {len(sc.get('subtitle_en') or [])} English lines"
                for i, sc in enumerate(d.get("scenes", []), 1) if n_sentences(sc.get("narration_ur")) != len(sc.get("subtitle_en") or [])]

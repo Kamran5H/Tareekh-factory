@@ -1,15 +1,26 @@
-"""Tareekh Ki Kahani - video factory (RENDER).
+"""Video factory - video factory (RENDER).
 Makes every episode in episodes\\ that is not yet in "Ready to Upload".
 Per scene: picture (images\\tkNNN\\NN.jpg) + voice (recordings\\tkNNN\\NN.wav = your voice,
 otherwise AI Hindi voice) + on-screen text -> one MP4 per episode.
 """
-import asyncio, json, os, re, shutil, subprocess, sys, wave
+import asyncio
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import time
+import wave
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 EPIS = ROOT / "episodes"; IMGS = ROOT / "images"; RECS = ROOT / "recordings"
+import channel
 import paths
+
 READY = paths.READY; MUSIC = ROOT / "music"; WORK = paths.WORK
 W, H, FPS = 1920, 1080, 30
 VOICE_HI = os.environ.get("TK_VOICE", "hi-IN-MadhurNeural")  # male Hindi voice (reads narration_hi); female: hi-IN-SwaraNeural
@@ -98,7 +109,7 @@ def lower_third(scene, dst):
         y = H - bh - 50
         for ln in lines: d.text((70, y), ln, font=f, fill=(255, 255, 255, 255)); y += 66
     d2 = ImageDraw.Draw(img); f2 = font(30)
-    d2.text((W - 40 - d2.textlength("Tareekh Ki Kahani", font=f2), 30), "Tareekh Ki Kahani", font=f2, fill=(255, 255, 255, 170))
+    d2.text((W - 40 - d2.textlength(channel.NAME, font=f2), 30), channel.NAME, font=f2, fill=(255, 255, 255, 170))
     img.save(dst)
 
 
@@ -135,7 +146,7 @@ def subscribe_button(d, cx, cy, scale=1.0, label="SUBSCRIBE", left=None):
 
 def short_text(scene, dst, last=False):
     img = Image.new("RGBA", (SW, SH), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
-    f2 = font(40); name = "Tareekh Ki Kahani"
+    f2 = font(40); name = channel.NAME
     d.text(((SW - d.textlength(name, font=f2)) / 2, 150), name, font=f2, fill=(255, 255, 255, 200))
     f3 = font(40)                                               # bottom area, like the Chestha Shorts: button left, small line right
     sc_ = 1.25 if last else 1.0; cy = 1580
@@ -249,7 +260,8 @@ def _download(url, dest):
         err = r.stderr.strip()
     else:
         err = "curl not found"
-    import urllib.request, ssl
+    import ssl
+    import urllib.request
     try:
         ctx = ssl.create_default_context()
         data = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=90, context=ctx).read()
@@ -438,7 +450,7 @@ def add_music(joined, final):
 
 def build_short_v2(ep, sh, k, work, rec_dir, final):
     """Shorts of format-2 episodes: same voice clean-up, mood colour, music beds, ducking and drum/guitar accents as the long video."""
-    import v2, numpy as np
+    import v2
     work.mkdir(parents=True, exist_ok=True)
     clips, durs, voices, starts = [], [], [], []
     n = len(sh["scenes"]); t = 0.0
@@ -504,6 +516,7 @@ def render(ep_file):
     work = WORK / ep; out_dir.mkdir(parents=True, exist_ok=True)
     # the file name IS the video title, so YouTube fills the title box by itself
     final = out_dir / (safe_name(data["title"]) + ".mp4")
+    rep = None
     if old:
         print(f"  {ep}: long video already rendered - skipped")
     elif data.get("format") == 2:
@@ -526,6 +539,7 @@ def render(ep_file):
         print(f"  DONE: {final}  (voices: {voices}; missing pictures: {len(missing)})")
     up = EPIS / f"{ep}_upload.txt"
     if up.exists(): shutil.copy(up, out_dir / "upload.txt")
+    t_shorts = time.time(); made_shorts = 0
     for k, sh in enumerate(data.get("shorts", []), 1):   # vertical Shorts made from the same pictures
         sfinal = sh_dir / (safe_name(sh["title"]) + ".mp4")
         if sfinal.exists(): continue
@@ -539,12 +553,23 @@ def render(ep_file):
             joined, _, _ = build(ep, sh["scenes"], work / f"short{k}", f"{ep} SHORT {k}", vertical=True,
                                  rec_dir=RECS / ep / f"short{k}")
             add_music(joined, sfinal)
+        made_shorts += 1
         print(f"  DONE: {sfinal}")
     for k, sh in enumerate(data.get("shorts", []), 1):   # a cover picture for every Short
         cv = sh_dir / f"{ep}_short{k}_cover.jpg"
         if sh_dir.exists() and not cv.exists():
             try: short_cover(ep, data, sh, k, cv)
             except Exception as e: print(f"  (cover for Short {k} failed: {e})")
+    if rep and rep.get("report_info"):
+        if made_shorts:
+            rep["report_info"]["timings"]["Shorts"] = time.time() - t_shorts
+            rep["report_info"]["timings"]["Total (with Shorts)"] = (
+                rep["report_info"]["timings"].get("Total (long video)", 0.0) + rep["report_info"]["timings"]["Shorts"])
+            import qa_report
+            qa_report.write_check_report(out_dir / "CHECK - report.txt", rep["report_info"])
+        rpt = out_dir / "CHECK - report.txt"
+        if rpt.exists():
+            print("\n" + rpt.read_text(encoding="utf-8"))
     shutil.rmtree(work, ignore_errors=True)
 
 
@@ -588,7 +613,7 @@ def short_cover(ep, data, sh, k, out):
     f = v2.latin(66 if tur else 88)
     for ln in v2.wrap(d, en, f, TW - 140)[:4]:
         v2.draw_c(d, ln, f, TW / 2, y, (255, 214, 80, 255), False, stroke=6); y += 82 if tur else 108
-    v2.draw_c(d, "TAREEKH KI KAHANI", v2.latin(44), TW / 2, TH - 220, (255, 255, 255, 235), False, stroke=3)
+    v2.draw_c(d, channel.NAME.upper(), v2.latin(44), TW / 2, TH - 220, (255, 255, 255, 235), False, stroke=3)
     Image.alpha_composite(base, ov).convert("RGB").save(out, quality=94)
 
 
@@ -605,9 +630,9 @@ def missing_takes(e):
 
 
 def main():
-    eps = sorted(EPIS.glob("tk[0-9][0-9][0-9].json"))
+    eps = sorted(EPIS.glob(channel.GLOB + ".json"))
     only = [re.sub(r"\D", "", a).zfill(3) for a in sys.argv[1:] if re.search(r"\d", a)]
-    if only: eps = [e for e in eps if e.stem[2:] in only]; print("Rendering only:", ", ".join("tk" + o for o in only))
+    if only: eps = [e for e in eps if e.stem[len(channel.PREFIX):] in only]; print("Rendering only:", ", ".join(channel.PREFIX + o for o in only))
     if not eps: print("No episodes found in", EPIS); return
     if not only:   # plain RENDER.bat: only episodes you have recorded (a long-video or Short voice file); others wait, no robot voice
         def recorded(e):
