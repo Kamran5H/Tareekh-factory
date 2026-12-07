@@ -1,0 +1,12 @@
+# YOUR CHANNEL - change these lines any time (the next render uses them)
+name=Explanation Videos
+# Urdu name for the watermark (leave empty to show only the English name)
+name_ur=
+# hashtag added to Shorts descriptions
+hashtag=#ExplanationVideos
+# YouTube channel id (starts with UC...). Empty = the channel you sign in with.
+channel_id=
+# YouTube handle or link (shown to picture websites as contact)
+link=
+# letters in front of every video number: ev001, ev002 ...
+prefix=ev

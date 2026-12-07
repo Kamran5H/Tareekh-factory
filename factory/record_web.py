@@ -1,14 +1,20 @@
-"""Tareekh Ki Kahani - VOICE RECORDER in the browser.
+"""Video factory - VOICE RECORDER in the browser.
 RECORD.bat starts this and opens http://localhost:8765 . Read each scene (shown in Urdu script when the episode has narration_ur), click Record, click Stop.
 Takes are saved by themselves as recordings\\tkNNN\\01.wav ... (Shorts: recordings\\tkNNN\\short1\\01.wav ...).
 Scenes without a take use the AI voice in RENDER.bat."""
-import json, re, shutil, sys, time, webbrowser, threading
+import json
+import re
+import shutil
+import sys
+import threading
+import time
+import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import urlparse, parse_qs
+from urllib.parse import parse_qs, urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(Path(__file__).resolve().parent)); import paths
+sys.path.insert(0, str(Path(__file__).resolve().parent)); import paths; import channel
 EPIS, RECS, READY = ROOT / "episodes", ROOT / "recordings", paths.READY
 PORT = 8765
 
@@ -26,7 +32,7 @@ def rec_dir(ep, part):
 
 def checked(q):
     ep, part, n = q.get("ep", [""])[0], q.get("part", ["main"])[0], q.get("n", ["0"])[0]
-    if not re.fullmatch(r"tk\d{3}", ep) or not re.fullmatch(r"main|short[1-9]", part) or not re.fullmatch(r"\d{1,2}", n):
+    if not channel.is_ep(ep) or not re.fullmatch(r"main|short[1-9]", part) or not re.fullmatch(r"\d{1,2}", n):
         raise ValueError("bad request")
     return ep, part, int(n)
 
@@ -45,9 +51,9 @@ class H(BaseHTTPRequestHandler):
         u = urlparse(self.path); q = parse_qs(u.query)
         try:
             if u.path == "/":
-                return self.send(200, PAGE, "text/html; charset=utf-8")
+                return self.send(200, PAGE.replace("__CHANNEL__", channel.NAME), "text/html; charset=utf-8")
             if u.path == "/api/episodes":
-                eps = sorted(e.stem for e in EPIS.glob("tk[0-9][0-9][0-9].json"))
+                eps = sorted(e.stem for e in EPIS.glob(channel.GLOB + ".json"))
                 dflt = next((e for e in eps if not ((READY / e).exists() and list((READY / e).glob("*.mp4")))), eps[-1] if eps else "")
                 pf = EPIS.parent / "RECORD_FIRST.txt"                      # one line, e.g. tk010 = open this episode first (if not rendered yet)
                 if pf.exists():
@@ -56,7 +62,7 @@ class H(BaseHTTPRequestHandler):
                 return self.send(200, {"episodes": eps, "default": dflt})
             if u.path == "/api/episode":
                 ep = q.get("ep", [""])[0]
-                if not re.fullmatch(r"tk\d{3}", ep): raise ValueError("bad episode")
+                if not channel.is_ep(ep): raise ValueError("bad episode")
                 data = json.loads((EPIS / f"{ep}.json").read_text(encoding="utf-8"))
                 res = []
                 for p in parts(data):
@@ -93,7 +99,7 @@ class H(BaseHTTPRequestHandler):
                 return self.send(200, {"ok": True})
             if u.path == "/api/rerender":     # move the old finished video aside so RENDER.bat makes it again
                 ep = q.get("ep", [""])[0]
-                if not re.fullmatch(r"tk\d{3}", ep): raise ValueError("bad episode")
+                if not channel.is_ep(ep): raise ValueError("bad episode")
                 src = READY / ep
                 if not src.exists(): return self.send(200, {"ok": True, "moved": False})
                 dst = READY / "_old versions" / f"{ep}_{time.strftime('%Y%m%d_%H%M%S')}"
@@ -106,7 +112,7 @@ class H(BaseHTTPRequestHandler):
 
 PAGE = r"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tareekh Ki Kahani – Voice Recorder</title>
+<title>__CHANNEL__ – Voice Recorder</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600&display=swap">
 <style>
 :root{--bg:#14110d;--panel:#211b14;--line:#3b3124;--gold:#e8c15a;--text:#f3e6c8;--dim:#a8997a;--red:#d9482f;--green:#6fbf73}
@@ -139,7 +145,7 @@ section{padding:22px 30px;max-width:980px}
 #done{border-color:var(--gold);color:var(--gold)}
 @media(max-width:760px){main{grid-template-columns:1fr}nav{max-height:170px;border-right:0;border-bottom:1px solid var(--line)}#roman{font-size:22px}}
 </style></head><body>
-<header><h1>Tareekh Ki Kahani – Voice Recorder</h1>
+<header><h1>__CHANNEL__ – Voice Recorder</h1>
 <select id="ep" title="Episode"></select><select id="part" title="Long video or Short"></select>
 <span id="count" class="hint"></span><button id="done">Finished – make the video again</button></header>
 <main><nav id="list"></nav>

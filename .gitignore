@@ -37,3 +37,8 @@ _old */images_*/
 _old */Ready to Upload */
 _old */Flow */**/*.jpg
 _old */Flow */**/*.png
+
+# test / lint caches and replaced drafts
+.pytest_cache/
+.ruff_cache/
+episodes/_old drafts/

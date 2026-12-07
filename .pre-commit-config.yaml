@@ -1,0 +1,87 @@
+# Pre-commit hooks for Explanation Videos Factory
+# Install: pip install pre-commit && pre-commit install
+# Run manually: pre-commit run --all-files
+
+repos:
+  # Code formatting and linting
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.4.0
+    hooks:
+      - id: ruff
+        args: [--fix, --exit-non-zero-on-fix]
+      - id: ruff-format
+
+  # JSON validation for episode files
+  - repo: local
+    hooks:
+      - id: validate-episode-json
+        name: Validate Episode JSON Schema
+        entry: python -m factory.validate_episodes
+        language: system
+        types: [json]
+        files: ^episodes/ev\d+\.json$
+
+      - id: validate-channel-txt
+        name: Validate CHANNEL.txt format
+        entry: python -m factory.validate_channel
+        language: system
+        files: ^_factory/CHANNEL\.txt$
+
+  # Python syntax check
+  - repo: local
+    hooks:
+      - id: python-syntax
+        name: Python Syntax Check
+        entry: python -m py_compile
+        language: system
+        types: [python]
+        args: []
+
+  # Check for large files that shouldn't be committed
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.6.0
+    hooks:
+      - id: check-added-large-files
+        args: ['--maxkb=5000']  # 5MB limit
+      - id: check-case-conflict
+      - id: check-merge-conflict
+      - id: check-symlinks
+      - id: check-yaml
+      - id: debug-logger
+      - id: end-of-file-fixer
+      - id: mixed-line-ending
+        args: ['--fix=lf']
+      - id: trailing-whitespace
+        args: ['--markdown-linebreak-ext=md']
+
+  # Prevent committing secrets
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.18.0
+    hooks:
+      - id: gitleaks
+
+  # Type checking (optional, run manually)
+  - repo: local
+    hooks:
+      - id: pyright
+        name: Pyright Type Check
+        entry: pyright
+        language: system
+        types: [python]
+        pass_filenames: false
+        always_run: true
+        verbose: true
+        # Disabled by default - run manually with: pre-commit run pyright --all-files
+        stages: [manual]
+
+  # MyPy type checking (optional)
+  - repo: local
+    hooks:
+      - id: mypy
+        name: MyPy Type Check
+        entry: mypy
+        language: system
+        types: [python]
+        pass_filenames: false
+        always_run: true
+        stages: [manual]

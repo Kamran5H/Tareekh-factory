@@ -1,4 +1,4 @@
-"""Original background music + drum hits for Tareekh Ki Kahani, made by code (no copyright problems).
+"""Original background music + drum hits for the channel, made by code (no copyright problems).
 
 Makes these files in the music folder, only when they are missing:
   bed_calm.wav   slow, dark drone with a plucked string melody and soft frame drum  (story telling)

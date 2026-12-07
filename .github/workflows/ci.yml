@@ -1,0 +1,143 @@
+name: CI
+
+on:
+  push:
+    branches: [main, explanation-videos]
+  pull_request:
+    branches: [main, explanation-videos]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lint-and-test:
+    name: Lint & Unit Tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: |
+            pyproject.toml
+            requirements.txt
+
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq \
+            ffmpeg \
+            libharfbuzz-dev \
+            libfribidi-dev \
+            fonts-noto-cjk \
+            fonts-noto-arabic \
+            2>&1 | tail -20
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+          # Install faster-whisper with CPU support
+          pip install faster-whisper ctranslate2
+
+      - name: Download Noto Naskh Arabic font (for Urdu tests)
+        run: |
+          mkdir -p factory/fonts
+          wget -q -O factory/fonts/NotoNaskhArabic[wght].ttf \
+            "https://github.com/google/fonts/raw/main/ofl/notonaskharabic/NotoNaskhArabic%5Bwght%5D.ttf"
+
+      - name: Run Ruff linting
+        run: ruff check factory/ tests/
+
+      - name: Run Ruff format check
+        run: ruff format --check factory/ tests/
+
+      - name: Run Pyright type checking
+        run: pyright factory/ || true  # Non-blocking for now
+
+      - name: Run unit tests
+        run: |
+          pytest tests/ -v --tb=short -x
+        env:
+          TK_TRANSCRIBE: "0"  # Disable Whisper model download in CI
+          TK_NVENC: "0"
+
+      - name: Validate episode JSON schema
+        run: python -m factory.validate_episodes || true  # Non-blocking if no episodes yet
+
+      - name: Validate CHANNEL.txt
+        run: python -m factory.validate_channel || true
+
+  # Separate job for integration tests (slower, needs GPU)
+  integration-test:
+    name: Integration Tests (GPU)
+    runs-on: ubuntu-latest
+    if: false  # Disabled by default - enable when GPU runners available
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg nvidia-cuda-toolkit 2>&1 | tail -20
+
+      - name: Install Python dependencies
+        run: |
+          pip install -e ".[dev]"
+          pip install faster-whisper ctranslate2
+
+      - name: Run integration tests
+        run: pytest tests/ -m integration -v --tb=long
+        env:
+          TK_NVENC: "1"
+
+  # Pre-commit validation
+  pre-commit:
+    name: Pre-commit Hooks
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install pre-commit
+        run: pip install pre-commit
+
+      - name: Run pre-commit hooks
+        run: pre-commit run --all-files
+        env:
+          SKIP: "pyright,mypy"  # Skip slow type checks in CI
+
+  # Notify on failure (optional - requires Slack/webhook setup)
+  notify-failure:
+    name: Notify on Failure
+    needs: [lint-and-test, pre-commit]
+    if: failure()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print failure summary
+        run: |
+          echo "❌ CI failed! Check the workflow run for details."
+          echo "Failed jobs: ${{ needs.lint-and-test.result }}, ${{ needs.pre-commit.result }}"

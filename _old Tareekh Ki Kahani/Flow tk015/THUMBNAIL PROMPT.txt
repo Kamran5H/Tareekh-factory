@@ -1,0 +1,60 @@
+TAREEKH KI KAHANI - tk015 - THUMBNAIL PROMPT (Google Flow / Nano Banana, aspect ratio 16:9)
+
+=== MAIN PROMPT (copy everything below this line)
+
+A dramatic, dark, cinematic YouTube thumbnail, 16:9, 1280x720, ultra-detailed photorealistic, extremely high contrast, made to stop the scroll on a phone screen.
+
+THE IDEA: "From a stone knife to a robot" - 31,000 years of surgery in one image, split diagonally from bottom-left to top-right by a thin jagged line of glowing orange-gold light, like a crack of fire through time.
+
+LEFT SIDE (the past, 31,000 years ago): the inside of a pitch-black limestone cave in the Borneo rainforest during the Ice Age, lit only by one small campfire. In the foreground, filling the lower-left third, the weathered, strong, dark-skinned hands of a Stone Age healer hold up a razor-sharp knapped flint blade toward the viewer. The flint is translucent at its edge and glows hot orange from the firelight, with tiny sparks and embers floating around it. The healer's face is half hidden in deep shadow, only one intense eye and the cheekbone caught in firelight, ochre paint lines on the skin, a simple shell necklace. Faint red-ochre hand prints on the cave wall behind. Smoke curls in the light. Colours: deep black, burnt orange, amber, rust red.
+
+RIGHT SIDE (today): a modern operating theatre in near darkness, cold and clinical. A sleek white-and-steel robotic surgical arm with a thin precise instrument reaches in from the top right toward the centre, lit by a cool cyan-blue surgical lamp glow, tiny blue reflections on polished metal. Soft blurred monitor lights in the background. Colours: deep navy, steel grey, icy cyan, a little white.
+
+THE CENTRE: the tip of the glowing flint blade and the tip of the robotic instrument point at each other and almost touch exactly in the centre of the frame, separated by a small bright spark of light, like the famous almost-touching hands - the meeting point of 31,000 years. This spark is the brightest point of the whole image.
+
+TEXT (big, clean, perfectly spelled, English only):
+- Top-left, huge bold condensed sans-serif, white with a thin black outline and a soft orange glow: "31,000 YEARS AGO"
+- Bottom-right, even bigger, heavy bold letters, bright yellow-gold (#FFC800) with a thick black outline and drop shadow: "FIRST SURGERY"
+- Leave the top-right corner and a small strip on the bottom-right edge empty for the channel logo and the YouTube timer.
+Letters must be sharp, readable at small size, no extra words, no misspellings.
+
+STYLE: cinematic movie-poster lighting, strong chiaroscuro, rim light on the hands and the robot arm, shallow depth of field, crisp detail on the flint and metal, rich film grain, subtle vignette, slight teal-and-orange colour grade, dark mysterious mood but full of wonder and curiosity. The two sides must clearly contrast: warm fire versus cold blue.
+
+AVOID: no blood, no wounds, no injured body, no gore, no children, no skulls, no cartoon style, no flags, no logos, no watermark, no extra text, no Hindi or Urdu letters, no blurry face, no extra fingers, no deformed hands.
+
+
+=== VERSION 2 (if you want a face for more clicks - same rules)
+Same split image, but in the centre a close-up of an amazed young Pakistani man's face in profile, about 30, short beard, looking at the glowing flint blade with wide eyes - his face lit orange on the left side and blue on the right side. Text: "31,000 YEARS AGO" top-left and "FIRST SURGERY?" bottom-right in yellow-gold. No blood, no wounds.
+
+
+=== VERSION 3 (no text - background only)
+Use the MAIN PROMPT but replace the TEXT part with: "No text and no letters anywhere; keep the top-left and bottom-right areas darker and empty for text added later."
+
+
+TIPS
+- Make 4 versions in Flow and pick the one whose letters are spelled correctly and look sharp on a small phone screen.
+- Nano Banana usually writes English well but writes Urdu badly, so put Urdu text on later if you want it, or use Version 3.
+- Save the chosen picture in this folder as  THUMBNAIL.jpg
+
+
+=== VERSION 4 - JUNGLE SURGERY THEN vs OPERATING THEATRE NOW (asked 5 Dec 2026)
+(the full prompt is the same as the one Claude gave in the chat - copy it from there or from below)
+
+A powerful, dark, cinematic YouTube thumbnail, 16:9, 1280x720, ultra-detailed photorealistic, very high contrast, designed to grab attention on a small phone screen. ONE image split vertically down the middle into TWO eras of surgery, joined by a glowing jagged seam of orange-gold fire light.
+
+LEFT HALF - THE FIRST SURGERY, 31,000 YEARS AGO, IN THE JUNGLE: a deep, misty tropical rainforest in Borneo during the Ice Age, giant trees, hanging vines and ferns, at the mouth of a dark limestone cave, at night. A Stone Age healer, a strong dark-skinned man with long matted hair, ochre paint lines on his face and a shell necklace, wearing bark-cloth, kneels beside an adult patient who lies calmly on a bed of big green leaves, covered to the chest with a leaf blanket. The healer holds up a razor-sharp knapped flint blade that glows orange in the light of a crackling campfire. Around them: bundles of medicinal leaves, plant-fibre bandages, a bowl of crushed herbs. Two tribe members watch from the shadows, faces lit by fire. Smoke, floating embers, fireflies. Colours: black, deep jungle green, burnt orange, amber.
+
+RIGHT HALF - SURGERY TODAY, IN A MODERN OPERATING THEATRE: a bright high-tech operating room seen in dramatic cool light. A focused surgical team in blue scrubs, caps, masks and gloves stands around an operating table under big round surgical lamps; a sleek white robotic surgical system with several thin arms works over the patient, who is fully covered by blue surgical drapes. Glowing heart-rate monitors and screens in the background, polished steel instruments on a tray. Colours: icy cyan, teal, steel grey, clean white.
+
+THE MAGIC LINK: in the centre, the glowing flint blade from the left and the thin tip of the robot arm from the right point at each other across the seam and almost touch, with a small bright spark of light between them - 31,000 years meeting in one moment. This spark is the brightest point of the picture.
+
+TEXT (huge, sharp, perfectly spelled):
+- Top-left over the jungle side, bold condensed white letters with a black outline and orange glow: "31,000 YEARS AGO"
+- Top-right over the operating theatre side, bold condensed white letters with a black outline and cyan glow: "TODAY"
+- Bottom centre, the biggest text, heavy bold yellow-gold (#FFC800) letters with a thick black outline and drop shadow: "FIRST SURGERY"
+- Just above "FIRST SURGERY", in elegant gold Urdu Nastaliq calligraphy: "پہلی سرجری"
+Keep the bottom-right corner clear for the YouTube timer.
+
+STYLE: movie-poster lighting, strong chiaroscuro, rim light on the faces and the robot arm, warm fire left versus cold blue right (teal-and-orange grade), shallow depth of field, crisp detail, light film grain, dark vignette. Mood: mysterious, epic, full of wonder.
+
+AVOID: no blood, no open wounds, no visible cuts, no gore, no children, no skulls, no cartoon look, no flags, no logos, no watermark, no extra words, no spelling mistakes, no extra fingers, no deformed hands or faces.

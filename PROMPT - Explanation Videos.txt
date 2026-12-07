@@ -147,6 +147,27 @@ K. FACTORY JSON (episodes\evNNN.json, format 2 - copy the structure of examples\
    Flow shots ({"flow": N}) are added in step 4C. After recording, step 4B adds "spoken_ur" and "spoken_en".
 L. Update TOPICS_DONE.txt (number, topic, title, date, NEXT line) and VIDEO_STATUS.txt (SCRIPT SAVED).
 
+QUALITY GATE (a script that breaks one of these is rejected - learned from the first ev001 draft, Dec 2026)
+- LENGTH: 14-18 scenes, 6-12 sentences each, 2,200-2,800 Urdu words in total. Two sentences per scene = 3 minutes = rejected.
+- URDU LETTERS: write ی ک ہ, never the Arabic ي ك ة ى. Plain Urdu words people say at home (سیارہ, تہذیب - never
+  invented words). No Hindi, Arabic or French words mixed in. Names in Urdu script, not in English letters.
+- NUMBERS AND YEARS AS WORDS in narration_ur ("انیس سو ستتر"). narration_say = narration_ur word for word, plus a
+  {sound} in Urdu letters after hard names only ("اومواموا {او-مو-آ-مو-آ}"); never a number in braces, never a guess
+  like 2017 {تیس ہزار سترہ}. Every scene's narration is its own: never copy a scene into another.
+- SENTENCES: every sentence ends with ۔ or ؟ (or ! at its very end); nothing after the mark (no closing quote).
+  subtitle_en has exactly one line per Urdu sentence, same order, same meaning.
+- PICTURES: an exact "commons" file only if you have checked that it exists (landscape, >= 1000 px); otherwise use
+  {"search": "..."}. NEVER invent a Commons file name. No real photo or map on scene 1 sentence 1. No Flow shots
+  before the recording (only "cold_open"). "at" never larger than the number of sentences in that scene.
+- SHORTS: "image": "05b" = scene 5, the 2nd shot in its "shots" list - it must be a commons/search picture.
+- UPLOAD FILE: exactly the headings of examples\example_upload.txt (4 DETAILS reads them): "TITLE (best, already used as
+  the file name)", "OTHER TITLE OPTIONS", "THUMBNAIL", "DESCRIPTION", "CHAPTERS", "SOURCES", "TAGS (15)",
+  "PINNED COMMENT", "SUBTITLES TO UPLOAD", "FACT-CHECK TABLE". Title = English – Hindi – Urdu, max 100 characters.
+- FACTS: say "as of <month year>" for anything recent; give both sides of every claim (e.g. UFO reports AND the official
+  "no evidence" findings); a hypothesis is called a hypothesis; fiction (novels, films) is called fiction.
+- CHECK: run  python factory/validate_episodes.py <number> --online  and fix until it says 0 errors, before telling
+  Kamran to record. (AI HELP > SAVE runs the same check by itself.)
+
 RULES FOR THE SERIES
 - One topic per video, never repeated (TOPICS_DONE.txt). "Part 2" only after Part 1.
 - Original writing only (YouTube's rules on mass-produced content).

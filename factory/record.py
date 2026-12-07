@@ -1,8 +1,14 @@
-"""Tareekh Ki Kahani - RECORD your own voice, line by line.
+"""Video factory - RECORD your own voice, line by line.
 Saves recordings\\tkNNN\\01.wav, 02.wav ... Lines you skip use the AI voice in RENDER.bat."""
-import json, sys, queue, threading
+import json
+import queue
+import sys
+import threading
 from pathlib import Path
-import sounddevice as sd, soundfile as sf
+
+sys.path.insert(0, str(Path(__file__).resolve().parent)); import channel
+import sounddevice as sd
+import soundfile as sf
 
 ROOT = Path(__file__).resolve().parent.parent
 EPIS, RECS, RATE = ROOT / "episodes", ROOT / "recordings", 48000
@@ -20,7 +26,7 @@ def record_until_enter(path):
 
 
 def main():
-    eps = sorted(EPIS.glob("tk[0-9][0-9][0-9].json"))
+    eps = sorted(EPIS.glob(channel.GLOB + ".json"))
     if not eps: print("No episodes."); return
     print("Episodes:", ", ".join(e.stem for e in eps))
     ep = input(f"Which episode? [Enter = {eps[-1].stem}]: ").strip() or eps[-1].stem

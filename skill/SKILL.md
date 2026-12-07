@@ -30,8 +30,12 @@ Claude cannot press Run in Colab: the user runs the boxes; Claude reads the resu
 1. Read `TOPICS_DONE.txt` (NEXT line = number). Topic must be new (history, surgery, heroes, soldiers, doctors,
    jungles, places, books, wonders of the universe ...).
 2. Research on the web first (sources for every fact). Write parts A-L of the master prompt.
-3. Save `episodes\evNNN.json` (format 2, structure of `examples\example_episode.json`) and `episodes\evNNN_upload.txt`.
-   Check the JSON parses and every scene has len(subtitle_en) == number of Urdu sentences (split on ۔ ؟ ! ?).
+3. Save `episodes\evNNN.json` (format 2, structure of `examples\example_episode.json`) and `episodes\evNNN_upload.txt`
+   (exact headings of `examples\example_upload.txt` - 4 DETAILS reads them). Follow the master prompt's QUALITY GATE.
+   Then run `python factory/validate_episodes.py NNN --online` and fix until 0 errors (it catches sentence-count
+   mismatches, Arabic letters, digits, wrong sound guides, copied scenes, invented Commons files, broken Shorts
+   pictures, a photo on the hook sentence, too-short scripts and an unreadable upload file). Facts it cannot check:
+   re-read every number, name and date against the sources yourself.
 4. Update `TOPICS_DONE.txt` and `VIDEO_STATUS.txt`. Commit (git-dir above; no push unless asked).
 5. Tell him: record with `1 RECORD - laptop.bat` (or phone), then Colab box 1 START + box 2 TRANSCRIBE.
 
@@ -49,7 +53,10 @@ Claude cannot press Run in Colab: the user runs the boxes; Claude reads the resu
    "when you say: <his first Urdu words>", spread evenly, Scene 1 sentence 1 MUST get the strongest Flow VIDEO
    (optionally add `"cold_open": {"flow": 1, "secs": 4}` at episode root), videos never adjacent, videos on sentences
    of 5-10 s, prefer sentences with no shot yet. Details true to the sources. No gore, no injured children.
-5. Add `{"flow": N, "at": S}` after the existing shots with at <= S (except Scene 1 sentence 1: Flow goes FIRST). Keep maps, cards, real proof pictures.
+5. Place the Flow shots with `flowprompts.add_flow_shots` (AI HELP SAVE and RENDER do it): it first freezes every
+   existing picture name (`"img": "05b"`) and names Flow shots `05f07`, so Shorts' "image" and downloaded pictures
+   never shift. Adding by hand: give the new shot `"img": "<scene>f<NN>"` and never re-order old shots.
+   Then `python factory/flow_validator.py NNN` must say VALID.
 6. Run `python factory/pics_only.py evNNN` and inspect `images\evNNN\PICTURES_CHECK.jpg` (and `SHOTLIST_evNNN.txt`)
    before telling Kamran to render. Fix/replace any bad `"commons"` or `"search"` shot or add `"skip": true`. Commit.
 7. Tell him: make the outputs in Google Flow, save as `01.jpg ... NN.mp4` in that folder, then Colab box 3 RENDER.
@@ -94,3 +101,8 @@ Claude cannot press Run in Colab: the user runs the boxes; Claude reads the resu
 - KeZee Fun Studio (2D animation) is stopped; only ideas were reused (Drive as shared store, Colab for heavy work).
   Its private files (channel IDs, publishing) never go into this repo. Blender 2.5D parallax = possible later phase.
 - Never touch finished episodes; change only what is needed; test before saying it works.
+- Kilo Code (Nemotron 3 Ultra) has its own agent "explanation-videos" (`~/.config/kilo/agents/explanation-videos.md`)
+  with these same rules. Its first try (Dec 2026) invented bat flags and modules that nothing used; those are kept in
+  `old tools\kilo first try (not used)\`. Tests: `python -m pytest -q tests` (must stay green).
+- On this laptop commons.wikimedia.org's API is often blocked; en.wikipedia.org's API (which serves Commons file info)
+  and upload.wikimedia.org work - the checker uses them.

@@ -1,4 +1,4 @@
-"""Fuller, 'documentary' music for Tareekh Ki Kahani, made by code (original, no copyright problems).
+"""Fuller, 'documentary' music for the channel, made by code (original, no copyright problems).
 
 Why this exists: the first music (music_synth.py) lived mostly in the deep bass (40-110 Hz), which laptop and phone
 speakers cannot play - so it sounded dull and the drums seemed missing. This set puts the guitar, the pad and the
@@ -276,7 +276,7 @@ def _write(path, arr):
 
 
 def variant_for(ep):
-    """tk001 -> 1, tk002 -> 2, tk003 -> 3, tk004 -> 1 ... (three sounds in rotation)."""
+    """video 1 -> 1, 2 -> 2, 3 -> 3, 4 -> 1 ... (three sounds in rotation)."""
     digits = "".join(c for c in str(ep) if c.isdigit())
     return (int(digits) - 1) % 3 + 1 if digits else 1
 

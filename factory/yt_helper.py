@@ -1,11 +1,12 @@
-"""Tareekh Ki Kahani - YOUTUBE HELPER.
+"""Video factory - YOUTUBE HELPER.
 YOUTUBE_HELPER.bat starts this. While this window is open, Claude can hand the finished files in
 "Ready to Upload" (video, Shorts, thumbnail, subtitles) to YouTube Studio in the Claude browser.
 It only READS files inside "Ready to Upload", only on this laptop (127.0.0.1). Close the window when done."""
-import json, mimetypes
+import json
+import mimetypes
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import urlparse, parse_qs
+from urllib.parse import parse_qs, urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 import sys; sys.path.insert(0, str(Path(__file__).resolve().parent)); import paths

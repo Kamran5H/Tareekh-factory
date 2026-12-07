@@ -12,8 +12,13 @@ For every scene recorded in your own voice:
 The result is saved next to your recordings (recordings\\tkNNN\\_text\\NN.json), so a second render is quick.
 Settings:  TK_TRANSCRIBE=0 (off, old way)   TK_WHISPER=large-v3-turbo (default) / medium / small
 """
-import difflib, json, os, re, zlib
+import difflib
+import json
+import os
+import re
+import zlib
 from pathlib import Path
+
 import numpy as np
 
 MODEL_NAME = os.environ.get("TK_WHISPER", "large-v3-turbo")
@@ -57,7 +62,7 @@ def norm(w):
 
 
 def split_sentences(text):
-    return [s.strip() for s in re.findall(r"[^۔؟!?]+[۔؟!?]?", text or "") if s.strip(" ۔")]
+    return [s.strip() for s in re.findall(r"[^۔؟!?]+[۔؟!?]?", text or "") if s.strip()]
 
 
 def _to16k(a48):
@@ -211,7 +216,7 @@ def cues(d, sc, total):
     sp_en = sc.get("spoken_en") or []                              # exact English of what was really said, per sentence
     rec_size = (str(d.get("stamp", "")).split("|") + ["", ""])[1]  # size of the .wav: changes when the scene is recorded again
     if sc.get("spoken_for") and str(sc["spoken_for"]) != rec_size:  # written for an older recording of this scene: ignore
-        print(f"    (scene recorded again: Claude's exact subtitles are old - using the automatic ones. Tell Claude: transcribed)")
+        print("    (scene recorded again: Claude's exact subtitles are old - using the automatic ones. Tell Claude: transcribed)")
         sp_ur, sp_en = [], []
     ur_cues, en_cues = [], []
     for j in range(n):

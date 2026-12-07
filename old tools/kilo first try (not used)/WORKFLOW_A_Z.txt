@@ -1,0 +1,72 @@
+# Explanation Videos — A to Z Workflow (Briefest)
+
+## Prerequisites (once)
+- Python 3.12+ with "Add to PATH" ✓
+- Google Drive synced to `G:\My Drive\Explanation Videos\`
+- Colab access (for GPU transcribe/render)
+
+---
+
+## 1. SCRIPT → `NEXT VIDEO` or `VIDEO ON: <topic>`
+Claude researches, writes episode JSON + upload file in `episodes\evNNN.json`
+
+## 2. RECORD
+| Device | Command |
+|--------|---------|
+| Laptop | `1 RECORD - laptop.bat` (browser, line-by-line) |
+| Phone  | `1 RECORD - phone.bat` → 1 = script for phone, 2 = import |
+
+## 3. TRANSCRIBE (Colab)
+Open `2 and 3 - COLAB transcribe and render.ipynb`
+- ▶ **1. START** (wait for READY)
+- ▶ **2. TRANSCRIBE** (type video number, e.g. `1`)
+Outputs: `Flow pictures and videos\evNNN\transcript.json` + `TRANSCRIPT.txt`
+
+## 4. CHECK + FLOW PROMPTS → `transcribed evNNN`
+Claude reads transcript, fact-checks, writes exact Urdu/English subtitles + 20-24 Flow prompts
+Outputs: `Flow pictures and videos\evNNN\PROMPTS.txt` + updated episode JSON
+
+## 5. FLOW (manual)
+Paste each prompt into **Google Flow** (16:9)
+Save outputs as `01.jpg`…`NN.mp4` in `Flow pictures and videos\evNNN\`
+
+## 6. RENDER (Colab)
+▶ **1. START** (if page closed) → ▶ **3. RENDER** (type number)
+Tick **MAKE_AGAIN** to re-render after changes
+Outputs: `Ready to Upload\evNNN\` (video, 3 Shorts, thumbnail, SRT, chapters)
+
+## 7. UPLOAD
+Upload files in YouTube Studio manually, then:
+`4 DETAILS - after uploading.bat` (fills title, desc, tags, thumbnail, subtitles, schedule)
+
+---
+
+## Quick Commands
+| Task | Command |
+|------|---------|
+| New script | `NEXT VIDEO` or `VIDEO ON: <topic>` |
+| Fact check + Flow prompts | `transcribed evNNN` |
+| Picture QA only | `python factory/pics_only.py evNNN` |
+| Validate episode JSON | `python -m factory.validate_episodes` |
+| Validate Flow prompts | `python -m factory.flow_validator evNNN` |
+| Transcription quality | `python -m factory.transcribe_quality evNNN` |
+| Image validation | `python -m factory.image_validator evNNN` |
+| Check Colab GPU | `nvidia-smi` in Colab box 1 |
+
+---
+
+## Key Files
+- `episodes\evNNN.json` — master episode data
+- `Flow pictures and videos\evNNN\PROMPTS.txt` — 20-24 Flow prompts
+- `Ready to Upload\evNNN\CHECK - preview.jpg` — visual QA (1 frame/10s)
+- `Ready to Upload\evNNN\CHECK - report.txt` — full QA report
+- `_factory\CHANNEL.txt` — channel name, prefix, hashtag
+- `_factory\TOPICS_DONE.txt` — topic queue & history
+
+---
+
+## Safety Rules
+- Balochistan: neutral landscapes only (no BLA flags)
+- Flow: no blood, wounds, children, flags, living politicians
+- Islamic history: no faces of Prophet ﷺ, family, companions
+- Sources: every fact verified, Wikimedia Commons/NASA only

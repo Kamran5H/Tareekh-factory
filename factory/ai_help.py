@@ -230,10 +230,17 @@ def save(ep_arg):
     if not done:
         sys.exit("  Nothing found in the copied answer. Copy the WHOLE answer (the AI's copy button) and try again.")
     print("\n  DONE:"); [print("   - " + x) for x in done]
+    if ep and (EPIS / f"{ep}.json").exists():                 # check the result at once (a weak AI makes many mistakes)
+        import validate_episodes
+        errors, warns = validate_episodes.validate_episode(EPIS / f"{ep}.json", online=True)
+        print(f"\n  CHECK of {ep}: {len(errors)} error(s), {len(warns)} warning(s)")
+        for e in errors: print("    ERROR  ", e)
+        for w in warns[:15]: print("    warning", w)
+        if errors: print("\n  Paste these ERROR lines back to the AI and ask it to fix them, then COPY + SAVE again.")
 
 
 def main():
-    a = sys.argv[1:] or [""]
+    a = [x for x in sys.argv[1:] if not x.startswith("--")] or [""]
     mode = a[0].lower(); num = a[1] if len(a) > 1 else ""
     if mode == "script":
         to_clipboard(req_script()); print("  COPIED. Open ChatGPT / Gemini / Claude, press Ctrl+V and send.")

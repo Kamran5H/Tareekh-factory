@@ -1,0 +1,1490 @@
+{
+ "id": "ev001",
+ "format": 2,
+ "title": "Are We Alone? The Truth About Aliens – क्या हम अकेले हैं? – کیا ہم اکیلے ہیں؟",
+ "thumb_text": "ARE WE ALONE?",
+ "thumb_ur": "کیا ہم اکیلے ہیں؟",
+ "thumb_sub": "واؤ سگنل · روزویل · مریخ · جیمز ویب",
+ "cold_open": {
+  "flow": 1,
+  "secs": 4
+ },
+ "scenes": [
+  {
+   "text_on_screen": "The 72-second signal",
+   "narration_ur": "پندرہ اگست، انیس سو ستتر کی رات۔ امریکہ کی ریاست اوہائیو میں ایک بہت بڑی ریڈیو دوربین خاموشی سے آسمان کو سن رہی تھی۔ اچانک ستاروں کی طرف سے ایک سگنل آیا، جو بہتر سیکنڈ تک چلا۔ یہ آسمان کے عام شور سے تقریباً تیس گنا تیز تھا۔ کچھ دن بعد ایک سائنسدان نے کمپیوٹر کا پرنٹ دیکھا، حیرت سے اس کے گرد دائرہ لگایا اور لکھا: واؤ! پھر دوربین بار بار آسمان کی اسی جگہ کی طرف مڑی۔ سگنل دوبارہ کبھی نہیں آیا۔ تو کیا کوئی ہمیں پکار رہا تھا؟ کیا ہم اس کائنات میں اکیلے ہیں؟ آج ہم دیکھیں گے کہ ایلینز کے بارے میں کیا ثابت ہے، کیا صرف کہانی ہے، اور سائنسدان انہیں اس وقت کہاں ڈھونڈ رہے ہیں۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The night of 15 August 1977.",
+    "In the American state of Ohio, a huge radio telescope was quietly listening to the sky.",
+    "Suddenly a signal came from among the stars, and it lasted seventy-two seconds.",
+    "It was about thirty times stronger than the normal noise of the sky.",
+    "A few days later a scientist looked at the computer printout, circled it in amazement and wrote: Wow!",
+    "Then the telescope turned to the same spot in the sky again and again.",
+    "The signal never came back.",
+    "So was someone calling us?",
+    "Are we alone in this universe?",
+    "Today we will see what is proven about aliens, what is only a story, and where scientists are searching for them right now."
+   ],
+   "shots": [
+    {
+     "card": {
+      "ur": "بہتر سیکنڈ",
+      "en": "72 seconds"
+     },
+     "at": 3
+    },
+    {
+     "commons": "File:Wow signal.jpg",
+     "at": 5,
+     "secs": 3
+    },
+    {
+     "card": {
+      "ur": "کیا ہم اکیلے ہیں؟",
+      "en": "Are we alone?"
+     },
+     "at": 9
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "The Wow! signal",
+    "ur": "واؤ سگنل"
+   },
+   "feel": "دھیمی، پراسرار آواز۔ 'سگنل دوبارہ کبھی نہیں آیا' پر رک کر۔ آخری سوال صاف اور سیدھا۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "رات"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "بہتر"
+    },
+    {
+     "m": [
+      "slow",
+      "soft"
+     ],
+     "w": "کبھی"
+    }
+   ],
+   "narration_say": "پندرہ اگست، انیس سو ستتر کی رات۔ امریکہ کی ریاست اوہائیو {او-ہا-ئیو} میں ایک بہت بڑی ریڈیو دوربین خاموشی سے آسمان کو سن رہی تھی۔ اچانک ستاروں کی طرف سے ایک سگنل آیا، جو بہتر سیکنڈ تک چلا۔ یہ آسمان کے عام شور سے تقریباً تیس گنا تیز تھا۔ کچھ دن بعد ایک سائنسدان نے کمپیوٹر کا پرنٹ دیکھا، حیرت سے اس کے گرد دائرہ لگایا اور لکھا: واؤ! پھر دوربین بار بار آسمان کی اسی جگہ کی طرف مڑی۔ سگنل دوبارہ کبھی نہیں آیا۔ تو کیا کوئی ہمیں پکار رہا تھا؟ کیا ہم اس کائنات میں اکیلے ہیں؟ آج ہم دیکھیں گے کہ ایلینز {اے-لی-ینز} کے بارے میں کیا ثابت ہے، کیا صرف کہانی ہے، اور سائنسدان انہیں اس وقت کہاں ڈھونڈ رہے ہیں۔",
+   "sfx": "hit"
+  },
+  {
+   "text_on_screen": "How big is the universe?",
+   "narration_ur": "اس سوال کو سمجھنے کے لیے پہلے یہ دیکھیں کہ کائنات کتنی بڑی ہے۔ انیس سو پچانوے میں ہبل خلائی دوربین کو آسمان کے ایک ایسے ٹکڑے کی طرف موڑا گیا جو بالکل خالی لگتا تھا۔ یہ ٹکڑا اتنا چھوٹا تھا جیسے سو میٹر دور رکھی ٹینس کی ایک گیند۔ دس دن تک دوربین اسی ٹکڑے کو دیکھتی رہی۔ جب تصویر بنی تو اس خالی جگہ میں تقریباً تین ہزار کہکشائیں نظر آئیں۔ اور ہر کہکشاں میں اربوں ستارے ہوتے ہیں۔ ہماری اپنی کہکشاں، ملکی وے، میں ہی ایک سو سے چار سو ارب تک ستارے ہیں۔ اور آج ہم جانتے ہیں کہ زیادہ تر ستاروں کے گرد سیارے گھومتے ہیں۔ تو اتنی بڑی کائنات میں زندگی صرف ایک زمین پر؟ یہی سوال انیس سو پچاس میں ایک مشہور سائنسدان نے دوپہر کے کھانے پر پوچھا تھا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "To understand this question, first look at how big the universe is.",
+    "In 1995 the Hubble Space Telescope was pointed at a patch of sky that looked completely empty.",
+    "The patch was as small as a tennis ball seen from a hundred metres away.",
+    "For ten days the telescope kept looking at that one patch.",
+    "When the picture was made, that empty spot showed about three thousand galaxies.",
+    "And every galaxy holds billions of stars.",
+    "Our own galaxy, the Milky Way, alone has between one hundred and four hundred billion stars.",
+    "And today we know that most stars have planets going around them.",
+    "So in a universe this big, is there life on only one Earth?",
+    "A famous scientist asked exactly this question over lunch in 1950."
+   ],
+   "shots": [
+    {
+     "commons": "File:Hubble Space Telescope.jpg",
+     "at": 2,
+     "secs": 2
+    },
+    {
+     "search": "Hubble Deep Field 1995",
+     "at": 5
+    },
+    {
+     "commons": "File:Milky Way Arch.jpg",
+     "at": 7
+    },
+    {
+     "card": {
+      "ur": "ایک سو سے چار سو ارب ستارے",
+      "en": "100-400 billion stars"
+     },
+     "at": 7
+    },
+    {
+     "card": {
+      "ur": "صرف ایک زمین؟",
+      "en": "Only one Earth?"
+     },
+     "at": 9
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "A huge universe",
+    "ur": "بہت بڑی کائنات"
+   },
+   "feel": "حیرت اور وسعت۔ 'تین ہزار کہکشائیں' پر زور۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تین"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "زمین"
+    }
+   ],
+   "narration_say": "اس سوال کو سمجھنے کے لیے پہلے یہ دیکھیں کہ کائنات کتنی بڑی ہے۔ انیس سو پچانوے میں ہبل {ہب-بل} خلائی دوربین کو آسمان کے ایک ایسے ٹکڑے کی طرف موڑا گیا جو بالکل خالی لگتا تھا۔ یہ ٹکڑا اتنا چھوٹا تھا جیسے سو میٹر دور رکھی ٹینس کی ایک گیند۔ دس دن تک دوربین اسی ٹکڑے کو دیکھتی رہی۔ جب تصویر بنی تو اس خالی جگہ میں تقریباً تین ہزار کہکشائیں نظر آئیں۔ اور ہر کہکشاں میں اربوں ستارے ہوتے ہیں۔ ہماری اپنی کہکشاں، ملکی وے {مِل-کی وے}، میں ہی ایک سو سے چار سو ارب تک ستارے ہیں۔ اور آج ہم جانتے ہیں کہ زیادہ تر ستاروں کے گرد سیارے گھومتے ہیں۔ تو اتنی بڑی کائنات میں زندگی صرف ایک زمین پر؟ یہی سوال انیس سو پچاس میں ایک مشہور سائنسدان نے دوپہر کے کھانے پر پوچھا تھا۔"
+  },
+  {
+   "text_on_screen": "Where is everybody?",
+   "narration_ur": "یہ سائنسدان تھے نوبیل انعام یافتہ اینریکو فرمی، جنہوں نے دنیا کا پہلا ایٹمی ری ایکٹر بنایا تھا۔ انیس سو پچاس کی گرمیوں میں، امریکہ کی لاس الاموس لیبارٹری میں، وہ ساتھیوں کے ساتھ کھانا کھا رہے تھے۔ باتیں اخباروں میں چھپنے والی اڑن طشتریوں کی ہو رہی تھیں۔ روایت ہے کہ فرمی نے اچانک پوچھا: لیکن سب ہیں کہاں؟ ان کی سوچ سیدھی تھی۔ ہماری کہکشاں تقریباً تیرہ ارب سال پرانی ہے۔ اگر کوئی ایک تہذیب بھی خلا میں سفر سیکھ لیتی، تو چند کروڑ سال میں پوری کہکشاں میں پھیل سکتی تھی۔ تو پھر ان کے جہاز، ان کے سگنل، ان کے نشان کہاں ہیں؟ یہی الجھن آج فرمی پیراڈوکس کہلاتی ہے: ایلینز کو ہونا چاہیے، مگر نظر کوئی نہیں آتا۔ اس پہیلی کا سائنسی جواب ڈھونڈنے کی پہلی کوشش ایک نوجوان ریڈیو سائنسدان نے کی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "That scientist was the Nobel Prize winner Enrico Fermi, who built the world's first nuclear reactor.",
+    "In the summer of 1950, at the Los Alamos laboratory in America, he was having lunch with colleagues.",
+    "They were talking about the flying saucers in the newspapers.",
+    "The story goes that Fermi suddenly asked: but where is everybody?",
+    "His thinking was simple.",
+    "Our galaxy is about thirteen billion years old.",
+    "If even one civilisation learned space travel, it could spread across the whole galaxy in a few tens of millions of years.",
+    "So where are their ships, their signals, their traces?",
+    "This puzzle is now called the Fermi paradox: aliens should exist, yet we see no one.",
+    "The first scientific attempt to answer this riddle was made by a young radio scientist."
+   ],
+   "shots": [
+    {
+     "commons": "File:Enrico Fermi 1943-49.jpg",
+     "at": 1,
+     "secs": 2
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Los Alamos",
+        35.88,
+        -106.3,
+        "United States"
+       ]
+      ],
+      "title": "Los Alamos, 1950"
+     },
+     "at": 2
+    },
+    {
+     "card": {
+      "ur": "لیکن سب ہیں کہاں؟",
+      "en": "But where is everybody?"
+     },
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "فرمی پیراڈوکس",
+      "en": "The Fermi paradox"
+     },
+     "at": 9
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Fermi paradox",
+    "ur": "فرمی پیراڈوکس"
+   },
+   "feel": "کہانی سنانے کا انداز۔ فرمی کا سوال آہستہ اور صاف۔",
+   "delivery": [
+    {
+     "m": [
+      "slow",
+      "stress"
+     ],
+     "w": "کہاں"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پیراڈوکس"
+    }
+   ],
+   "narration_say": "یہ سائنسدان تھے نوبیل انعام یافتہ اینریکو فرمی {این-ری-کو فر-می}، جنہوں نے دنیا کا پہلا ایٹمی ری ایکٹر بنایا تھا۔ انیس سو پچاس کی گرمیوں میں، امریکہ کی لاس الاموس {لاس ا-لا-موس} لیبارٹری میں، وہ ساتھیوں کے ساتھ کھانا کھا رہے تھے۔ باتیں اخباروں میں چھپنے والی اڑن طشتریوں کی ہو رہی تھیں۔ روایت ہے کہ فرمی نے اچانک پوچھا: لیکن سب ہیں کہاں؟ ان کی سوچ سیدھی تھی۔ ہماری کہکشاں تقریباً تیرہ ارب سال پرانی ہے۔ اگر کوئی ایک تہذیب بھی خلا میں سفر سیکھ لیتی، تو چند کروڑ سال میں پوری کہکشاں میں پھیل سکتی تھی۔ تو پھر ان کے جہاز، ان کے سگنل، ان کے نشان کہاں ہیں؟ یہی الجھن آج فرمی پیراڈوکس {پی-را-ڈوکس} کہلاتی ہے: ایلینز کو ہونا چاہیے، مگر نظر کوئی نہیں آتا۔ اس پہیلی کا سائنسی جواب ڈھونڈنے کی پہلی کوشش ایک نوجوان ریڈیو سائنسدان نے کی۔",
+   "chapter": {
+    "n": 1,
+    "ur": "بڑا سوال",
+    "en": "The big question"
+   }
+  },
+  {
+   "text_on_screen": "Ozma and the Drake equation",
+   "narration_ur": "ان کا نام تھا فرینک ڈریک۔ انیس سو ساٹھ میں انہوں نے امریکہ کے گرین بینک میں چھبیس میٹر کی ریڈیو دوربین دو قریبی ستاروں کی طرف موڑی۔ اس منصوبے کا نام اوزما تھا، اور یہ ایلینز کے سگنل سننے کی پہلی سائنسی کوشش تھی۔ تقریباً ڈیڑھ سو گھنٹے سننے کے بعد بھی کچھ نہیں ملا۔ اگلے سال، انیس سو اکسٹھ میں، ڈریک نے ایک مساوات لکھی جو آج ان کے نام سے مشہور ہے۔ یہ مساوات کوئی پکا جواب نہیں دیتی، بلکہ ایک بڑے سوال کو چھوٹے سوالوں میں توڑ دیتی ہے۔ ہر سال کتنے ستارے بنتے ہیں، اور ان میں سے کتنوں کے گرد سیارے ہیں؟ کتنے سیاروں پر زندگی شروع ہوتی ہے، کتنی زندگی عقل تک پہنچتی ہے، اور عقل مند تہذیب کتنی دیر زندہ رہتی ہے؟ پہلے سوالوں کے جواب اب ہمارے پاس کافی حد تک ہیں، باقی سب ابھی اندازے ہیں۔ اسی لیے اس کا جواب ایک بھی ہو سکتا ہے، یعنی صرف ہم، اور لاکھوں بھی۔ اور یہی وجہ ہے کہ سائنسدانوں نے آسمان کو سننا نہیں چھوڑا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "His name was Frank Drake.",
+    "In 1960, at Green Bank in America, he pointed a twenty-six-metre radio telescope at two nearby stars.",
+    "The project was called Ozma, and it was the first scientific attempt to listen for alien signals.",
+    "After about one hundred and fifty hours of listening, nothing was found.",
+    "The next year, in 1961, Drake wrote an equation that is now famous by his name.",
+    "This equation does not give a fixed answer; it breaks one big question into small ones.",
+    "How many stars are born each year, and how many of them have planets?",
+    "On how many planets does life begin, how much of it becomes intelligent, and how long does an intelligent civilisation survive?",
+    "We now largely know the answers to the first questions; the rest are still guesses.",
+    "That is why the answer can be one, meaning only us, or it can be millions.",
+    "And that is why scientists never stopped listening to the sky."
+   ],
+   "shots": [
+    {
+     "commons": "File:Frank Drake 2012.jpg",
+     "at": 1,
+     "secs": 2
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Green Bank",
+        38.43,
+        -79.84,
+        "United States"
+       ]
+      ],
+      "title": "Project Ozma, 1960"
+     },
+     "at": 2
+    },
+    {
+     "commons": "File:GBTatelDrake.jpg",
+     "at": 3,
+     "secs": 2
+    },
+    {
+     "card": {
+      "ur": "ڈریک مساوات",
+      "en": "N = R* · fp · ne · fl · fi · fc · L"
+     },
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "ایک سے لاکھوں تک",
+      "en": "From one to millions"
+     },
+     "at": 10
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Drake equation",
+    "ur": "ڈریک مساوات"
+   },
+   "feel": "سمجھانے والا، پرسکون انداز۔ سوالوں کی فہرست ایک ایک کر کے۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پہلی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "لاکھوں"
+    }
+   ],
+   "narration_say": "ان کا نام تھا فرینک ڈریک {فرینک ڈریک}۔ انیس سو ساٹھ میں انہوں نے امریکہ کے گرین بینک {گرین بینک} میں چھبیس میٹر کی ریڈیو دوربین دو قریبی ستاروں کی طرف موڑی۔ اس منصوبے کا نام اوزما {اوز-ما} تھا، اور یہ ایلینز کے سگنل سننے کی پہلی سائنسی کوشش تھی۔ تقریباً ڈیڑھ سو گھنٹے سننے کے بعد بھی کچھ نہیں ملا۔ اگلے سال، انیس سو اکسٹھ میں، ڈریک نے ایک مساوات لکھی جو آج ان کے نام سے مشہور ہے۔ یہ مساوات کوئی پکا جواب نہیں دیتی، بلکہ ایک بڑے سوال کو چھوٹے سوالوں میں توڑ دیتی ہے۔ ہر سال کتنے ستارے بنتے ہیں، اور ان میں سے کتنوں کے گرد سیارے ہیں؟ کتنے سیاروں پر زندگی شروع ہوتی ہے، کتنی زندگی عقل تک پہنچتی ہے، اور عقل مند تہذیب کتنی دیر زندہ رہتی ہے؟ پہلے سوالوں کے جواب اب ہمارے پاس کافی حد تک ہیں، باقی سب ابھی اندازے ہیں۔ اسی لیے اس کا جواب ایک بھی ہو سکتا ہے، یعنی صرف ہم، اور لاکھوں بھی۔ اور یہی وجہ ہے کہ سائنسدانوں نے آسمان کو سننا نہیں چھوڑا۔"
+  },
+  {
+   "text_on_screen": "Big Ear and the Wow! signal",
+   "narration_ur": "اب واپس چلتے ہیں اسی رات کی طرف جہاں سے ہم نے بات شروع کی تھی۔ اوہائیو سٹیٹ یونیورسٹی کی اس دوربین کا نام تھا بگ ایئر، یعنی بڑا کان۔ سگنل ہائیڈروجن کی اس فریکوئنسی کے بالکل قریب تھا جسے سائنسدان خلا میں بات کرنے کا سب سے قدرتی چینل سمجھتے ہیں۔ یہ آسمان میں برجِ قوس کی سمت سے آیا تھا۔ بہتر سیکنڈ اس لیے، کیونکہ زمین کے گھومنے سے دوربین کا کان آسمان کے کسی ایک نقطے پر اتنی ہی دیر رہتا تھا۔ یعنی سگنل کی شکل ٹھیک ویسی تھی جیسی آسمان سے آنے والے سگنل کی ہونی چاہیے۔ جیری ایمن اور دوسرے سائنسدانوں نے برسوں اسی جگہ کو بار بار سنا، مگر کچھ نہ ملا۔ دو ہزار چوبیس میں سائنسدانوں کی ایک ٹیم نے ایک قدرتی وجہ پیش کی۔ ان کے مطابق کسی طاقتور ستارے کی اچانک چمک نے ٹھنڈی ہائیڈروجن کے ایک بادل کو چند لمحوں کے لیے روشن کر دیا ہوگا۔ یہ بھی ابھی ایک خیال ہے، ثبوت نہیں۔ سچ یہ ہے کہ واؤ سگنل آج بھی ایک معمہ ہے، لیکن ایک بار آنے والا سگنل کسی پیغام کا ثبوت نہیں ہوتا۔ اسی دوران ہم نے خود بھی ستاروں کو پیغام بھیجنا شروع کر دیا تھا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Now let us go back to the night where we began.",
+    "That Ohio State University telescope was called Big Ear.",
+    "The signal was very close to the frequency of hydrogen, which scientists see as the most natural channel for talking across space.",
+    "It came from the direction of the constellation Sagittarius.",
+    "Seventy-two seconds, because as the Earth turned, the telescope's ear stayed on any one point of the sky for exactly that long.",
+    "So the shape of the signal was exactly what a signal from the sky should look like.",
+    "Jerry Ehman and other scientists listened to that spot again and again for years, but found nothing.",
+    "In 2024 a team of scientists proposed a natural cause.",
+    "In their view, a sudden flash from a powerful star may have made a cloud of cold hydrogen glow for a moment.",
+    "This too is still an idea, not a proof.",
+    "The truth is that the Wow! signal is still a mystery, but a signal heard only once is not proof of a message.",
+    "Meanwhile, we had started sending messages to the stars ourselves."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Delaware, Ohio",
+        40.3,
+        -83.07,
+        "United States"
+       ]
+      ],
+      "title": "Big Ear, Ohio State University"
+     },
+     "at": 2
+    },
+    {
+     "search": "Big Ear radio telescope Ohio",
+     "at": 2
+    },
+    {
+     "card": {
+      "ur": "ہائیڈروجن: چودہ سو بیس میگا ہرٹز",
+      "en": "Hydrogen line: 1420 MHz"
+     },
+     "at": 3
+    },
+    {
+     "card": {
+      "ur": "بہتر سیکنڈ = زمین کی گردش",
+      "en": "72 s = the Earth's turn"
+     },
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "دو ہزار چوبیس: ہائیڈروجن کا بادل؟",
+      "en": "2024: a glowing hydrogen cloud?"
+     },
+     "at": 9
+    },
+    {
+     "card": {
+      "ur": "ایک بار کا سگنل ثبوت نہیں",
+      "en": "One signal is not proof"
+     },
+     "at": 11
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Big Ear",
+    "ur": "بڑا کان"
+   },
+   "feel": "تجسس۔ دونوں طرف کی بات انصاف سے۔ آخری جملہ سیدھا اور مضبوط۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "بگ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "معمہ"
+    }
+   ],
+   "narration_say": "اب واپس چلتے ہیں اسی رات کی طرف جہاں سے ہم نے بات شروع کی تھی۔ اوہائیو سٹیٹ یونیورسٹی کی اس دوربین کا نام تھا بگ ایئر {بگ اِی-ئر}، یعنی بڑا کان۔ سگنل ہائیڈروجن {ہائی-ڈرو-جن} کی اس فریکوئنسی {فری-کو-ئن-سی} کے بالکل قریب تھا جسے سائنسدان خلا میں بات کرنے کا سب سے قدرتی چینل سمجھتے ہیں۔ یہ آسمان میں برجِ قوس کی سمت سے آیا تھا۔ بہتر سیکنڈ اس لیے، کیونکہ زمین کے گھومنے سے دوربین کا کان آسمان کے کسی ایک نقطے پر اتنی ہی دیر رہتا تھا۔ یعنی سگنل کی شکل ٹھیک ویسی تھی جیسی آسمان سے آنے والے سگنل کی ہونی چاہیے۔ جیری ایمن {جے-ری اے-من} اور دوسرے سائنسدانوں نے برسوں اسی جگہ کو بار بار سنا، مگر کچھ نہ ملا۔ دو ہزار چوبیس میں سائنسدانوں کی ایک ٹیم نے ایک قدرتی وجہ پیش کی۔ ان کے مطابق کسی طاقتور ستارے کی اچانک چمک نے ٹھنڈی ہائیڈروجن کے ایک بادل کو چند لمحوں کے لیے روشن کر دیا ہوگا۔ یہ بھی ابھی ایک خیال ہے، ثبوت نہیں۔ سچ یہ ہے کہ واؤ سگنل آج بھی ایک معمہ ہے، لیکن ایک بار آنے والا سگنل کسی پیغام کا ثبوت نہیں ہوتا۔ اسی دوران ہم نے خود بھی ستاروں کو پیغام بھیجنا شروع کر دیا تھا۔",
+   "chapter": {
+    "n": 2,
+    "ur": "آسمان سے آوازیں",
+    "en": "Voices from the sky"
+   }
+  },
+  {
+   "text_on_screen": "Our messages to the stars",
+   "narration_ur": "سولہ نومبر انیس سو چوہتر کو پورٹو ریکو کی آریسیبو دوربین سے ستاروں کی طرف ایک طاقتور پیغام بھیجا گیا۔ اس میں صرف ایک ہزار چھ سو اناسی بِٹ تھے۔ ان کو ترتیب سے رکھیں تو ایک تصویر بنتی ہے: ایک سے دس تک گنتی، ڈی این اے کی شکل، ایک انسان، اور ہمارا نظامِ شمسی۔ یہ پیغام ایم تیرہ نامی ستاروں کے جھرمٹ کی طرف گیا ہے، جو تقریباً پچیس ہزار نوری سال دور ہے۔ یعنی وہاں پہنچنے میں ہی پچیس ہزار سال لگیں گے، اور جواب آنے میں اتنے ہی اور۔ تین سال بعد، انیس سو ستتر میں، ناسا نے وائجر نامی دو خلائی جہازوں پر سونے کی پرت والے ریکارڈ بھیجے۔ ان میں زمین کی آوازیں، موسیقی، اور پچپن زبانوں میں سلام ہیں۔ ان پچپن زبانوں میں اردو بھی شامل ہے۔ لیکن ہر سائنسدان اس طرح آواز دینے کے حق میں نہیں۔ مشہور سائنسدان سٹیفن ہاکنگ نے خبردار کیا تھا کہ کسی بہت ترقی یافتہ تہذیب سے ملنا ہمارے لیے خطرناک بھی ہو سکتا ہے۔ اور جب آسمان سے کوئی جواب نہ آیا، تو لوگوں کی نظریں زمین پر ہونے والے عجیب واقعات کی طرف مڑ گئیں۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "On 16 November 1974, a powerful message was sent towards the stars from the Arecibo telescope in Puerto Rico.",
+    "It had only one thousand six hundred and seventy-nine bits.",
+    "Arranged in order they make a picture: counting from one to ten, the shape of DNA, a human, and our solar system.",
+    "The message went towards a star cluster called M13, about twenty-five thousand light-years away.",
+    "So it will take twenty-five thousand years just to get there, and as long again for any reply.",
+    "Three years later, in 1977, NASA sent gold-plated records on two spacecraft called Voyager.",
+    "They carry the sounds of Earth, music, and greetings in fifty-five languages.",
+    "Urdu is one of those fifty-five languages.",
+    "But not every scientist agrees with calling out like this.",
+    "The famous scientist Stephen Hawking warned that meeting a far more advanced civilisation could also be dangerous for us.",
+    "And when no answer came from the sky, people turned their eyes to strange events here on Earth."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Arecibo",
+        18.34,
+        -66.75,
+        "Puerto Rico"
+       ]
+      ],
+      "title": "Arecibo, 1974"
+     },
+     "at": 1
+    },
+    {
+     "commons": "File:Arecibo Observatory Aerial View.jpg",
+     "at": 1,
+     "secs": 2
+    },
+    {
+     "card": {
+      "ur": "ایک ہزار چھ سو اناسی بِٹ",
+      "en": "1,679 bits"
+     },
+     "at": 2
+    },
+    {
+     "commons": "File:Arecibo message.svg",
+     "at": 3,
+     "secs": 3
+    },
+    {
+     "card": {
+      "ur": "ایم تیرہ: پچیس ہزار نوری سال",
+      "en": "M13: 25,000 light-years"
+     },
+     "at": 4
+    },
+    {
+     "commons": "File:Voyager Golden Record.jpg",
+     "at": 6,
+     "secs": 3
+    },
+    {
+     "card": {
+      "ur": "پچپن زبانیں، اردو بھی",
+      "en": "55 languages, Urdu too"
+     },
+     "at": 8
+    },
+    {
+     "card": {
+      "ur": "ہاکنگ: احتیاط",
+      "en": "Hawking: be careful"
+     },
+     "at": 10
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Our messages",
+    "ur": "ہمارے پیغام"
+   },
+   "feel": "فخر اور تجسس۔ 'اردو بھی شامل ہے' پر مسکراہٹ۔ ہاکنگ کی بات سنجیدگی سے۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "اردو"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "خطرناک"
+    }
+   ],
+   "narration_say": "سولہ نومبر انیس سو چوہتر کو پورٹو ریکو {پور-ٹو ری-کو} کی آریسیبو {آ-ری-سی-بو} دوربین سے ستاروں کی طرف ایک طاقتور پیغام بھیجا گیا۔ اس میں صرف ایک ہزار چھ سو اناسی بِٹ تھے۔ ان کو ترتیب سے رکھیں تو ایک تصویر بنتی ہے: ایک سے دس تک گنتی، ڈی این اے کی شکل، ایک انسان، اور ہمارا نظامِ شمسی۔ یہ پیغام ایم تیرہ نامی ستاروں کے جھرمٹ کی طرف گیا ہے، جو تقریباً پچیس ہزار نوری سال دور ہے۔ یعنی وہاں پہنچنے میں ہی پچیس ہزار سال لگیں گے، اور جواب آنے میں اتنے ہی اور۔ تین سال بعد، انیس سو ستتر میں، ناسا نے وائجر {وا-ئے-جر} نامی دو خلائی جہازوں پر سونے کی پرت والے ریکارڈ بھیجے۔ ان میں زمین کی آوازیں، موسیقی، اور پچپن زبانوں میں سلام ہیں۔ ان پچپن زبانوں میں اردو بھی شامل ہے۔ لیکن ہر سائنسدان اس طرح آواز دینے کے حق میں نہیں۔ مشہور سائنسدان سٹیفن ہاکنگ {سٹی-ون ہا-کنگ} نے خبردار کیا تھا کہ کسی بہت ترقی یافتہ تہذیب سے ملنا ہمارے لیے خطرناک بھی ہو سکتا ہے۔ اور جب آسمان سے کوئی جواب نہ آیا، تو لوگوں کی نظریں زمین پر ہونے والے عجیب واقعات کی طرف مڑ گئیں۔"
+  },
+  {
+   "text_on_screen": "Roswell, 1947",
+   "narration_ur": "جون انیس سو سینتالیس میں، امریکہ کی ریاست نیو میکسیکو میں، ایک فارم کے نگران میک بریزل کو زمین پر عجیب ملبہ ملا۔ ربڑ کی پٹیاں، چمکدار ورق، سخت کاغذ اور ہلکی لکڑی کی ڈنڈیاں۔ آٹھ جولائی کو قریبی روزویل کے فضائی اڈے نے اعلان کر دیا کہ انہیں ایک اڑن ڈسک ملی ہے۔ اسی دن مقامی اخبار نے سرخی لگائی کہ فوج نے اڑن طشتری پکڑ لی۔ مگر اسی شام ایک جنرل نے اعلان کیا کہ یہ صرف موسم ناپنے والا ایک غبارہ تھا۔ تیس سال تک بات دبی رہی، پھر انیس سو ستر کی دہائی کے آخر میں کتابوں اور ٹی وی نے اسے ایلین جہاز اور لاشوں کی کہانی بنا دیا۔ آخرکار انیس سو چورانوے میں امریکی فضائیہ نے اپنی رپورٹ میں اصل بات بتائی۔ یہ ملبہ موگل نامی ایک خفیہ منصوبے کا تھا، جس میں بڑے غباروں کے ذریعے سوویت یونین کے ایٹمی دھماکوں کی آواز سننے کی کوشش کی جاتی تھی۔ یعنی سچ چھپایا گیا تھا، مگر ایلینز کو نہیں، ایک فوجی راز کو۔ اور ایلین لاشوں کی کہانیوں کے بارے میں انیس سو ستانوے کی رپورٹ نے کہا کہ لوگ شاید بعد کے برسوں میں جہازوں سے گرائے گئے انسان نما ٹیسٹ پتلوں کو یاد کر رہے تھے۔ روزویل کا سبق یہ ہے کہ کسی بات کا راز ہونا اور ایلین ہونا دو الگ باتیں ہیں۔ یہی سبق ہمیں نیواڈا کے صحرا میں بھی ملتا ہے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In June 1947, in the American state of New Mexico, a ranch foreman named Mac Brazel found strange debris on the land.",
+    "Strips of rubber, shiny foil, tough paper and light wooden sticks.",
+    "On 8 July the nearby Roswell air base announced that it had found a flying disc.",
+    "That same day the local newspaper ran the headline that the military had captured a flying saucer.",
+    "But that very evening a general announced that it was only a weather balloon.",
+    "For thirty years the story faded, then in the late 1970s books and TV turned it into a tale of an alien ship and bodies.",
+    "Finally, in 1994, the US Air Force told the real story in its report.",
+    "The debris came from a secret project called Mogul, which used large balloons to try to hear Soviet nuclear tests.",
+    "So the truth was hidden, but what was hidden was a military secret, not aliens.",
+    "And about the stories of alien bodies, a 1997 report said people were probably remembering human-shaped test dummies dropped from aircraft in later years.",
+    "The lesson of Roswell is that being secret and being alien are two different things.",
+    "We find the same lesson in the Nevada desert."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Roswell",
+        33.39,
+        -104.52,
+        "United States"
+       ]
+      ],
+      "title": "Roswell, New Mexico, 1947"
+     },
+     "at": 1
+    },
+    {
+     "card": {
+      "ur": "ربڑ، ورق، کاغذ، لکڑی",
+      "en": "Rubber, foil, paper, sticks"
+     },
+     "at": 2
+    },
+    {
+     "commons": "File:RoswellDailyRecordJuly8,1947.jpg",
+     "at": 4,
+     "secs": 3
+    },
+    {
+     "card": {
+      "ur": "انیس سو چورانوے: منصوبہ موگل",
+      "en": "1994: Project Mogul"
+     },
+     "at": 7
+    },
+    {
+     "search": "Project Mogul balloon train",
+     "at": 8
+    },
+    {
+     "card": {
+      "ur": "راز ≠ ایلین",
+      "en": "Secret is not alien"
+     },
+     "at": 11
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Roswell",
+    "ur": "روزویل"
+   },
+   "feel": "تحقیقاتی انداز، جیسے کوئی کیس کھل رہا ہو۔ آخری سبق مضبوط آواز میں۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "اڑن"
+    },
+    {
+     "m": [
+      "slow",
+      "stress"
+     ],
+     "w": "راز"
+    }
+   ],
+   "narration_say": "جون انیس سو سینتالیس میں، امریکہ کی ریاست نیو میکسیکو {نیو مے-کسی-کو} میں، ایک فارم کے نگران میک بریزل {مَیک بری-زل} کو زمین پر عجیب ملبہ ملا۔ ربڑ کی پٹیاں، چمکدار ورق، سخت کاغذ اور ہلکی لکڑی کی ڈنڈیاں۔ آٹھ جولائی کو قریبی روزویل {روز-ویل} کے فضائی اڈے نے اعلان کر دیا کہ انہیں ایک اڑن ڈسک ملی ہے۔ اسی دن مقامی اخبار نے سرخی لگائی کہ فوج نے اڑن طشتری پکڑ لی۔ مگر اسی شام ایک جنرل نے اعلان کیا کہ یہ صرف موسم ناپنے والا ایک غبارہ تھا۔ تیس سال تک بات دبی رہی، پھر انیس سو ستر کی دہائی کے آخر میں کتابوں اور ٹی وی نے اسے ایلین جہاز اور لاشوں کی کہانی بنا دیا۔ آخرکار انیس سو چورانوے میں امریکی فضائیہ نے اپنی رپورٹ میں اصل بات بتائی۔ یہ ملبہ موگل {مو-گل} نامی ایک خفیہ منصوبے کا تھا، جس میں بڑے غباروں کے ذریعے سوویت یونین کے ایٹمی دھماکوں کی آواز سننے کی کوشش کی جاتی تھی۔ یعنی سچ چھپایا گیا تھا، مگر ایلینز کو نہیں، ایک فوجی راز کو۔ اور ایلین لاشوں کی کہانیوں کے بارے میں انیس سو ستانوے کی رپورٹ نے کہا کہ لوگ شاید بعد کے برسوں میں جہازوں سے گرائے گئے انسان نما ٹیسٹ پتلوں کو یاد کر رہے تھے۔ روزویل کا سبق یہ ہے کہ کسی بات کا راز ہونا اور ایلین ہونا دو الگ باتیں ہیں۔ یہی سبق ہمیں نیواڈا {نے-وا-ڈا} کے صحرا میں بھی ملتا ہے۔",
+   "chapter": {
+    "n": 3,
+    "ur": "اڑن طشتریاں: کہانی اور ریکارڈ",
+    "en": "UFOs: story and record"
+   }
+  },
+  {
+   "text_on_screen": "Area 51",
+   "narration_ur": "لاس ویگاس سے تقریباً ایک سو تیس کلومیٹر شمال میں، صحرا کے بیچ ایک فوجی اڈہ ہے جسے دنیا ایریا اکیاون کہتی ہے۔ برسوں تک امریکی حکومت اس کا نام تک لینے سے کتراتی رہی۔ لوگ کہتے رہے کہ وہاں ایلینز کے جہاز اور لاشیں چھپا کر رکھی گئی ہیں۔ پھر دو ہزار تیرہ میں سی آئی اے کی ایک پرانی خفیہ تاریخ عام کی گئی، جس میں اس اڈے کا ذکر سرکاری طور پر مانا گیا۔ اس کے مطابق یہ جگہ انیس سو پچپن میں یو ٹو جاسوس طیارے کی آزمائش کے لیے بنی تھی۔ یو ٹو اٹھارہ کلومیٹر سے بھی زیادہ بلندی پر اڑتا تھا، جو اس زمانے کے مسافر طیاروں سے کہیں اوپر تھا۔ شام کے وقت سورج کی روشنی اس کے چاندی جیسے جسم سے ٹکراتی، تو نیچے لوگوں کو آسمان میں ایک چمکتی چیز نظر آتی۔ اسی تاریخ کے مطابق، اس دور میں اڑن طشتریوں کی بہت سی خبریں دراصل انہی خفیہ طیاروں کی تھیں۔ تو ایریا اکیاون میں راز ضرور تھے، لیکن وہ زمین کے انجینئروں کے بنائے ہوئے تھے۔ مگر کچھ واقعات ایسے بھی ہیں جن کی پوری وضاحت آج تک نہیں ہو سکی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "About one hundred and thirty kilometres north of Las Vegas, in the middle of the desert, is a military base the world calls Area 51.",
+    "For years the American government avoided even saying its name.",
+    "People kept saying that alien ships and bodies were hidden there.",
+    "Then in 2013 an old secret CIA history was released, which officially admitted the base.",
+    "According to it, the site was built in 1955 to test the U-2 spy plane.",
+    "The U-2 flew higher than eighteen kilometres, far above the passenger planes of that time.",
+    "In the evening, sunlight struck its silvery body, and people below saw a shining object in the sky.",
+    "According to that same history, many flying-saucer reports of the time were really these secret planes.",
+    "So Area 51 did have secrets, but they were built by engineers from Earth.",
+    "But there are some events that still have no full explanation."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Las Vegas",
+        36.17,
+        -115.14,
+        "United States"
+       ],
+       [
+        "Area 51",
+        37.24,
+        -115.81,
+        "United States"
+       ]
+      ],
+      "title": "Area 51, Nevada"
+     },
+     "at": 1
+    },
+    {
+     "card": {
+      "ur": "سی آئی اے، دو ہزار تیرہ",
+      "en": "CIA history, released 2013"
+     },
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "انیس سو پچپن: یو ٹو",
+      "en": "1955: the U-2 test site"
+     },
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "اٹھارہ کلومیٹر سے اوپر",
+      "en": "Above 18 km"
+     },
+     "at": 6
+    },
+    {
+     "card": {
+      "ur": "راز، مگر زمین کے",
+      "en": "Secrets, but made on Earth"
+     },
+     "at": 9
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Area 51",
+    "ur": "ایریا اکیاون"
+   },
+   "feel": "راز کھلنے کا مزہ۔ 'زمین کے انجینئروں' پر زور۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "دو"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "انجینئروں"
+    }
+   ],
+   "narration_say": "لاس ویگاس {لاس وے-گس} سے تقریباً ایک سو تیس کلومیٹر شمال میں، صحرا کے بیچ ایک فوجی اڈہ ہے جسے دنیا ایریا اکیاون کہتی ہے۔ برسوں تک امریکی حکومت اس کا نام تک لینے سے کتراتی رہی۔ لوگ کہتے رہے کہ وہاں ایلینز کے جہاز اور لاشیں چھپا کر رکھی گئی ہیں۔ پھر دو ہزار تیرہ میں سی آئی اے {سی آئی اے} کی ایک پرانی خفیہ تاریخ عام کی گئی، جس میں اس اڈے کا ذکر سرکاری طور پر مانا گیا۔ اس کے مطابق یہ جگہ انیس سو پچپن میں یو ٹو {یو ٹو} جاسوس طیارے کی آزمائش کے لیے بنی تھی۔ یو ٹو اٹھارہ کلومیٹر سے بھی زیادہ بلندی پر اڑتا تھا، جو اس زمانے کے مسافر طیاروں سے کہیں اوپر تھا۔ شام کے وقت سورج کی روشنی اس کے چاندی جیسے جسم سے ٹکراتی، تو نیچے لوگوں کو آسمان میں ایک چمکتی چیز نظر آتی۔ اسی تاریخ کے مطابق، اس دور میں اڑن طشتریوں کی بہت سی خبریں دراصل انہی خفیہ طیاروں کی تھیں۔ تو ایریا اکیاون میں راز ضرور تھے، لیکن وہ زمین کے انجینئروں کے بنائے ہوئے تھے۔ مگر کچھ واقعات ایسے بھی ہیں جن کی پوری وضاحت آج تک نہیں ہو سکی۔"
+  },
+  {
+   "text_on_screen": "The Tic Tac and the reports",
+   "narration_ur": "نومبر دو ہزار چار میں امریکی بحری بیڑے یو ایس ایس نمٹز کے پائلٹس کو بحرالکاہل کے اوپر ایک عجیب چیز کی طرف بھیجا گیا۔ پائلٹس کے مطابق یہ سفید رنگ کی، تقریباً بارہ میٹر لمبی، ٹِک ٹیک ٹافی جیسی شکل کی چیز تھی، جس کے نہ پر تھے نہ دھواں۔ ان کا کہنا تھا کہ یہ ناقابلِ یقین تیزی سے مڑی اور غائب ہو گئی۔ اس دن کی ایک انفراریڈ ویڈیو دو ہزار سترہ میں اخبار میں آئی، اور دو ہزار بیس میں امریکی محکمۂ دفاع نے اسے سرکاری طور پر جاری کیا۔ پھر جون دو ہزار اکیس میں امریکی خفیہ اداروں کی ایک رپورٹ آئی۔ اس میں ایک سو چوالیس واقعات دیکھے گئے، اور ان میں سے صرف ایک کی پکی وضاحت ہو سکی: ایک غبارہ۔ اٹھارہ واقعات میں چیزیں غیر معمولی انداز میں حرکت کرتی نظر آئیں۔ لیکن اسی رپورٹ نے کہا کہ کچھ معاملات سینسر کی غلطی یا دیکھنے والے کی غلط فہمی بھی ہو سکتے ہیں، اور ایلینز کا کوئی ثبوت نہیں ملا۔ مارچ دو ہزار چوبیس میں پینٹاگون کے ایک نئے دفتر نے لکھا کہ کسی خلائی مخلوق کی ٹیکنالوجی کا کوئی ثبوت نہیں ملا۔ دوسری طرف کچھ پائلٹس آج بھی کہتے ہیں کہ انہوں نے جو دیکھا وہ کیمرے کا دھوکا نہیں تھا۔ تو نامعلوم کا مطلب صرف اتنا ہے کہ ہم ابھی نہیں جانتے، اس کا مطلب ایلین نہیں۔ کچھ لوگ اس سے بھی آگے جا کر کہتے ہیں کہ ایلینز ہزاروں سال پہلے زمین پر آ چکے ہیں۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In November 2004, pilots from the American aircraft carrier USS Nimitz were sent towards a strange object over the Pacific.",
+    "According to the pilots, it was white, about twelve metres long, shaped like a Tic Tac mint, with no wings and no smoke.",
+    "They said it turned unbelievably fast and disappeared.",
+    "An infrared video from that day appeared in a newspaper in 2017, and in 2020 the US Department of Defense released it officially.",
+    "Then in June 2021 came a report from the American intelligence agencies.",
+    "It looked at one hundred and forty-four cases, and only one could be firmly explained: a balloon.",
+    "In eighteen cases, objects seemed to move in unusual ways.",
+    "But the same report said some cases could be sensor errors or the observer's misperception, and no evidence of aliens was found.",
+    "In March 2024 a new Pentagon office wrote that no evidence of extraterrestrial technology had been found.",
+    "On the other side, some pilots still say that what they saw was not a camera trick.",
+    "So unidentified only means that we do not know yet; it does not mean alien.",
+    "Some people go even further and say aliens already came to Earth thousands of years ago."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "San Diego",
+        32.72,
+        -117.16,
+        "United States"
+       ]
+      ],
+      "title": "Pacific Ocean, November 2004"
+     },
+     "at": 1
+    },
+    {
+     "card": {
+      "ur": "ٹِک ٹیک، دو ہزار چار",
+      "en": "The Tic Tac, 2004"
+     },
+     "at": 2
+    },
+    {
+     "card": {
+      "ur": "دو ہزار سترہ ← دو ہزار بیس",
+      "en": "Video: 2017 → official 2020"
+     },
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "ایک سو چوالیس واقعات، ایک کی وضاحت",
+      "en": "144 cases, 1 explained (2021)"
+     },
+     "at": 6
+    },
+    {
+     "card": {
+      "ur": "اٹھارہ: غیر معمولی حرکت",
+      "en": "18: unusual movement"
+     },
+     "at": 7
+    },
+    {
+     "card": {
+      "ur": "دو ہزار چوبیس: کوئی ثبوت نہیں",
+      "en": "2024: no evidence of alien technology"
+     },
+     "at": 9
+    },
+    {
+     "card": {
+      "ur": "نامعلوم ≠ ایلین",
+      "en": "Unidentified is not alien"
+     },
+     "at": 11
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Unidentified",
+    "ur": "نامعلوم"
+   },
+   "feel": "غیر جانبدار، صحافی جیسا انداز۔ آخری جملہ سوچ میں ڈالنے والا۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ایک"
+    },
+    {
+     "m": [
+      "slow",
+      "stress"
+     ],
+     "w": "نامعلوم"
+    }
+   ],
+   "narration_say": "نومبر دو ہزار چار میں امریکی بحری بیڑے یو ایس ایس نمٹز {یو ایس ایس نِم-ٹز} کے پائلٹس کو بحرالکاہل کے اوپر ایک عجیب چیز کی طرف بھیجا گیا۔ پائلٹس کے مطابق یہ سفید رنگ کی، تقریباً بارہ میٹر لمبی، ٹِک ٹیک {ٹِک ٹیک} ٹافی جیسی شکل کی چیز تھی، جس کے نہ پر تھے نہ دھواں۔ ان کا کہنا تھا کہ یہ ناقابلِ یقین تیزی سے مڑی اور غائب ہو گئی۔ اس دن کی ایک انفراریڈ {اِن-فرا-ریڈ} ویڈیو دو ہزار سترہ میں اخبار میں آئی، اور دو ہزار بیس میں امریکی محکمۂ دفاع نے اسے سرکاری طور پر جاری کیا۔ پھر جون دو ہزار اکیس میں امریکی خفیہ اداروں کی ایک رپورٹ آئی۔ اس میں ایک سو چوالیس واقعات دیکھے گئے، اور ان میں سے صرف ایک کی پکی وضاحت ہو سکی: ایک غبارہ۔ اٹھارہ واقعات میں چیزیں غیر معمولی انداز میں حرکت کرتی نظر آئیں۔ لیکن اسی رپورٹ نے کہا کہ کچھ معاملات سینسر کی غلطی یا دیکھنے والے کی غلط فہمی بھی ہو سکتے ہیں، اور ایلینز کا کوئی ثبوت نہیں ملا۔ مارچ دو ہزار چوبیس میں پینٹاگون {پین-ٹا-گون} کے ایک نئے دفتر نے لکھا کہ کسی خلائی مخلوق کی ٹیکنالوجی کا کوئی ثبوت نہیں ملا۔ دوسری طرف کچھ پائلٹس آج بھی کہتے ہیں کہ انہوں نے جو دیکھا وہ کیمرے کا دھوکا نہیں تھا۔ تو نامعلوم کا مطلب صرف اتنا ہے کہ ہم ابھی نہیں جانتے، اس کا مطلب ایلین نہیں۔ کچھ لوگ اس سے بھی آگے جا کر کہتے ہیں کہ ایلینز ہزاروں سال پہلے زمین پر آ چکے ہیں۔"
+  },
+  {
+   "text_on_screen": "Pyramids, Nazca and the builders",
+   "narration_ur": "ان کا دعویٰ ہے کہ مصر کے اہرام اور پیرو کی نازکا لکیریں انسان اکیلے نہیں بنا سکتا تھا۔ لیکن ماہرینِ آثارِ قدیمہ نے اس کا جواب زمین کھود کر دیا ہے۔ انیس سو نوے میں غزہ کے اہرام کے قریب ان مزدوروں کی قبریں ملیں جنہوں نے یہ اہرام بنائے تھے۔ ان کے ڈھانچوں پر بھاری کام کے نشان تھے، اور ایسی ٹوٹی ہڈیاں بھی جن کا علاج کیا گیا تھا۔ دو ہزار تیرہ میں بحیرۂ احمر کے کنارے وادی الجرف سے دنیا کے سب سے پرانے لکھے ہوئے کاغذ ملے۔ ان میں میرر نامی ایک افسر کی ڈائری ہے، جو بتاتی ہے کہ کشتیوں کے ذریعے چونے کا پتھر بڑے اہرام تک کیسے لایا جاتا تھا۔ نازکا کی لکیریں بھی تقریباً دو ہزار سال پہلے کے مقامی لوگوں نے بنائیں، اوپر کے سرخی مائل پتھر ہٹا کر نیچے کی ہلکی مٹی ظاہر کر کے۔ تجربوں میں دکھایا گیا ہے کہ صرف رسی اور لکڑی کی کھونٹیوں سے ایسی بڑی شکلیں بنائی جا سکتی ہیں۔ پرانے انسانوں کی عقل کو کم سمجھنا ان کی محنت کے ساتھ ناانصافی ہے۔ اب سوال یہ ہے کہ اگر زندگی کہیں اور ہے، تو اسے ڈھونڈیں کہاں؟",
+   "narration_roman": "",
+   "subtitle_en": [
+    "They claim that humans alone could not have built the pyramids of Egypt or the Nazca lines of Peru.",
+    "But archaeologists answered this by digging the ground.",
+    "In 1990, near the pyramids of Giza, the tombs of the workers who built them were found.",
+    "Their skeletons showed the marks of heavy work, and broken bones that had been treated.",
+    "In 2013, at Wadi al-Jarf on the Red Sea coast, the oldest inscribed papyri in the world were found.",
+    "Among them is the diary of an official named Merer, which tells how limestone was brought by boat to the Great Pyramid.",
+    "The Nazca lines were also made by local people about two thousand years ago, by moving the reddish stones on top to show the lighter ground below.",
+    "Experiments have shown that such huge figures can be made with only rope and wooden stakes.",
+    "Underestimating the minds of ancient people is unfair to their hard work.",
+    "Now the question is: if life exists somewhere else, where should we look for it?"
+   ],
+   "shots": [
+    {
+     "commons": "File:All Gizah Pyramids.jpg",
+     "at": 1
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Giza",
+        29.98,
+        31.13,
+        "Egypt"
+       ],
+       [
+        "Wadi al-Jarf",
+        29.0,
+        32.6,
+        "Egypt"
+       ]
+      ],
+      "title": "Giza and Wadi al-Jarf"
+     },
+     "at": 3
+    },
+    {
+     "search": "Giza pyramid builders tombs",
+     "at": 3
+    },
+    {
+     "search": "Diary of Merer papyrus",
+     "at": 6
+    },
+    {
+     "commons": "File:Líneas de Nazca, Nazca, Perú, 2015-07-29, DD 54.JPG",
+     "at": 7
+    },
+    {
+     "commons": "File:Nazca colibri.jpg",
+     "at": 8
+    },
+    {
+     "card": {
+      "ur": "انسانی ہاتھوں کا کمال",
+      "en": "Made by human hands"
+     },
+     "at": 9
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Human hands",
+    "ur": "انسانی ہاتھ"
+   },
+   "feel": "عزت اور فخر کے ساتھ۔ آخری جملہ دل سے۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "مزدوروں"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ناانصافی"
+    }
+   ],
+   "narration_say": "ان کا دعویٰ ہے کہ مصر کے اہرام اور پیرو کی نازکا {ناز-کا} لکیریں انسان اکیلے نہیں بنا سکتا تھا۔ لیکن ماہرینِ آثارِ قدیمہ نے اس کا جواب زمین کھود کر دیا ہے۔ انیس سو نوے میں غزہ کے اہرام کے قریب ان مزدوروں کی قبریں ملیں جنہوں نے یہ اہرام بنائے تھے۔ ان کے ڈھانچوں پر بھاری کام کے نشان تھے، اور ایسی ٹوٹی ہڈیاں بھی جن کا علاج کیا گیا تھا۔ دو ہزار تیرہ میں بحیرۂ احمر کے کنارے وادی الجرف {وا-دی اَل-جُرف} سے دنیا کے سب سے پرانے لکھے ہوئے کاغذ ملے۔ ان میں میرر {مے-رر} نامی ایک افسر کی ڈائری ہے، جو بتاتی ہے کہ کشتیوں کے ذریعے چونے کا پتھر بڑے اہرام تک کیسے لایا جاتا تھا۔ نازکا کی لکیریں بھی تقریباً دو ہزار سال پہلے کے مقامی لوگوں نے بنائیں، اوپر کے سرخی مائل پتھر ہٹا کر نیچے کی ہلکی مٹی ظاہر کر کے۔ تجربوں میں دکھایا گیا ہے کہ صرف رسی اور لکڑی کی کھونٹیوں سے ایسی بڑی شکلیں بنائی جا سکتی ہیں۔ پرانے انسانوں کی عقل کو کم سمجھنا ان کی محنت کے ساتھ ناانصافی ہے۔ اب سوال یہ ہے کہ اگر زندگی کہیں اور ہے، تو اسے ڈھونڈیں کہاں؟"
+  },
+  {
+   "text_on_screen": "Six thousand new worlds",
+   "narration_ur": "انیس سو بانوے تک ہم سورج کے علاوہ کسی ستارے کا ایک بھی سیارہ نہیں جانتے تھے۔ اس سال دو سائنسدانوں نے پلسار نامی ایک مردہ ستارے کے گرد سیارے ڈھونڈے۔ پھر انیس سو پچانوے میں سوئٹزرلینڈ کے مشیل مئیور اور دیدیئر کیلوز نے سورج جیسے ستارے کے گرد پہلا سیارہ پایا۔ اس دریافت پر انہیں دو ہزار انیس میں نوبیل انعام ملا۔ دو ہزار نو میں ناسا نے کیپلر دوربین بھیجی، جس نے ستاروں کی روشنی میں ہلکی سی کمی ناپ کر ہزاروں سیارے ڈھونڈ نکالے۔ ستمبر دو ہزار پچیس تک ناسا کی فہرست میں چھ ہزار سے زیادہ تصدیق شدہ سیارے ہو چکے ہیں۔ ان میں کچھ زمین جتنے ہیں، اور اپنے ستارے سے اتنے فاصلے پر ہیں جہاں پانی مائع رہ سکتا ہے۔ سائنسدان اس پٹی کو گولڈی لاکس زون کہتے ہیں، یعنی نہ بہت گرم، نہ بہت ٹھنڈی۔ مثال کے طور پر، تقریباً چالیس نوری سال دور ٹریپسٹ ون ستارے کے گرد زمین جیسے سات سیارے ہیں، اور ان میں سے کئی اسی پٹی میں ہیں۔ لیکن ایک ضروری بات یاد رکھیں: رہنے کے قابل ہونے کا مطلب یہ نہیں کہ وہاں کوئی رہتا ہے۔ اس لیے سائنسدان پہلے اپنے پڑوس، یعنی مریخ، پر زندگی کے نشان ڈھونڈ رہے ہیں۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Until 1992 we did not know a single planet around any star other than the Sun.",
+    "That year two scientists found planets around a dead star called a pulsar.",
+    "Then in 1995, Michel Mayor and Didier Queloz of Switzerland found the first planet around a Sun-like star.",
+    "For this discovery they received the Nobel Prize in 2019.",
+    "In 2009 NASA launched the Kepler telescope, which found thousands of planets by measuring tiny dips in starlight.",
+    "By September 2025, NASA's list had more than six thousand confirmed planets.",
+    "Some of them are Earth-sized and lie at a distance from their star where water can stay liquid.",
+    "Scientists call this band the Goldilocks zone: not too hot, not too cold.",
+    "For example, around the star TRAPPIST-1, about forty light-years away, there are seven Earth-sized planets, and several are in this band.",
+    "But remember one important thing: habitable does not mean inhabited.",
+    "That is why scientists are first searching for signs of life next door, on Mars."
+   ],
+   "shots": [
+    {
+     "card": {
+      "ur": "انیس سو بانوے",
+      "en": "1992: the first exoplanets"
+     },
+     "at": 1
+    },
+    {
+     "search": "51 Pegasi b artist impression",
+     "at": 3
+    },
+    {
+     "card": {
+      "ur": "نوبیل انعام، دو ہزار انیس",
+      "en": "Nobel Prize 2019"
+     },
+     "at": 4
+    },
+    {
+     "commons": "File:Kepler spacecraft artist render (crop).jpg",
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "چھ ہزار سے زیادہ سیارے",
+      "en": "6,000+ planets (NASA, 2025)"
+     },
+     "at": 6
+    },
+    {
+     "commons": "File:TRAPPIST-1e artist impression 2018.png",
+     "at": 7,
+     "secs": 2
+    },
+    {
+     "commons": "File:PIA21422 - TRAPPIST-1 Planet Lineup, Figure 1.jpg",
+     "at": 9
+    },
+    {
+     "card": {
+      "ur": "رہنے کے قابل ≠ آباد",
+      "en": "Habitable is not inhabited"
+     },
+     "at": 10
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Exoplanets",
+    "ur": "دوسرے ستاروں کے سیارے"
+   },
+   "feel": "امید اور جوش۔ آخر میں احتیاط کی بات واضح۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "چھ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "رہتا"
+    }
+   ],
+   "narration_say": "انیس سو بانوے تک ہم سورج کے علاوہ کسی ستارے کا ایک بھی سیارہ نہیں جانتے تھے۔ اس سال دو سائنسدانوں نے پلسار {پل-سار} نامی ایک مردہ ستارے کے گرد سیارے ڈھونڈے۔ پھر انیس سو پچانوے میں سوئٹزرلینڈ کے مشیل مئیور {می-شیل مے-یور} اور دیدیئر کیلوز {دی-دی-یے کے-لو} نے سورج جیسے ستارے کے گرد پہلا سیارہ پایا۔ اس دریافت پر انہیں دو ہزار انیس میں نوبیل انعام ملا۔ دو ہزار نو میں ناسا نے کیپلر {کیپ-لر} دوربین بھیجی، جس نے ستاروں کی روشنی میں ہلکی سی کمی ناپ کر ہزاروں سیارے ڈھونڈ نکالے۔ ستمبر دو ہزار پچیس تک ناسا کی فہرست میں چھ ہزار سے زیادہ تصدیق شدہ سیارے ہو چکے ہیں۔ ان میں کچھ زمین جتنے ہیں، اور اپنے ستارے سے اتنے فاصلے پر ہیں جہاں پانی مائع رہ سکتا ہے۔ سائنسدان اس پٹی کو گولڈی لاکس {گول-ڈی لاکس} زون کہتے ہیں، یعنی نہ بہت گرم، نہ بہت ٹھنڈی۔ مثال کے طور پر، تقریباً چالیس نوری سال دور ٹریپسٹ ون {ٹریپ-پسٹ وَن} ستارے کے گرد زمین جیسے سات سیارے ہیں، اور ان میں سے کئی اسی پٹی میں ہیں۔ لیکن ایک ضروری بات یاد رکھیں: رہنے کے قابل ہونے کا مطلب یہ نہیں کہ وہاں کوئی رہتا ہے۔ اس لیے سائنسدان پہلے اپنے پڑوس، یعنی مریخ، پر زندگی کے نشان ڈھونڈ رہے ہیں۔",
+   "chapter": {
+    "n": 4,
+    "ur": "زندگی کہاں ہو سکتی ہے؟",
+    "en": "Where could life be?"
+   }
+  },
+  {
+   "text_on_screen": "Leopard spots on Mars",
+   "narration_ur": "آج مریخ ایک ٹھنڈا اور خشک صحرا ہے۔ لیکن اربوں سال پہلے وہاں دریا بہتے تھے اور جھیلیں تھیں۔ فروری دو ہزار اکیس میں ناسا کی پرسیویرنس گاڑی جیزیرو نامی ایک گڑھے میں اتری، جو کبھی ایک جھیل تھا۔ جولائی دو ہزار چوبیس میں اسے ایک چٹان ملی جس پر چیتے کی کھال جیسے چھوٹے دھبے تھے۔ ستمبر دو ہزار پچیس میں ناسا نے بتایا کہ ان دھبوں کی کیمسٹری ایک ممکنہ حیاتیاتی نشان ہو سکتی ہے۔ زمین پر ایسے نشان اکثر خوردبینی جانداروں کے کام سے بنتے ہیں۔ لیکن ناسا نے خود کہا کہ یہی کیمیائی عمل زندگی کے بغیر بھی ہو سکتا ہے، اس لیے یہ ابھی ثبوت نہیں۔ پکا جواب تبھی ملے گا جب یہ نمونہ زمین کی کسی لیبارٹری تک پہنچے، اور اسے واپس لانے کا منصوبہ ابھی غیر یقینی ہے۔ اگر مریخ پر کبھی زندگی تھی، تو وہ شاید ننھے جراثیم جیسی تھی، اڑن طشتری چلانے والی مخلوق نہیں۔ اور شاید زندگی کی سب سے بڑی امید مریخ نہیں، بلکہ برف میں چھپے کچھ چاند ہیں۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Today Mars is a cold, dry desert.",
+    "But billions of years ago rivers flowed there and there were lakes.",
+    "In February 2021, NASA's Perseverance rover landed in a crater called Jezero, which was once a lake.",
+    "In July 2024 it found a rock with small spots like a leopard's skin.",
+    "In September 2025, NASA said the chemistry of these spots could be a potential biosignature.",
+    "On Earth, such marks are often made by microbes.",
+    "But NASA itself said the same chemistry can also happen without life, so this is not proof yet.",
+    "A firm answer will come only when this sample reaches a laboratory on Earth, and the plan to bring it back is still uncertain.",
+    "If Mars ever had life, it was probably like tiny microbes, not beings flying saucers.",
+    "And perhaps the biggest hope for life is not Mars, but some moons hidden under ice."
+   ],
+   "shots": [
+    {
+     "commons": "File:OSIRIS Mars true color.jpg",
+     "at": 1
+    },
+    {
+     "commons": "File:Jezero crater on Mars, sol 14 of Perseverance mission.png",
+     "at": 3
+    },
+    {
+     "commons": "File:1-PIA26368-Perseverance Finds a Rock with Leopard Spots-annotated.png",
+     "at": 4
+    },
+    {
+     "commons": "File:Sapphire-canyon-sample.jpg",
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "ممکنہ نشان، ثبوت نہیں",
+      "en": "Potential sign, not proof"
+     },
+     "at": 7
+    },
+    {
+     "card": {
+      "ur": "جراثیم، طشتری نہیں",
+      "en": "Microbes, not saucers"
+     },
+     "at": 9
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Mars",
+    "ur": "مریخ"
+   },
+   "feel": "ٹھہرا ہوا، سائنسی انداز۔ 'ثبوت نہیں' صاف کہیں۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "چیتے"
+    },
+    {
+     "m": [
+      "slow",
+      "stress"
+     ],
+     "w": "ثبوت"
+    }
+   ],
+   "narration_say": "آج مریخ ایک ٹھنڈا اور خشک صحرا ہے۔ لیکن اربوں سال پہلے وہاں دریا بہتے تھے اور جھیلیں تھیں۔ فروری دو ہزار اکیس میں ناسا کی پرسیویرنس {پر-سی-وی-رنس} گاڑی جیزیرو {جے-زی-رو} نامی ایک گڑھے میں اتری، جو کبھی ایک جھیل تھا۔ جولائی دو ہزار چوبیس میں اسے ایک چٹان ملی جس پر چیتے کی کھال جیسے چھوٹے دھبے تھے۔ ستمبر دو ہزار پچیس میں ناسا نے بتایا کہ ان دھبوں کی کیمسٹری ایک ممکنہ حیاتیاتی نشان ہو سکتی ہے۔ زمین پر ایسے نشان اکثر خوردبینی جانداروں کے کام سے بنتے ہیں۔ لیکن ناسا نے خود کہا کہ یہی کیمیائی عمل زندگی کے بغیر بھی ہو سکتا ہے، اس لیے یہ ابھی ثبوت نہیں۔ پکا جواب تبھی ملے گا جب یہ نمونہ زمین کی کسی لیبارٹری تک پہنچے، اور اسے واپس لانے کا منصوبہ ابھی غیر یقینی ہے۔ اگر مریخ پر کبھی زندگی تھی، تو وہ شاید ننھے جراثیم جیسی تھی، اڑن طشتری چلانے والی مخلوق نہیں۔ اور شاید زندگی کی سب سے بڑی امید مریخ نہیں، بلکہ برف میں چھپے کچھ چاند ہیں۔"
+  },
+  {
+   "text_on_screen": "Oceans under the ice",
+   "narration_ur": "مشتری کا چاند یوروپا باہر سے برف کا ایک گولا ہے۔ لیکن ناسا کے گلیلیو مشن نے انیس سو نوے کی دہائی میں ایسے اشارے پائے کہ اس برف کے نیچے کھارے پانی کا ایک بہت بڑا سمندر ہے۔ ناسا کے اندازے کے مطابق اس میں زمین کے تمام سمندروں سے تقریباً دوگنا پانی ہو سکتا ہے۔ اکتوبر دو ہزار چوبیس میں ناسا نے یوروپا کلپر نامی جہاز بھیجا، جو دو ہزار تیس میں وہاں پہنچے گا۔ زحل کا ایک چھوٹا سا چاند اینسیلاڈس اس سے بھی زیادہ حیران کرتا ہے۔ اس کے جنوبی قطب سے پانی کے فوارے سیکڑوں کلومیٹر اوپر خلا میں اچھلتے ہیں۔ ناسا کا کیسینی جہاز ان فواروں کے بیچ سے گزرا، اور اسے پانی، نمک، نامیاتی مادے اور ہائیڈروجن ملی۔ دو ہزار تئیس میں وہاں فاسفورس بھی ملا، جو زندگی کے لیے ضروری عناصر میں سے ایک ہے۔ یعنی زندگی کے اجزا موجود ہیں، لیکن خود زندگی کا ابھی کوئی نشان نہیں ملا۔ اور اب ہمارے پاس ایک ایسی دوربین ہے جو دوسرے ستاروں کے سیاروں کی ہوا تک کو پرکھ سکتی ہے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Jupiter's moon Europa is a ball of ice on the outside.",
+    "But in the 1990s NASA's Galileo mission found signs that under this ice lies a huge ocean of salty water.",
+    "By NASA's estimate it may hold about twice as much water as all of Earth's oceans.",
+    "In October 2024 NASA launched a spacecraft called Europa Clipper, which will arrive there in 2030.",
+    "A small moon of Saturn, Enceladus, is even more surprising.",
+    "From its south pole, fountains of water shoot hundreds of kilometres up into space.",
+    "NASA's Cassini spacecraft flew through these fountains and found water, salt, organic molecules and hydrogen.",
+    "In 2023 phosphorus was also found there, one of the elements that life needs.",
+    "So the ingredients of life are there, but no sign of life itself has been found yet.",
+    "And now we have a telescope that can even test the air of planets around other stars."
+   ],
+   "shots": [
+    {
+     "commons": "File:PIA19048 realistic color Europa mosaic.jpg",
+     "at": 1
+    },
+    {
+     "card": {
+      "ur": "زمین سے تقریباً دوگنا پانی",
+      "en": "About twice Earth's oceans"
+     },
+     "at": 3
+    },
+    {
+     "commons": "File:NASA's SpaceX Europa Clipper Launch (KSC-20241014-PH-AJN01 0022) (cropped).jpg",
+     "at": 4,
+     "secs": 2
+    },
+    {
+     "commons": "File:PIA17202 - Approaching Enceladus.jpg",
+     "at": 5
+    },
+    {
+     "commons": "File:Enceladus plume molecules.jpg",
+     "at": 7
+    },
+    {
+     "commons": "File:PIA19058-SaturnMoon-Enceladus-PossibleHydrothermalActivity-ArtistConcept-20150311.jpg",
+     "at": 8
+    },
+    {
+     "card": {
+      "ur": "اجزا ہیں، زندگی کا نشان نہیں",
+      "en": "Ingredients, not life"
+     },
+     "at": 9
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Ocean moons",
+    "ur": "سمندر والے چاند"
+   },
+   "feel": "حیرت۔ فواروں والے جملے میں رفتار۔ آخری جملہ اگلے حصے کی طرف کھینچے۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "دوگنا"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "فوارے"
+    }
+   ],
+   "narration_say": "مشتری کا چاند یوروپا {یو-رو-پا} باہر سے برف کا ایک گولا ہے۔ لیکن ناسا کے گلیلیو {گے-لی-لی-او} مشن نے انیس سو نوے کی دہائی میں ایسے اشارے پائے کہ اس برف کے نیچے کھارے پانی کا ایک بہت بڑا سمندر ہے۔ ناسا کے اندازے کے مطابق اس میں زمین کے تمام سمندروں سے تقریباً دوگنا پانی ہو سکتا ہے۔ اکتوبر دو ہزار چوبیس میں ناسا نے یوروپا کلپر {یو-رو-پا کلپ-پر} نامی جہاز بھیجا، جو دو ہزار تیس میں وہاں پہنچے گا۔ زحل کا ایک چھوٹا سا چاند اینسیلاڈس {این-سے-لا-ڈس} اس سے بھی زیادہ حیران کرتا ہے۔ اس کے جنوبی قطب سے پانی کے فوارے سیکڑوں کلومیٹر اوپر خلا میں اچھلتے ہیں۔ ناسا کا کیسینی {کا-سی-نی} جہاز ان فواروں کے بیچ سے گزرا، اور اسے پانی، نمک، نامیاتی مادے اور ہائیڈروجن ملی۔ دو ہزار تئیس میں وہاں فاسفورس بھی ملا، جو زندگی کے لیے ضروری عناصر میں سے ایک ہے۔ یعنی زندگی کے اجزا موجود ہیں، لیکن خود زندگی کا ابھی کوئی نشان نہیں ملا۔ اور اب ہمارے پاس ایک ایسی دوربین ہے جو دوسرے ستاروں کے سیاروں کی ہوا تک کو پرکھ سکتی ہے۔"
+  },
+  {
+   "text_on_screen": "Webb sniffs alien air",
+   "narration_ur": "دسمبر دو ہزار اکیس میں جیمز ویب خلائی دوربین خلا میں بھیجی گئی۔ جب کوئی سیارہ اپنے ستارے کے آگے سے گزرتا ہے، تو ستارے کی روشنی اس کی ہوا میں سے چھن کر آتی ہے۔ اس روشنی کے رنگ بتا دیتے ہیں کہ اس ہوا میں کون کون سی گیسیں ہیں۔ دو ہزار تئیس میں ویب نے تقریباً ایک سو چوبیس نوری سال دور کے ٹو اٹھارہ بی نامی سیارے کی ہوا میں میتھین اور کاربن ڈائی آکسائیڈ پائی۔ اپریل دو ہزار پچیس میں کیمبرج یونیورسٹی کی ایک ٹیم نے کہا کہ وہاں ایک ایسی گیس کا اشارہ ہے جو زمین پر صرف جاندار بناتے ہیں۔ یہ خبر پوری دنیا میں پھیل گئی۔ لیکن کئی دوسرے ماہرین نے اسی ڈیٹا کو دوبارہ جانچا اور کہا کہ یہ اشارہ اتنا مضبوط نہیں۔ کچھ کا خیال ہے کہ یہ سیارہ پانی کی دنیا ہونے کے بجائے گرم گیس کا ایک گولا بھی ہو سکتا ہے۔ کارل سیگن کہا کرتے تھے کہ غیر معمولی دعوے کے لیے غیر معمولی ثبوت چاہیے۔ یہی اصول ایک ایسے مہمان پر بھی لاگو ہوا جو دو ہزار سترہ میں اچانک ہمارے نظامِ شمسی میں آ نکلا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In December 2021 the James Webb Space Telescope was launched into space.",
+    "When a planet passes in front of its star, the starlight shines through the planet's air.",
+    "The colours of that light reveal which gases are in that air.",
+    "In 2023 Webb found methane and carbon dioxide in the air of a planet called K2-18b, about one hundred and twenty-four light-years away.",
+    "In April 2025 a team from Cambridge University said there was a hint of a gas that, on Earth, only living things make.",
+    "The news spread around the whole world.",
+    "But many other experts re-checked the same data and said the hint is not that strong.",
+    "Some think this planet may be a ball of hot gas rather than a water world.",
+    "Carl Sagan used to say that extraordinary claims require extraordinary evidence.",
+    "The same rule applied to a visitor that suddenly appeared in our solar system in 2017."
+   ],
+   "shots": [
+    {
+     "commons": "File:JWST spacecraft model 3.png",
+     "at": 1,
+     "secs": 2
+    },
+    {
+     "card": {
+      "ur": "روشنی بتاتی ہے: کون سی گیس",
+      "en": "Light reveals the gases"
+     },
+     "at": 3
+    },
+    {
+     "search": "K2-18b artist impression",
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "میتھین + کاربن ڈائی آکسائیڈ",
+      "en": "Methane + CO2 (2023)"
+     },
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "دو ہزار پچیس: زندگی کی گیس؟",
+      "en": "2025: a gas made by life?"
+     },
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "غیر معمولی دعویٰ = غیر معمولی ثبوت",
+      "en": "Extraordinary claims, extraordinary evidence"
+     },
+     "at": 9
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Big claims",
+    "ur": "بڑے دعوے"
+   },
+   "feel": "سمجھانے والا انداز، پھر دونوں رائے برابر۔ سیگن کا جملہ آہستہ۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "رنگ"
+    },
+    {
+     "m": [
+      "slow",
+      "stress"
+     ],
+     "w": "غیر"
+    }
+   ],
+   "narration_say": "دسمبر دو ہزار اکیس میں جیمز ویب {جیمز ویب} خلائی دوربین خلا میں بھیجی گئی۔ جب کوئی سیارہ اپنے ستارے کے آگے سے گزرتا ہے، تو ستارے کی روشنی اس کی ہوا میں سے چھن کر آتی ہے۔ اس روشنی کے رنگ بتا دیتے ہیں کہ اس ہوا میں کون کون سی گیسیں ہیں۔ دو ہزار تئیس میں ویب نے تقریباً ایک سو چوبیس نوری سال دور کے ٹو اٹھارہ بی {کے ٹو اٹھارہ بی} نامی سیارے کی ہوا میں میتھین {می-تھین} اور کاربن ڈائی آکسائیڈ پائی۔ اپریل دو ہزار پچیس میں کیمبرج {کیم-برج} یونیورسٹی کی ایک ٹیم نے کہا کہ وہاں ایک ایسی گیس کا اشارہ ہے جو زمین پر صرف جاندار بناتے ہیں۔ یہ خبر پوری دنیا میں پھیل گئی۔ لیکن کئی دوسرے ماہرین نے اسی ڈیٹا کو دوبارہ جانچا اور کہا کہ یہ اشارہ اتنا مضبوط نہیں۔ کچھ کا خیال ہے کہ یہ سیارہ پانی کی دنیا ہونے کے بجائے گرم گیس کا ایک گولا بھی ہو سکتا ہے۔ کارل سیگن {کارل سے-گن} کہا کرتے تھے کہ غیر معمولی دعوے کے لیے غیر معمولی ثبوت چاہیے۔ یہی اصول ایک ایسے مہمان پر بھی لاگو ہوا جو دو ہزار سترہ میں اچانک ہمارے نظامِ شمسی میں آ نکلا۔"
+  },
+  {
+   "text_on_screen": "The visitor from another star",
+   "narration_ur": "انیس اکتوبر دو ہزار سترہ کو ہوائی کی ایک دوربین نے ایک ایسی چیز دیکھی جو کسی دوسرے ستارے کی طرف سے آئی تھی۔ یہ پہلی معلوم چیز تھی جو کسی دوسرے نظامِ شمسی سے ہمارے پاس سے گزری۔ اسے ہوائی زبان کا نام دیا گیا، اومواموا، یعنی دور سے آیا ہوا پہلا پیغام رساں۔ یہ لمبوتری تھی، شاید سگار جیسی یا پلیٹ جیسی، اور گھومتے ہوئے اس کی چمک بہت بدلتی تھی۔ سب سے عجیب بات یہ تھی کہ سورج سے دور جاتے ہوئے اس کی رفتار تھوڑی سی بڑھی، حالانکہ اس سے کوئی گیس نکلتی نظر نہیں آئی۔ ہارورڈ کے سائنسدان آوی لوب نے کہا کہ یہ کسی تہذیب کا بنایا ہوا روشنی سے چلنے والا بادبان بھی ہو سکتا ہے۔ زیادہ تر ماہرینِ فلکیات نے اس سے اتفاق نہیں کیا۔ دو ہزار تئیس میں ایک تحقیق نے کہا کہ برف میں پھنسی ہائیڈروجن گیس کا آہستہ آہستہ نکلنا، جو دوربین کو نظر نہیں آتی، اس رفتار کی وجہ ہو سکتا ہے۔ جولائی دو ہزار پچیس میں ایک تیسرا مہمان، تھری آئی اٹلس، آیا، اور دوربینوں نے دکھایا کہ وہ گیس اور گرد چھوڑتا ہوا ایک دم دار ستارہ ہے۔ یعنی ہر عجیب چیز ایلین نہیں ہوتی، لیکن ہر عجیب چیز کو غور سے دیکھنا ضرور چاہیے۔ تو اگر ایلینز ہیں، تو اب تک یہ خاموشی کیوں ہے؟",
+   "narration_roman": "",
+   "subtitle_en": [
+    "On 19 October 2017 a telescope in Hawaii spotted an object that had come from another star.",
+    "It was the first known object from another solar system to pass by us.",
+    "It was given a Hawaiian name, Oumuamua, meaning a messenger from afar arriving first.",
+    "It was elongated, perhaps like a cigar or a plate, and its brightness changed a lot as it tumbled.",
+    "The strangest thing was that it sped up slightly while moving away from the Sun, though no gas was seen coming off it.",
+    "Harvard scientist Avi Loeb said it could even be a light-powered sail built by a civilisation.",
+    "Most astronomers did not agree.",
+    "In 2023 a study said that hydrogen gas slowly escaping from its ice, invisible to telescopes, could explain the push.",
+    "In July 2025 a third visitor, 3I/ATLAS, arrived, and telescopes showed it is a comet giving off gas and dust.",
+    "So not everything strange is alien, but everything strange deserves a careful look.",
+    "So if aliens exist, why this silence so far?"
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Haleakala, Maui",
+        20.71,
+        -156.25,
+        "United States"
+       ]
+      ],
+      "title": "Pan-STARRS, Hawaii, 2017"
+     },
+     "at": 1
+    },
+    {
+     "card": {
+      "ur": "پہلا معلوم بین النجمی مہمان",
+      "en": "The first known interstellar object"
+     },
+     "at": 2
+    },
+    {
+     "commons": "File:Artist's impression of ʻOumuamua.jpg",
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "رفتار بڑھی، گیس نظر نہیں آئی",
+      "en": "Sped up, no gas seen"
+     },
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "روشنی کا بادبان؟",
+      "en": "A light sail?"
+     },
+     "at": 6
+    },
+    {
+     "card": {
+      "ur": "دو ہزار تئیس: ہائیڈروجن",
+      "en": "2023: escaping hydrogen"
+     },
+     "at": 8
+    },
+    {
+     "search": "3I/ATLAS comet Hubble",
+     "at": 9
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Interstellar visitor",
+    "ur": "دوسرے ستارے کا مہمان"
+   },
+   "feel": "تجسس سے بھرا۔ لوب کی رائے اور باقی سائنسدانوں کی رائے برابر انصاف سے۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پہلی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "خاموشی"
+    }
+   ],
+   "narration_say": "انیس اکتوبر دو ہزار سترہ کو ہوائی {ہوا-ئی} کی ایک دوربین نے ایک ایسی چیز دیکھی جو کسی دوسرے ستارے کی طرف سے آئی تھی۔ یہ پہلی معلوم چیز تھی جو کسی دوسرے نظامِ شمسی سے ہمارے پاس سے گزری۔ اسے ہوائی زبان کا نام دیا گیا، اومواموا {او-مو-آ-مو-آ}، یعنی دور سے آیا ہوا پہلا پیغام رساں۔ یہ لمبوتری تھی، شاید سگار جیسی یا پلیٹ جیسی، اور گھومتے ہوئے اس کی چمک بہت بدلتی تھی۔ سب سے عجیب بات یہ تھی کہ سورج سے دور جاتے ہوئے اس کی رفتار تھوڑی سی بڑھی، حالانکہ اس سے کوئی گیس نکلتی نظر نہیں آئی۔ ہارورڈ کے سائنسدان آوی لوب {آ-وی لوب} نے کہا کہ یہ کسی تہذیب کا بنایا ہوا روشنی سے چلنے والا بادبان بھی ہو سکتا ہے۔ زیادہ تر ماہرینِ فلکیات نے اس سے اتفاق نہیں کیا۔ دو ہزار تئیس میں ایک تحقیق نے کہا کہ برف میں پھنسی ہائیڈروجن گیس کا آہستہ آہستہ نکلنا، جو دوربین کو نظر نہیں آتی، اس رفتار کی وجہ ہو سکتا ہے۔ جولائی دو ہزار پچیس میں ایک تیسرا مہمان، تھری آئی اٹلس {تھری آئی اٹ-لس}، آیا، اور دوربینوں نے دکھایا کہ وہ گیس اور گرد چھوڑتا ہوا ایک دم دار ستارہ ہے۔ یعنی ہر عجیب چیز ایلین نہیں ہوتی، لیکن ہر عجیب چیز کو غور سے دیکھنا ضرور چاہیے۔ تو اگر ایلینز ہیں، تو اب تک یہ خاموشی کیوں ہے؟"
+  },
+  {
+   "text_on_screen": "Why the silence?",
+   "narration_ur": "اس خاموشی کے کئی جواب دیے گئے ہیں۔ ماہرِ معاشیات رابن ہینسن کا خیال ہے کہ زندگی سے خلائی تہذیب تک کے راستے میں ایک بڑی چھلنی ہے، جسے پار کرنا تقریباً ناممکن ہے۔ اگر یہ چھلنی ہمارے پیچھے ہے تو ہم خوش قسمت ہیں، اور اگر آگے ہے تو یہ ہمارے لیے خطرے کی گھنٹی ہے۔ انیس سو تہتر میں جان بال نے کہا کہ شاید ایلینز ہمیں دور سے دیکھ رہے ہیں، جیسے ہم چڑیا گھر میں جانوروں کو دیکھتے ہیں۔ چینی ادیب لیو سی شن نے اپنے ایک ناول میں ایک ڈراؤنا خیال پیش کیا کہ کائنات ایک اندھیرا جنگل ہے جہاں ہر تہذیب چھپ کر رہتی ہے۔ اور کچھ سائنسدان کہتے ہیں کہ شاید زمین جیسی جگہ اور عقل مند زندگی، دونوں بہت ہی نایاب ہیں۔ سچ یہ ہے کہ آج تک ایلینز کا کوئی ثبوت نہیں ملا، اور یہ بھی ثابت نہیں ہوا کہ وہ نہیں ہیں۔ فروری انیس سو نوے میں وائجر ون نے تقریباً چھ ارب کلومیٹر دور سے زمین کی تصویر لی، روشنی کا ایک ننھا سا نقطہ۔ کارل سیگن نے اسے ہلکا نیلا نقطہ کہا، اور یاد دلایا کہ ہم سب اور ہماری پوری تاریخ اسی ایک ذرے پر ہے۔ شاید کسی دن آسمان سے پھر کوئی سگنل آئے، اور اس بار وہ دوبارہ بھی آئے۔ آپ کیا سوچتے ہیں، کیا ہم اکیلے ہیں؟ اپنی رائے کمنٹ میں ضرور لکھیں۔ ایسی ہی سچی اور سائنسی کہانیوں کے لیے چینل کو سبسکرائب کریں اور گھنٹی کا بٹن دبا دیں۔ اگلی ویڈیو میں ملتے ہیں، اللہ حافظ۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Many answers have been given for this silence.",
+    "Economist Robin Hanson thinks there is a great filter on the road from life to a space civilisation, one that is almost impossible to pass.",
+    "If this filter is behind us we are lucky, and if it is ahead of us it is a warning bell.",
+    "In 1973 John Ball suggested that aliens may be watching us from afar, the way we watch animals in a zoo.",
+    "The Chinese writer Liu Cixin, in one of his novels, offered a frightening idea: the universe is a dark forest where every civilisation hides.",
+    "And some scientists say that perhaps places like Earth, and intelligent life, are both extremely rare.",
+    "The truth is that no proof of aliens has been found so far, and it has not been proven that they do not exist.",
+    "In February 1990 Voyager 1 photographed the Earth from about six billion kilometres away: a tiny dot of light.",
+    "Carl Sagan called it the pale blue dot, and reminded us that all of us and our whole history are on that one speck.",
+    "Perhaps one day a signal will come from the sky again, and this time it will come back.",
+    "What do you think, are we alone?",
+    "Please write your view in the comments.",
+    "For more true, science-based stories like this, subscribe to the channel and press the bell button.",
+    "See you in the next video, goodbye."
+   ],
+   "shots": [
+    {
+     "card": {
+      "ur": "بڑی چھلنی",
+      "en": "The Great Filter (Hanson)"
+     },
+     "at": 2
+    },
+    {
+     "card": {
+      "ur": "چڑیا گھر کا خیال، انیس سو تہتر",
+      "en": "The Zoo Hypothesis, 1973"
+     },
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "اندھیرا جنگل (ناول)",
+      "en": "The Dark Forest (a novel)"
+     },
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "نہ ثبوت ہاں کا، نہ ناں کا",
+      "en": "No proof either way"
+     },
+     "at": 7
+    },
+    {
+     "commons": "File:Pale Blue Dot.jpg",
+     "at": 8
+    },
+    {
+     "commons": "File:Webb's First Deep Field.jpg",
+     "at": 10
+    },
+    {
+     "card": {
+      "ur": "کیا ہم اکیلے ہیں؟",
+      "en": "Are we alone?"
+     },
+     "at": 11
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "The pale blue dot",
+    "ur": "ہلکا نیلا نقطہ"
+   },
+   "feel": "سوچ میں ڈوبا، نرم انداز۔ پیلے نیلے نقطے پر دھیما۔ آخر میں گرم جوشی سے الوداع۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "چھلنی"
+    },
+    {
+     "m": [
+      "slow",
+      "soft"
+     ],
+     "w": "نقطہ"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "حافظ"
+    }
+   ],
+   "narration_say": "اس خاموشی کے کئی جواب دیے گئے ہیں۔ ماہرِ معاشیات رابن ہینسن {را-بن ہین-سن} کا خیال ہے کہ زندگی سے خلائی تہذیب تک کے راستے میں ایک بڑی چھلنی ہے، جسے پار کرنا تقریباً ناممکن ہے۔ اگر یہ چھلنی ہمارے پیچھے ہے تو ہم خوش قسمت ہیں، اور اگر آگے ہے تو یہ ہمارے لیے خطرے کی گھنٹی ہے۔ انیس سو تہتر میں جان بال {جان بال} نے کہا کہ شاید ایلینز ہمیں دور سے دیکھ رہے ہیں، جیسے ہم چڑیا گھر میں جانوروں کو دیکھتے ہیں۔ چینی ادیب لیو سی شن {لیو سی-شن} نے اپنے ایک ناول میں ایک ڈراؤنا خیال پیش کیا کہ کائنات ایک اندھیرا جنگل ہے جہاں ہر تہذیب چھپ کر رہتی ہے۔ اور کچھ سائنسدان کہتے ہیں کہ شاید زمین جیسی جگہ اور عقل مند زندگی، دونوں بہت ہی نایاب ہیں۔ سچ یہ ہے کہ آج تک ایلینز کا کوئی ثبوت نہیں ملا، اور یہ بھی ثابت نہیں ہوا کہ وہ نہیں ہیں۔ فروری انیس سو نوے میں وائجر ون نے تقریباً چھ ارب کلومیٹر دور سے زمین کی تصویر لی، روشنی کا ایک ننھا سا نقطہ۔ کارل سیگن نے اسے ہلکا نیلا نقطہ کہا، اور یاد دلایا کہ ہم سب اور ہماری پوری تاریخ اسی ایک ذرے پر ہے۔ شاید کسی دن آسمان سے پھر کوئی سگنل آئے، اور اس بار وہ دوبارہ بھی آئے۔ آپ کیا سوچتے ہیں، کیا ہم اکیلے ہیں؟ اپنی رائے کمنٹ میں ضرور لکھیں۔ ایسی ہی سچی اور سائنسی کہانیوں کے لیے چینل کو سبسکرائب کریں اور گھنٹی کا بٹن دبا دیں۔ اگلی ویڈیو میں ملتے ہیں، اللہ حافظ۔",
+   "chapter": {
+    "n": 5,
+    "ur": "یہ خاموشی کیوں؟",
+    "en": "Why the silence?"
+   }
+  }
+ ],
+ "shorts": [
+  {
+   "title": "The 72-Second Signal From Space – 72 सेकंड का सिग्नल – بہتر سیکنڈ کا سگنل #Shorts",
+   "scenes": [
+    {
+     "image": "05b",
+     "text_on_screen": "Big Ear, Ohio – 1977",
+     "narration_ur": "پندرہ اگست انیس سو ستتر کی رات، امریکہ کی ایک ریڈیو دوربین آسمان کو سن رہی تھی۔",
+     "narration_roman": "",
+     "narration_say": "پندرہ اگست انیس سو ستتر کی رات، امریکہ کی ایک ریڈیو دوربین آسمان کو سن رہی تھی۔"
+    },
+    {
+     "image": "02c",
+     "text_on_screen": "72 seconds",
+     "narration_ur": "اچانک ستاروں کی طرف سے ایک سگنل آیا، جو بہتر سیکنڈ چلا اور آسمان کے عام شور سے تقریباً تیس گنا تیز تھا۔",
+     "narration_roman": "",
+     "narration_say": "اچانک ستاروں کی طرف سے ایک سگنل آیا، جو بہتر سیکنڈ چلا اور آسمان کے عام شور سے تقریباً تیس گنا تیز تھا۔"
+    },
+    {
+     "image": "01b",
+     "text_on_screen": "Wow!",
+     "narration_ur": "کچھ دن بعد سائنسدان جیری ایمن نے پرنٹ پر دائرہ لگایا اور لکھا: واؤ!",
+     "narration_roman": "",
+     "narration_say": "کچھ دن بعد سائنسدان جیری ایمن {جے-ری اے-من} نے پرنٹ پر دائرہ لگایا اور لکھا: واؤ!"
+    },
+    {
+     "image": "02b",
+     "text_on_screen": "Never again",
+     "narration_ur": "دوربین بار بار اسی جگہ کی طرف مڑی، مگر سگنل دوبارہ کبھی نہیں آیا۔",
+     "narration_roman": "",
+     "narration_say": "دوربین بار بار اسی جگہ کی طرف مڑی، مگر سگنل دوبارہ کبھی نہیں آیا۔"
+    },
+    {
+     "image": "02c",
+     "text_on_screen": "Still a mystery",
+     "narration_ur": "دو ہزار چوبیس میں ایک ٹیم نے قدرتی وجہ بتائی، مگر وہ بھی ابھی ثابت نہیں۔ آپ کے خیال میں یہ کیا تھا؟",
+     "narration_roman": "",
+     "narration_say": "دو ہزار چوبیس میں ایک ٹیم نے قدرتی وجہ بتائی، مگر وہ بھی ابھی ثابت نہیں۔ آپ کے خیال میں یہ کیا تھا؟"
+    }
+   ]
+  },
+  {
+   "title": "Did Aliens Build the Pyramids? – क्या एलियंस ने पिरामिड बनाए? – کیا اہرام ایلینز نے بنائے؟ #Shorts",
+   "scenes": [
+    {
+     "image": "10a",
+     "text_on_screen": "Giza, Egypt",
+     "narration_ur": "کچھ لوگ کہتے ہیں کہ مصر کے اہرام انسان نہیں بنا سکتا تھا، ایلینز نے بنائے۔",
+     "narration_roman": "",
+     "narration_say": "کچھ لوگ کہتے ہیں کہ مصر کے اہرام انسان نہیں بنا سکتا تھا، ایلینز نے بنائے۔"
+    },
+    {
+     "image": "10c",
+     "text_on_screen": "Workers' tombs, 1990",
+     "narration_ur": "لیکن انیس سو نوے میں اہرام کے قریب ان مزدوروں کی قبریں ملیں جنہوں نے یہ اہرام بنائے۔",
+     "narration_roman": "",
+     "narration_say": "لیکن انیس سو نوے میں اہرام کے قریب ان مزدوروں کی قبریں ملیں جنہوں نے یہ اہرام بنائے۔"
+    },
+    {
+     "image": "10d",
+     "text_on_screen": "Diary of Merer",
+     "narration_ur": "دو ہزار تیرہ میں میرر نامی افسر کی ڈائری ملی، جو بتاتی ہے کہ پتھر کشتیوں سے کیسے لایا گیا۔",
+     "narration_roman": "",
+     "narration_say": "دو ہزار تیرہ میں میرر {مے-رر} نامی افسر کی ڈائری ملی، جو بتاتی ہے کہ پتھر کشتیوں سے کیسے لایا گیا۔"
+    },
+    {
+     "image": "10e",
+     "text_on_screen": "Nazca, Peru",
+     "narration_ur": "پیرو کی نازکا لکیریں بھی مقامی لوگوں نے پتھر ہٹا کر بنائیں، رسی اور کھونٹیوں سے۔",
+     "narration_roman": "",
+     "narration_say": "پیرو کی نازکا {ناز-کا} لکیریں بھی مقامی لوگوں نے پتھر ہٹا کر بنائیں، رسی اور کھونٹیوں سے۔"
+    },
+    {
+     "image": "10f",
+     "text_on_screen": "Human hands",
+     "narration_ur": "پرانے انسانوں کی عقل کو کم نہ سمجھیں۔ یہ انسانی ہاتھوں کا کمال ہے۔",
+     "narration_roman": "",
+     "narration_say": "پرانے انسانوں کی عقل کو کم نہ سمجھیں۔ یہ انسانی ہاتھوں کا کمال ہے۔"
+    }
+   ]
+  },
+  {
+   "title": "Is There Life on Mars? – क्या मंगल पर जीवन है? – کیا مریخ پر زندگی ہے؟ #Shorts",
+   "scenes": [
+    {
+     "image": "12a",
+     "text_on_screen": "Mars",
+     "narration_ur": "آج مریخ ایک ٹھنڈا صحرا ہے، لیکن کبھی وہاں جھیلیں تھیں۔",
+     "narration_roman": "",
+     "narration_say": "آج مریخ ایک ٹھنڈا صحرا ہے، لیکن کبھی وہاں جھیلیں تھیں۔"
+    },
+    {
+     "image": "12c",
+     "text_on_screen": "Leopard spots, 2024",
+     "narration_ur": "دو ہزار چوبیس میں ناسا کی گاڑی کو ایک چٹان ملی، جس پر چیتے جیسے دھبے تھے۔",
+     "narration_roman": "",
+     "narration_say": "دو ہزار چوبیس میں ناسا کی گاڑی کو ایک چٹان ملی، جس پر چیتے جیسے دھبے تھے۔"
+    },
+    {
+     "image": "12d",
+     "text_on_screen": "Potential biosignature",
+     "narration_ur": "دو ہزار پچیس میں ناسا نے کہا کہ یہ زندگی کا ممکنہ نشان ہو سکتا ہے، مگر ابھی ثبوت نہیں۔",
+     "narration_roman": "",
+     "narration_say": "دو ہزار پچیس میں ناسا نے کہا کہ یہ زندگی کا ممکنہ نشان ہو سکتا ہے، مگر ابھی ثبوت نہیں۔"
+    },
+    {
+     "image": "13a",
+     "text_on_screen": "Europa",
+     "narration_ur": "مشتری کے چاند یوروپا کی برف کے نیچے زمین سے تقریباً دوگنا پانی ہو سکتا ہے۔",
+     "narration_roman": "",
+     "narration_say": "مشتری کے چاند یوروپا {یو-رو-پا} کی برف کے نیچے زمین سے تقریباً دوگنا پانی ہو سکتا ہے۔"
+    },
+    {
+     "image": "13e",
+     "text_on_screen": "Enceladus",
+     "narration_ur": "اور زحل کے چاند سے پانی کے فوارے خلا میں اچھلتے ہیں۔ کیا زندگی وہاں چھپی ہے؟",
+     "narration_roman": "",
+     "narration_say": "اور زحل کے چاند سے پانی کے فوارے خلا میں اچھلتے ہیں۔ کیا زندگی وہاں چھپی ہے؟"
+    }
+   ]
+  }
+ ]
+}

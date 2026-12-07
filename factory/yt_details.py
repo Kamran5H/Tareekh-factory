@@ -1,15 +1,22 @@
-"""Tareekh Ki Kahani - DETAILS (YouTube API, no browser clicking, fast).
+"""Video factory - DETAILS (YouTube API, no browser clicking, fast).
 You upload the video files in YouTube Studio by hand (any way, the title may be just the file name).
 DETAILS.bat then finds each video on the channel and fills in: title, description + chapters, tags, category, language,
 'not made for kids', 'altered content' (yes when Google Flow visuals are used), thumbnail, Urdu + English subtitles and the publish schedule.
 Videos it already finished are remembered (meta_done.json in each episode folder), so running it again is safe.
 Needs a Google 'OAuth client' file (client_secret.json) - the same one as for the Chestha channel works."""
-import os, sys, json, re, time, shutil, traceback, datetime as dt
+import datetime as dt
+import json
+import os
+import re
+import shutil
+import sys
+import traceback
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-import yt_upload as Y                                   # reuses: upload.txt reader, settings, schedule slots
+import channel
+import yt_upload as Y  # reuses: upload.txt reader, settings, schedule slots
 
 ROOT, READY = Y.ROOT, Y.READY
 CHANNEL_ID = Y.CHANNEL_ID
@@ -31,7 +38,7 @@ def norm(s): return re.sub(r"[\W_]+", "", (s or "").casefold())
 def find_secret():
     """client_secret.json: here, or copied from a sibling project folder (Chestha / Badrango) on the same drive."""
     if SECRET_F.exists(): return SECRET_F
-    skip = {"$recycle.bin", "system volume information", "program files", "moviecache", "recovery", "tareekh ki kahani"}
+    skip = {"$recycle.bin", "system volume information", "program files", "moviecache", "recovery", "tareekh ki kahani", channel.NAME.lower()}
     for sib in sorted(ROOT.parent.iterdir()) if ROOT.parent.exists() else []:
         if not sib.is_dir() or sib.name.lower() in skip: continue
         base = len(sib.parts)
@@ -50,14 +57,16 @@ def find_secret():
 
 def get_service():
     try:
-        import google.oauth2.credentials, google_auth_oauthlib.flow, googleapiclient.discovery
+        import google.oauth2.credentials
+        import google_auth_oauthlib.flow
+        import googleapiclient.discovery
     except ImportError:                                  # install the Google packages into THIS python, then go on
         import subprocess
         log("Installing the Google packages (one time, about a minute) ...")
         subprocess.call([sys.executable, "-m", "pip", "install", "--user", "google-api-python-client", "google-auth-oauthlib", "google-auth-httplib2"])
+    from google.auth.transport.requests import Request
     from google.oauth2.credentials import Credentials
     from google_auth_oauthlib.flow import InstalledAppFlow
-    from google.auth.transport.requests import Request
     from googleapiclient.discovery import build
     creds = None
     if TOKEN_F.exists():
@@ -90,14 +99,15 @@ def call(req):
 
 # ----------------------------------------------------------------------------- what is on the channel / what we know
 def channel_videos(yt):
-    """Reads Tareekh Ki Kahani by its channel id (works whichever channel of Sibghatuu the sign-in landed on)."""
-    items = call(yt.channels().list(part="id,snippet,contentDetails", id=CHANNEL_ID)).get("items", [])
-    if not items: sys.exit("  Channel Tareekh Ki Kahani could not be read.")
+    """Reads the channel by its id from CHANNEL.txt (or the channel you signed in with when no id is set)."""
+    q = dict(id=CHANNEL_ID) if CHANNEL_ID else dict(mine=True)
+    items = call(yt.channels().list(part="id,snippet,contentDetails", **q)).get("items", [])
+    if not items: sys.exit(f"  Channel {channel.NAME} could not be read.")
     ch = items[0]
     try:
         me = call(yt.channels().list(part="id,snippet", mine=True)).get("items", [])
-        if me and me[0]["id"] != CHANNEL_ID:
-            log(f"Note: signed in as channel '{me[0]['snippet']['title']}'; reading 'Tareekh Ki Kahani' by its id.")
+        if me and CHANNEL_ID and me[0]["id"] != CHANNEL_ID:
+            log(f"Note: signed in as channel '{me[0]['snippet']['title']}'; reading '{channel.NAME}' by its id.")
     except Exception: pass
     ids, tok = [], None
     uploads = ch["contentDetails"]["relatedPlaylists"]["uploads"]
@@ -115,7 +125,7 @@ def channel_videos(yt):
 def build_targets(skip):
     """Every long video and Short of every episode in 'Ready to Upload' with the text that belongs to it."""
     out = []
-    for d in sorted(READY.glob("tk[0-9][0-9][0-9]")):
+    for d in sorted(READY.glob(channel.GLOB)):
         if d.name in skip or not (d / "upload.txt").exists(): continue
         longs = list(d.glob("*.mp4"))
         if not longs: continue
@@ -125,7 +135,7 @@ def build_targets(skip):
         shorts = sorted((d / "Shorts").glob("*.mp4")) if (d / "Shorts").exists() else []
         for i, f in enumerate(shorts):
             sm = dict(meta); sm["title"] = f.stem[:100]
-            sm["desc"] = f"{re.sub(r'#Shorts', '', f.stem).strip(' -')} - full video on the channel.\n\n#Shorts #TareekhKiKahani"
+            sm["desc"] = f"{re.sub(r'#Shorts', '', f.stem).strip(' -')} - full video on the channel.\n\n#Shorts {channel.HASHTAG}"
             out.append(dict(ep=ep, dir=d, kind="short", name=f.stem, norm=norm(f.stem), index=i, meta=sm))
     return out
 

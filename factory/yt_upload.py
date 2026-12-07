@@ -1,18 +1,24 @@
-"""Tareekh Ki Kahani - AUTO UPLOADER (no API, no credit cost).
+"""Video factory - AUTO UPLOADER (no API, no credit cost).
 UPLOAD.bat opens a separate Chrome (profile in factory\\yt_chrome, sign in to Google once) and this script drives
 YouTube Studio exactly like a person: upload, title, description + chapters, tags, thumbnail, Urdu + English
 subtitles, schedule. Videos already uploaded are remembered (uploaded.json inside each episode folder)."""
-import os, json, re, sys, time, traceback, datetime as dt
+import datetime as dt
+import json
+import os
+import re
+import sys
+import time
+import traceback
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(Path(__file__).resolve().parent)); import paths
+sys.path.insert(0, str(Path(__file__).resolve().parent)); import paths; import channel
 READY = paths.READY
 DEBUG = ROOT / "yt_debug"
-CHANNEL_ID = "UCH8-mvkGTGLKKYIV4q1rX_Q"
+CHANNEL_ID = channel.CHANNEL_ID
 if (ROOT / "factory" / "channel.txt").exists():
     CHANNEL_ID = (ROOT / "factory" / "channel.txt").read_text().strip() or CHANNEL_ID
-UPLOAD_URL = f"https://studio.youtube.com/channel/{CHANNEL_ID}/videos/upload?d=ud"
+UPLOAD_URL = f"https://studio.youtube.com/channel/{CHANNEL_ID}/videos/upload?d=ud" if CHANNEL_ID else "https://studio.youtube.com/"
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 
@@ -304,7 +310,7 @@ def load_done(ep_dir, ep):
 def pending_episodes(only=None):
     """Episodes in 'Ready to Upload' that still have something to upload: long video and/or Shorts."""
     out = []; skip = skipped_episodes()
-    for d in sorted(READY.glob("tk[0-9][0-9][0-9]")):
+    for d in sorted(READY.glob(channel.GLOB)):
         if only and d.name != only: continue
         if d.name in skip and not only: continue
         longs = [x for x in d.glob("*.mp4")]
@@ -391,7 +397,7 @@ def upload_episode(page, ep, ep_dir, long_at, shorts_at, gap):
             if st.get("attached"):                       # the file is already in YouTube as a private draft: never upload it again
                 done["long"] = "draft:" + (st.get("vid") or "unknown"); done_f.write_text(json.dumps(done))
                 DRAFTS.append(f"{ep}  long video: {f.name}")
-    tag_line = "#Shorts #TareekhKiKahani"
+    tag_line = f"#Shorts {channel.HASHTAG}"
     for i, f in enumerate(sorted((ep_dir / "Shorts").glob("*.mp4")) if (ep_dir / "Shorts").exists() else []):
         if f.name in done: continue
         title = f.stem

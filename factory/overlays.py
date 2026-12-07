@@ -4,8 +4,10 @@
   * pencil sketch : the main person of a video is drawn in pencil (draw-in animation)
 Registries: factory/people.json and factory/places.json  (add new people / places there - key = the search title of the shot, lower case).
 """
-import json, math, shutil
+import json
+import shutil
 from pathlib import Path
+
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageOps
 
@@ -67,7 +69,8 @@ def lowerthird_png(name_en, name_ur, role_en, role_ur, years, dst):
 
 # ----------------------------------------------------------------------------- locator inset
 def locator_png(name_en, name_ur, lat, lon, half, dst, pw=560, ph=350):
-    import v2, mapanim
+    import mapanim
+    import v2
     W, H = v2.W, v2.H
     hh = half * 0.6
     pts = [[name_en, lat, lon], ["", lat + hh, lon + half], ["", lat - hh, lon - half]]

@@ -5,12 +5,18 @@ Phone folder layout (copy the phone's voice files into these):
   Phone recordings\\tk011\\long    (16 files, in the order you recorded)
   Phone recordings\\tk011\\short1  (6 files)   short2   short3
 Files are matched by NAME order (01, 02 ... or Recording (1), Recording (2) ...); if names are not numbered, by date."""
-import html, json, re, subprocess, sys
+import html
+import json
+import re
+import subprocess
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import channel
 import paths
+
 EPIS, RECS, PH = ROOT / "episodes", ROOT / "recordings", paths.PHONE
 AUDIO = {".m4a", ".mp3", ".wav", ".aac", ".ogg", ".opus", ".amr", ".3gp", ".mp4", ".wma", ".flac", ".webm"}
 
@@ -89,8 +95,8 @@ def script(ep):
     out.write_text(page, encoding="utf-8")
     web = ROOT / "phone"; web.mkdir(exist_ok=True)           # served by GitHub Pages: https://<user>.github.io/Tareekh-factory/phone/<ep>.html
     (web / f"{ep}.html").write_text(page, encoding="utf-8")
-    pages = sorted(f.stem for f in web.glob("tk[0-9][0-9][0-9].html"))
-    (web / "index.html").write_text('<!DOCTYPE html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tareekh phone recorder</title><body style="background:#14110d;color:#f3e6c8;font:20px sans-serif;padding:20px"><h2>Tareekh Ki Kahani - phone recorder</h2>' + "".join(f'<p><a style="color:#e8c15a" href="{e}.html">Record {e}</a></p>' for e in pages), encoding="utf-8")
+    pages = sorted(f.stem for f in web.glob(channel.GLOB + ".html"))
+    (web / "index.html").write_text('<!DOCTYPE html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + html.escape(channel.NAME) + ' - phone recorder</title><body style="background:#14110d;color:#f3e6c8;font:20px sans-serif;padding:20px"><h2>' + html.escape(channel.NAME) + ' - phone recorder</h2>' + "".join(f'<p><a style="color:#e8c15a" href="{e}.html">Record {e}</a></p>' for e in pages), encoding="utf-8")
     print("Phone recorder page:", out, "and", web / f"{ep}.html")
 
 
@@ -146,6 +152,6 @@ def import_ep(ep):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) < 3 or sys.argv[1] not in ("script", "import") or not re.fullmatch(r"tk\d{3}", sys.argv[2]):
+    if len(sys.argv) < 3 or sys.argv[1] not in ("script", "import") or not channel.is_ep(sys.argv[2]):
         sys.exit(__doc__)
     (script if sys.argv[1] == "script" else import_ep)(sys.argv[2])

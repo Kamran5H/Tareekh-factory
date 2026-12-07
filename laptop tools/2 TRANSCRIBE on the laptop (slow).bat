@@ -1,4 +1,4 @@
-title Tareekh Ki Kahani - TRANSCRIBE (what you really said)
+title Explanation Videos - TRANSCRIBE (what you really said)
 @echo off
 chcp 65001 >nul
 set PYTHONIOENCODING=utf-8

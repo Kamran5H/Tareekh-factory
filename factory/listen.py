@@ -10,13 +10,18 @@ Writes into  Flow\\tkNNN\\ :
   transcript.json  - the same for Claude (used to write spoken_ur / spoken_en and the Flow prompts)
 Nothing is rendered and no script is changed.
 """
-import json, re, shutil, sys
+import json
+import re
+import shutil
+import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 ROOT = HERE.parent
+import channel
 import paths
+
 EPIS, RECS, FLOW = ROOT / "episodes", ROOT / "recordings", paths.FLOW
 
 
@@ -28,7 +33,7 @@ def main():
     arg = next((a for a in sys.argv[1:] if re.search(r"\d", a)), "")
     if not arg:
         arg = input("Which video number? (example 16): ").strip()
-    ep = "tk" + re.sub(r"\D", "", arg).zfill(3)
+    ep = channel.ep(arg)
     jf = EPIS / f"{ep}.json"
     if not jf.exists(): print(f"  {jf.name} not found in episodes\\ - is the script saved?"); return 1
     data = json.loads(jf.read_text(encoding="utf-8"))
@@ -38,7 +43,8 @@ def main():
     gone = [i for i in range(1, len(scenes) + 1) if i not in have]
     if not have:
         print(f"  No recordings found in recordings\\{ep}\\ (record with RECORD, or import the phone files first)."); return 1
-    import v2, transcribe
+    import transcribe
+    import v2
     if not transcribe.ON: print("  TK_TRANSCRIBE=0 is set - listening is switched off."); return 1
     work = paths.WORK / f"{ep}_listen"; work.mkdir(parents=True, exist_ok=True)
     out = FLOW / ep; out.mkdir(parents=True, exist_ok=True)

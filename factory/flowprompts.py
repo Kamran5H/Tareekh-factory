@@ -43,6 +43,12 @@ def add_flow_shots(ep, data, force=False):
     if not items and not co: return 0
     has = any(sh.get("flow") is not None for sc in data["scenes"] for sh in sc.get("shots", []))
     if has and not force: return 0
+    # Freeze the picture names (01a, 01b ...) BEFORE inserting: otherwise every later shot of the scene gets a new
+    # letter, the Shorts' "image": "05b" points at another picture, and an old downloaded 05c.jpg is reused wrongly.
+    for si, sc in enumerate(data["scenes"], 1):
+        for k, x in enumerate(sc.get("shots", [])):
+            if isinstance(x, dict) and x.get("flow") is None:
+                x.setdefault("img", f"{si:02d}{chr(97 + k)}")
     for sc in data["scenes"]: sc["shots"] = [x for x in sc.get("shots", []) if x.get("flow") is None]
     if co and (force or not data.get("cold_open")):
         data["cold_open"] = co
@@ -51,10 +57,10 @@ def add_flow_shots(ep, data, force=False):
         if not 1 <= s <= len(data["scenes"]): print(f"  prompt {n:02d}: there is no scene {s} - skipped"); continue
         sh = data["scenes"][s - 1].setdefault("shots", [])
         if s == 1 and j <= 1:
-            sh.insert(0, {"flow": n, "at": 1})
+            sh.insert(0, {"flow": n, "at": 1, "img": f"{s:02d}f{n:02d}"})
         else:
             pos = max([i + 1 for i, x in enumerate(sh) if (x.get("at") or 0) <= j] or [0])
-            sh.insert(pos, {"flow": n, "at": j})
+            sh.insert(pos, {"flow": n, "at": j, "img": f"{s:02d}f{n:02d}"})
         n_added += 1
     return n_added
 

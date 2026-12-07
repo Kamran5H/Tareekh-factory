@@ -6,8 +6,9 @@ light sharpening is used instead.
 """
 import os
 from pathlib import Path
-from PIL import Image, ImageFilter
+
 import numpy as np
+from PIL import Image, ImageFilter
 
 MODELS = Path(__file__).resolve().parent / "models"
 URLS = {2: "https://github.com/Saafke/FSRCNN_Tensorflow/raw/master/models/FSRCNN_x2.pb",

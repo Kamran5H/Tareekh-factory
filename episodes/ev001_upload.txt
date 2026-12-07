@@ -1,0 +1,95 @@
+EV001 - UPLOAD DETAILS  (topic: Aliens - are we alone? What is proven, what is myth, where science is searching)
+===========================================================
+
+TITLE (best, already used as the file name)
+Are We Alone? The Truth About Aliens – क्या हम अकेले हैं? – کیا ہم اکیلے ہیں؟
+
+OTHER TITLE OPTIONS
+2. The 72-Second Signal From Space – 72 सेकंड का रहस्य – بہتر سیکنڈ کا راز
+3. Roswell, Area 51 and the Truth About UFOs – एलियंस का सच – ایلینز کا سچ
+4. Where Are the Aliens? The Fermi Paradox – एलियंस कहाँ हैं? – ایلینز کہاں ہیں؟
+5. Life Beyond Earth: Mars, Europa and Webb – पृथ्वी से बाहर जीवन – زمین سے باہر زندگی
+
+THUMBNAIL
+Made by RENDER: big Urdu words کیا ہم اکیلے ہیں؟ + "ARE WE ALONE?" + "واؤ سگنل · روزویل · مریخ · جیمز ویب".
+Idea for Flow / Nano Banana: a lonely giant radio dish at night under the Milky Way, one thin green signal line rising
+to the stars; dark blue and black with a cold green glow. No alien faces, no flags, no real people.
+
+DESCRIPTION  (paste; replace the CHAPTERS block with the file ev001_chapters.txt made by RENDER)
+-----------------------------------------------------------
+On 15 August 1977 a radio telescope in Ohio caught a 72-second signal from the stars, and a scientist wrote "Wow!" on the printout. It never came back. Are we alone? This documentary separates proof from myth: the Fermi paradox, the Drake equation, the Wow! signal, the Arecibo message, Roswell, Area 51, the Tic Tac UFO and the Pentagon reports, the pyramid builders, 6,000+ exoplanets, the leopard-spot rock on Mars, the oceans of Europa and Enceladus, James Webb and K2-18b, 'Oumuamua and 3I/ATLAS.
+१९७७ में अमेरिका की एक रेडियो दूरबीन ने तारों की तरफ़ से ७२ सेकंड का एक सिग्नल पकड़ा, जो फिर कभी नहीं आया। क्या हम ब्रह्मांड में अकेले हैं? इस डॉक्यूमेंट्री में देखिए एलियंस के बारे में क्या साबित है, क्या सिर्फ़ कहानी है, और विज्ञान आज उन्हें कहाँ ढूँढ रहा है।
+انیس سو ستتر میں امریکہ کی ایک ریڈیو دوربین نے ستاروں کی طرف سے بہتر سیکنڈ کا ایک سگنل پکڑا، جو پھر کبھی نہیں آیا۔ کیا ہم کائنات میں اکیلے ہیں؟ اس دستاویزی فلم میں دیکھیے کہ ایلینز کے بارے میں کیا ثابت ہے، کیا صرف کہانی ہے، اور سائنس آج انہیں کہاں ڈھونڈ رہی ہے۔
+
+CHAPTERS
+(paste from ev001_chapters.txt)
+
+SOURCES (main)
+- Wow! signal: J. Ehman, "The Big Ear Wow! Signal - What We Know and Don't Know" (Big Ear Radio Observatory / NAAPO): https://www.bigear.org/Wow30th/wow30th.htm
+- Méndez et al. 2024, "Arecibo Wow! I" (natural explanation, a hypothesis): https://arxiv.org/abs/2408.08513
+- Fermi paradox: E. M. Jones, "Where is everybody? An account of Fermi's question" (Los Alamos, 1985): https://www.osti.gov/biblio/5746675
+- Project Ozma and the Drake equation: SETI Institute: https://www.seti.org/drake-equation-index
+- Arecibo message 1974; Voyager Golden Record (NASA JPL): https://voyager.jpl.nasa.gov/golden-record/
+- Roswell: US Air Force, "The Roswell Report: Fact vs. Fiction in the New Mexico Desert" (1995) and "The Roswell Report: Case Closed" (1997)
+- Area 51 and the U-2: CIA history released 2013 (National Security Archive): https://nsarchive2.gwu.edu/NSAEBB/NSAEBB434/
+- ODNI, "Preliminary Assessment: Unidentified Aerial Phenomena" (25 June 2021): https://www.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf
+- AARO, Report on the Historical Record of U.S. Government Involvement with UAP, Vol. 1 (March 2024): https://www.aaro.mil
+- Giza workers' tombs (Hawass, Lehner / AERA) and the Diary of Merer (P. Tallet, Wadi al-Jarf, 2013)
+- Nazca lines: UNESCO World Heritage: https://whc.unesco.org/en/list/700/
+- Exoplanets: NASA Exoplanet Archive; NASA, 6,000 confirmed planets (Sept 2025); Nobel Prize in Physics 2019
+- Perseverance, Cheyava Falls / Sapphire Canyon: NASA (10 Sept 2025); Hurowitz et al., Nature (2025)
+- Europa Clipper and Cassini at Enceladus (NASA); Postberg et al., Nature (2023), phosphates
+- K2-18b: NASA Webb (Sept 2023); Madhusudhan et al. (April 2025) and later re-analyses
+- 'Oumuamua: Meech et al., Nature (2017); Micheli et al., Nature (2018); Bergner & Seligman, Nature (2023); 3I/ATLAS (NASA, 2025)
+- Great Filter (R. Hanson); Zoo hypothesis (J. Ball, Icarus, 1973); Pale Blue Dot (NASA, 1990)
+
+#Aliens #FermiParadox #WowSignal #Space #ExplanationVideos
+
+TAGS (15)
+aliens, are we alone, fermi paradox, wow signal, drake equation, roswell, area 51, ufo truth, life on mars, europa, enceladus, james webb telescope, oumuamua, aliens urdu, urdu documentary
+
+PINNED COMMENT
+آپ کے خیال میں واؤ سگنل کیا تھا: کسی کا پیغام، یا کوئی قدرتی چیز؟ اور کیا ہم کائنات میں اکیلے ہیں؟
+What do you think the Wow! signal was: a message or something natural? And are we alone? Main sources: Big Ear (Ehman), ODNI 2021, AARO 2024, NASA, Nature. Full list in the description.
+
+SUBTITLES TO UPLOAD (YouTube Studio > Subtitles > Add language)
+- Urdu: ev001_subtitles_Urdu.srt
+- English: ev001_subtitles_English.srt
+
+FACT-CHECK TABLE
+Claim | Source | Confidence
+Wow! signal 15 Aug 1977, Big Ear (Ohio State, Delaware OH), 72 s (beam transit), ~30x background ("6EQUJ5"), near 1420 MHz, Sagittarius; Ehman circled it and wrote "Wow!" days later; never repeated | Big Ear / NAAPO (Ehman); Wikipedia | high
+2024 natural explanation (hydrogen cloud brightened by a transient source) is a hypothesis | Méndez et al. 2024 (arXiv) | high that it was proposed; cause unproven
+Hubble Deep Field Dec 1995, 10 days, ~3,000 galaxies, size like a tennis ball at 100 m | NASA / STScI | high
+Milky Way 100-400 billion stars; most stars have planets | NASA | high
+Fermi, summer 1950, Los Alamos lunch, "Where is everybody?" (wording as recalled later) | Jones 1985 (LANL) | high (said "as the story goes")
+Fermi led the first nuclear reactor (Chicago Pile-1, 1942); Nobel 1938 | Britannica | high
+Galaxy ~13 billion years old; colonisation in a few tens of millions of years (estimate) | Fermi-paradox literature | medium (estimate)
+Project Ozma 1960, Green Bank, 26 m (85 ft) Tatel telescope, Tau Ceti + Epsilon Eridani, ~150 hours, nothing found | NRAO; SETI Institute | high
+Drake equation, Green Bank meeting 1961; answer ranges from ~1 to millions | SETI Institute | high
+Arecibo message 16 Nov 1974, 1,679 bits, numbers / DNA / human / solar system, towards M13 ~25,000 ly | Cornell / NAIC; Wikipedia | high
+Voyager Golden Records 1977, greetings in 55 languages incl. Urdu | NASA JPL | high
+Hawking (2010) warned that contact could be dangerous | widely reported (Discovery Channel, 2010) | high (paraphrase)
+Roswell: debris found June 1947 by Mac Brazel; 8 July RAAF "flying disc" release; same evening Gen. Ramey: weather balloon; late-1970s revival; USAF 1994/95: Project Mogul; 1997: test dummies | USAF reports | high
+Area 51 ~130 km N of Las Vegas; CIA history released 2013 acknowledges it; built 1955 for the U-2; U-2 above 60,000 ft (18 km); many 1950s-60s UFO reports were U-2/OXCART flights | CIA history (NSA Archive, 2013) | high
+Nimitz, 14 Nov 2004, white ~40 ft (12 m) Tic Tac-shaped object, no wings; FLIR video NYT Dec 2017, DoD release Apr 2020 | DoD; NYT | high (given as the pilots' account)
+ODNI June 2021: 144 reports, 1 explained (balloon), 18 incidents with unusual movement, sensor / observer error possible, no evidence of aliens | ODNI 2021 | high
+AARO March 2024: no evidence of extraterrestrial technology | AARO Vol. 1 | high
+Giza workers' tombs found 1990; signs of heavy labour and treated fractures | Hawass / AERA | high
+Wadi al-Jarf papyri 2013 (oldest inscribed papyri); Diary of Merer: limestone by boat for the Great Pyramid | Tallet; Smithsonian | high
+Nazca lines c. 500 BCE - 500 CE, made by moving reddish stones; replicated with rope and stakes (Nickell, 1982) | UNESCO; Nickell | high
+First exoplanets 1992 (pulsar, Wolszczan & Frail); 51 Peg b 1995 (Mayor & Queloz, Nobel 2019); Kepler 2009; 6,000+ confirmed by Sept 2025 | NASA; Nobel | high
+TRAPPIST-1 ~40 ly, seven Earth-sized planets, several in the habitable zone | NASA 2017 | high
+Perseverance landed in Jezero 18 Feb 2021; Cheyava Falls leopard spots July 2024; NASA "potential biosignature" 10 Sept 2025, not proof; Mars Sample Return uncertain | NASA; Nature 2025 | high
+Europa ocean (Galileo), ~2x Earth's oceans (NASA estimate); Europa Clipper launched 14 Oct 2024, arrival 2030 | NASA | high
+Enceladus plumes hundreds of km; Cassini found water, salts, organics, hydrogen; phosphorus 2023 | NASA; Postberg et al. 2023 | high
+JWST launched Dec 2021; K2-18b ~124 ly, methane + CO2 (2023); April 2025 DMS hint (Cambridge) disputed by re-analyses; some say not a water world | NASA; Madhusudhan 2025; later papers | high (dispute stated)
+"Extraordinary claims require extraordinary evidence" | Carl Sagan, Cosmos (1980) | high
+'Oumuamua 19 Oct 2017, Pan-STARRS Hawaii; first known interstellar object; name meaning; elongated; non-gravitational acceleration, no gas seen; Loeb light-sail idea; 2023 hydrogen explanation; 3I/ATLAS (July 2025) is a comet | Nature 2017 / 2018 / 2023; NASA | high
+Great Filter (Hanson); Zoo hypothesis (Ball, 1973); Dark Forest (Liu Cixin, novel, 2008); Rare Earth idea | primary texts | high
+Pale Blue Dot 14 Feb 1990, ~6 billion km, named by Carl Sagan | NASA | high
+
+NOTES FOR THE RECORDING
+- Scene 1 is the hook: read slowly; take a breath after "سگنل دوبارہ کبھی نہیں آیا".
+- Names have a sound guide in the recorder (narration_say). Numbers are already written as words.
+- Google Flow prompts are written AFTER the recording (tell Claude or Kilo: "transcribed ev001").

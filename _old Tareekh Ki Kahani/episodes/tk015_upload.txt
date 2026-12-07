@@ -1,0 +1,73 @@
+TK015 - UPLOAD DETAILS  (topic: special story - The beginning of surgery in the world)
+===========================================================
+
+TITLE (best, already used as the file name)
+The First Surgery in History – सर्जरी की शुरुआत – سرجری کی شروعات
+
+OTHER TITLE OPTIONS
+2. 31,000-Year-Old Surgery: How It All Began – ३१,००० साल पुरानी सर्जरी – اکتیس ہزار سال پرانی سرجری
+3. The World's First Dentists Were in Balochistan – दुनिया के पहले दाँतों के डॉक्टर – دنیا کے پہلے دانتوں کے ڈاکٹر
+4. From Stone Knife to Robot: History of Surgery – पत्थर से रोबोट तक – پتھر کے چاقو سے روبوٹ تک
+5. Sushruta and Al-Zahrawi: Fathers of Surgery – सुश्रुत और अल-ज़हरावी – سشروت اور الزہراوی
+
+THUMBNAIL
+Made by RENDER.bat: big Urdu words سرجری کی شروعات + "THE FIRST SURGERY" + "۳۱ ہزار سال · مہر گڑھ · سشروت · الزہراوی".
+(No blood or wound photos. Instruments, manuscripts, portraits, maps, places only.)
+
+DESCRIPTION  (paste; replace the CHAPTERS block with the file tk015_chapters.txt made by RENDER.bat)
+-----------------------------------------------------------
+Where did surgery begin? 31,000 years ago in a cave in Borneo, a child's leg was surgically removed and the child survived. Nine thousand years ago at Mehrgarh in Balochistan, people drilled teeth with flint drills. This documentary follows surgery from the Stone Age to the Edwin Smith Papyrus of Egypt, Hammurabi's laws for surgeons, Sushruta's nose surgery, al-Zahrawi's 200 instruments in Cordoba, Ambroise Paré, Ether Day 1846, Joseph Lister's antiseptic surgery and the first heart transplant of 1967.
+सर्जरी कहाँ से शुरू हुई? ३१,००० साल पहले बोर्नियो की एक गुफ़ा में एक बच्चे की टांग काटी गई और बच्चा बच गया। ९,००० साल पहले बलूचिस्तान के मेहरगढ़ में दाँतों में छेद किए जाते थे। इस डॉक्यूमेंट्री में मिस्र का पपाइरस, हम्मूराबी का क़ानून, सुश्रुत की नाक की सर्जरी, अल-ज़हरावी के औज़ार, ईथर डे १८४६, लिस्टर और १९६७ का पहला दिल का ट्रांसप्लांट शामिल है।
+سرجری کہاں سے شروع ہوئی؟ اکتیس ہزار سال پہلے بورنیو کے ایک غار میں ایک بچے کی ٹانگ کاٹی گئی اور بچہ بچ گیا۔ نو ہزار سال پہلے بلوچستان کے مہر گڑھ میں دانتوں میں سوراخ کیے جاتے تھے۔ اس دستاویزی فلم میں مصر کا پیپائرس، حمورابی کا قانون، سشروت کی ناک کی سرجری، الزہراوی کے دو سو اوزار، ایمبروز پیرے، ایتھر ڈے ۱۸۴۶، جوزف لسٹر اور ۱۹۶۷ کی پہلی دل کی پیوند کاری شامل ہیں۔
+
+CHAPTERS
+(paste from tk015_chapters.txt)
+
+SOURCES (main)
+- Maloney et al., "Surgical amputation of a limb 31,000 years ago in Borneo", Nature 609 (2022): https://www.nature.com/articles/s41586-022-05160-8
+- Coppa et al., "Early Neolithic tradition of dentistry" (Mehrgarh), Nature 440 (2006): https://www.nature.com/articles/440755a
+- Edwin Smith Papyrus (Wikipedia; Breasted 1930 translation, University of Chicago): https://en.wikipedia.org/wiki/Edwin_Smith_Papyrus
+- Code of Hammurabi laws 215-218 (Open Richly Annotated Cuneiform Corpus, UPenn): https://oracc.museum.upenn.edu/asbp/ninmed/surgery/informationfromtexts/index.html
+- Sushruta Samhita (Wikipedia; World History Encyclopedia; PMC11000756); Cowasjee 1794 (Royal College of Physicians; British Library)
+- Al-Zahrawi and Kitab al-Tasrif (Wikipedia; Hamarneh, Project Gutenberg 26038)
+- Ambroise Paré (PMC2605308; Science Museum Group); Hanaoka Seishu (Izuo 2004, Breast Cancer); Ether Day (Massachusetts General Hospital)
+- Joseph Lister and The Lancet 1867 (JSTOR Daily); Christiaan Barnard (Britannica; PMC4200566)
+
+#Surgery #HistoryOfMedicine #Mehrgarh #TareekhKiKahani #Urdu
+
+TAGS (15)
+history of surgery, first surgery in history, surgery history urdu, mehrgarh dentistry, sushruta, al zahrawi, abulcasis, edwin smith papyrus, code of hammurabi, ether day 1846, joseph lister, first heart transplant, medical history urdu, tareekh ki kahani, urdu documentary
+
+PINNED COMMENT
+آپ کو سب سے زیادہ کس بات نے حیران کیا: مہر گڑھ کے نو ہزار سال پرانے دانتوں کے ڈاکٹر، سشروت کی ناک کی سرجری، یا الزہراوی کے اوزار؟
+What surprised you most: the 9,000-year-old dentists of Mehrgarh, Sushruta's nose surgery or al-Zahrawi's instruments? Main sources: Nature (2022, 2006), the Edwin Smith Papyrus, the Code of Hammurabi, the Sushruta Samhita, al-Zahrawi's al-Tasrif. Full list in the description.
+
+SUBTITLES TO UPLOAD (YouTube Studio > Subtitles > Add language)
+- Urdu: tk015_subtitles_Urdu.srt
+- English: tk015_subtitles_English.srt
+
+FACT-CHECK TABLE
+Claim | Source | Confidence
+Borneo (Liang Tebo) skeleton, lower left leg surgically amputated at least 31,000 years ago; survived 6-9 years; found 2020; Nature 2022 | Nature 609:547-551; SCU, UWA, Sydney Uni press releases | high
+Mehrgarh: 11 drilled molars from 9 adults, 7,500-9,000 years old, flint drill tips, probably bow drill; Nature 2006 | Coppa et al. Nature 440; NBC/AP; NYT via Hinduism Today | high ("probably" for the bow drill)
+Ensisheim: ~7,000-year-old burial, man of about 50, two healed trepanation holes; older eastern European claims | Archaeology magazine 1997; Nature 1998 (Lillie); Guinness | high; "first date debated" said in the script
+Edwin Smith Papyrus c. 1600 BCE, maybe a copy of an older text; 4.68 m; 48 cases; 14 "not to be treated"; bought by Edwin Smith in Luxor 1862; Imhotep link is speculation | Wikipedia (Allen); Breasted 1930; University at Buffalo | high
+Hammurabi c. 1750 BCE; law 215: 10 shekels; 217: slave 2 shekels; 218: death or lost eye -> hand cut off | ORACC (Roth 1995); Hunt sourcebook; History.com | high
+Sushruta linked to Kashi/Varanasi; name means "renowned"; 184 chapters, 1,120 illnesses; about 300 procedures; 101 blunt + 20 sharp instruments; date disputed (6th c. BCE tradition vs present form by ~500 CE) | Google Arts & Culture (National Council of Science Museums); PMC11000756; World History Encyclopedia; Wikipedia (Meulenbeld) | medium-high (date given as disputed)
+Nose cutting as punishment; leaf measurement; cheek/forehead flap | World History Encyclopedia; Sushruta Samhita (Bhishagratna) | high
+Cowasjee 1794 near Pune; Gentleman's Magazine Oct 1794; Carpue first British operation 22 Oct 1814 | Royal College of Physicians; British Library; Hektoen International | high
+Sushruta Samhita translated into Arabic in the 8th century (Kitab-ul-Susrud) | Google Arts & Culture (National Council of Science Museums) | medium
+Al-Zahrawi 936-1013, Madinat al-Zahra near Cordoba; al-Tasrif 30 volumes, c. 1000, ~50 years; last volume surgery; surgery "highest" branch; 200+ instruments, some his own | Wikipedia (Al-Zahrawi; Al-Tasrif); Hamarneh (Gutenberg) | high
+Gerard of Cremona translated the surgery into Latin (Toledo, 12th c.); standard European textbook for centuries | Hamarneh (Gutenberg); Wikipedia | high
+Paré ran out of boiling oil (1536/1537), egg yolk + rose oil + turpentine; ligature instead of cautery; "I bandaged him, God healed him" | PMC2605308; PMC3609990; Science Museum Group; Wikipedia | high (year given as 1536 or 1537)
+Hanaoka: ~20 years developing tsusensan; 13 Oct 1804, 60-year-old woman, breast cancer; 150+ such operations | Izuo 2004 (Breast Cancer 11:319); Hektoen; Al Jazeera | high
+Japan isolated, news did not spread abroad | general history (sakoku); Al Jazeera ("almost 50 years before... in the West") | medium
+Ether Day 16 Oct 1846, Morton (dentist), patient Gilbert Abbott, surgeon John Collins Warren, neck tumour, Ether Dome | Massachusetts General Hospital; Linda Hall Library; Wikipedia | high
+Semmelweis 1847 handwashing, ignored; Lister, Glasgow, carbolic acid, The Lancet 1867, Pasteur's germ theory, opposition | PBS (Markel); JSTOR Daily; EBSCO; Wikipedia | high
+First heart transplant 3 Dec 1967, Barnard, Groote Schuur, Cape Town; Washkansky lived 18 days; donor a 25-year-old accident victim; later patients 13 and 23-24 years | Britannica; PMC6062759; PMC4200566; PMC5595402 | high
+Robot-assisted keyhole surgery today | general knowledge (da Vinci system) | high
+
+NOTES FOR THE RECORDING
+- Scene 3 (Mehrgarh) is about our own Balochistan: say it with pride, but keep the numbers clear.
+- Scene 6: read the punishment ("hand cut off") slowly and seriously.
+- Scene 7: the date of the Sushruta Samhita is disputed. Read both views in the same neutral voice.

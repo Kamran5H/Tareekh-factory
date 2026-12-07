@@ -1,6 +1,8 @@
 """Makes two short Hindi voice samples (male, female) and plays the male one."""
-import asyncio, os
+import asyncio
+import os
 from pathlib import Path
+
 import edge_tts
 
 OUT = Path(__file__).resolve().parent.parent / "Voice Samples"; OUT.mkdir(exist_ok=True)

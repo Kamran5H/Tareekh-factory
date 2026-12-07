@@ -1,11 +1,14 @@
 """Makes a cover picture (1080x1920) for every Short that is already in "Ready to Upload"."""
-import json, sys
+import json
+import sys
 from pathlib import Path
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import channel
 import render
 
 n = 0
-for e in sorted(render.EPIS.glob("tk*.json")):
+for e in sorted(render.EPIS.glob(channel.GLOB + ".json")):
     data = json.loads(e.read_text(encoding="utf-8")); ep = e.stem
     sh_dir = render.READY / ep / "Shorts"
     if not sh_dir.exists(): continue

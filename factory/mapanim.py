@@ -7,8 +7,11 @@ In an episode:  {"map": {"places": [["Badakhshan", 36.7, 70.8], ["Egypt", 26.8, 
 Land, sea, lakes, big rivers and today's borders are drawn; the country of every place (4th value) is filled lightly and outlined in gold.
 Map shapes: Natural Earth (public domain), factory/world_map.json.
 """
-import json, math, shutil
+import json
+import math
+import shutil
 from pathlib import Path
+
 from PIL import Image, ImageDraw
 
 _W = [None]

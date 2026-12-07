@@ -1,4 +1,4 @@
-title Tareekh Ki Kahani - RENDER
+title Explanation Videos - RENDER
 @echo off
 chcp 65001 >nul
 set PYTHONIOENCODING=utf-8
