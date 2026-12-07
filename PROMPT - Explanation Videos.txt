@@ -172,7 +172,7 @@ RULES FOR THE SERIES
 - One topic per video, never repeated (TOPICS_DONE.txt). "Part 2" only after Part 1.
 - Original writing only (YouTube's rules on mass-produced content).
 - Change ONLY what is needed; never touch finished episodes; test before saying it works.
-- Code lives in Kamran's GitHub (Kamran5H). Commit episode files; push only when asked.
+- Code lives in Kamran's GitHub (Kamran5H). Commit episode files; each commit is synced to GitHub automatically (never push to origin).
 
 SOUND (done by the factory)
 Clear voice (no reverb), noise removed, pauses longer than 0.5 s cut to about 0.4 s, soft documentary music that rises

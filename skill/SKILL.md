@@ -19,7 +19,8 @@ Channel name, Urdu watermark, hashtag, channel id and the video prefix (`ev` -> 
   `laptop tools\` (same TRANSCRIBE/RENDER on the laptop, slow).
 - Git: `git --git-dir=D:\Explanation-Videos.git` (core.worktree = the Drive `_factory`). Branch `explanation-videos`.
   Remote `mine` = Kamran5H/Tareekh-factory (his GitHub). `origin` = Sibghat's old repo: never push there.
-  Never push without the user's yes.
+  Every commit on explanation-videos is pushed to `mine` automatically (post-commit hook in the git-dir);
+  never push anything else and never to `origin`. GitHub CI (tests + checker) must stay green.
 - ALL writing rules (language, hook, research, safety, JSON format, Flow prompt format) are in
   `_factory\PROMPT - Explanation Videos.txt`. Read it in full before any script, check or prompt work. It wins over memory.
 
@@ -36,7 +37,7 @@ Claude cannot press Run in Colab: the user runs the boxes; Claude reads the resu
    mismatches, Arabic letters, digits, wrong sound guides, copied scenes, invented Commons files, broken Shorts
    pictures, a photo on the hook sentence, too-short scripts and an unreadable upload file). Facts it cannot check:
    re-read every number, name and date against the sources yourself.
-4. Update `TOPICS_DONE.txt` and `VIDEO_STATUS.txt`. Commit (git-dir above; no push unless asked).
+4. Update `TOPICS_DONE.txt` and `VIDEO_STATUS.txt`. Commit (git-dir above; the hook syncs it to GitHub).
 5. Tell him: record with `1 RECORD - laptop.bat` (or phone), then Colab box 1 START + box 2 TRANSCRIBE.
 
 ## Step 4 - "transcribed evNNN": check, exact subtitles, Flow prompts
