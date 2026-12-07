@@ -42,7 +42,9 @@ def main():
     have = [i for i in range(1, len(scenes) + 1) if (rec / f"{i:02d}.wav").exists()]
     gone = [i for i in range(1, len(scenes) + 1) if i not in have]
     if not have:
-        print(f"  No recordings found in recordings\\{ep}\\ (record with RECORD, or import the phone files first)."); return 1
+        print(f"  No recordings found in  recordings / {ep} .")
+        print("  Record with  1 RECORD.bat  on the laptop, wait until Google Drive has finished uploading")
+        print("  (Drive icon in the taskbar shows no arrows), then run this again."); return 1
     import transcribe
     import v2
     if not transcribe.ON: print("  TK_TRANSCRIBE=0 is set - listening is switched off."); return 1
@@ -50,12 +52,16 @@ def main():
     out = FLOW / ep; out.mkdir(parents=True, exist_ok=True)
     lines = [f"{ep} - WHAT YOU SAID (exact words, sentence by sentence)",
              "Format:  scene.sentence [time inside the scene]  words.   + = words you added yourself (not in the script)", ""]
-    items, stamps = [], {}
+    items, stamps, failed = [], {}, []
     for i in have:
         sc = scenes[i - 1]
         print(f"  scene {i}/{len(scenes)}: cleaning ...", flush=True)
-        a, who = v2.scene_voice(ep, i, sc, work, rec)
-        d = transcribe.scene_text(ep, i, sc, a, rec / f"{i:02d}.wav", rec / "_text")
+        try:
+            a, who = v2.scene_voice(ep, i, sc, work, rec)
+            d = transcribe.scene_text(ep, i, sc, a, rec / f"{i:02d}.wav", rec / "_text")
+        except Exception as ex:                                    # one bad file must not stop the other scenes
+            print(f"  scene {i}: PROBLEM - {str(ex)[:300]}", flush=True)
+            failed.append(i); lines += [f"===== SCENE {i:02d}", f"  (could not be heard: {str(ex)[:200]})", ""]; continue
         dur = len(a) / v2.SR
         if d: stamps[str(i)] = str(d.get("stamp", "")).split("|")[1]   # wav size: Claude copies it into spoken_for
         lines.append(f"===== SCENE {i:02d}  ({mmss(dur)} long)")
@@ -80,6 +86,10 @@ def main():
     shutil.rmtree(work, ignore_errors=True)
     print(f"\n  DONE: {FLOW.name} / {ep} / TRANSCRIPT.txt")
     if gone: print("  Still not recorded: scene " + ", ".join(f"{i:02d}" for i in gone))
+    if failed:
+        print("  These scenes had a problem (see above): " + ", ".join(f"{i:02d}" for i in failed))
+        print("  Record them again with 1 RECORD.bat, then run TRANSCRIBE again.")
+        if len(failed) == len(have): return 1
     print(f"  Now tell Claude:  transcribed {ep}")
     return 0
 

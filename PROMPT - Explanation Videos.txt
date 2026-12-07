@@ -1,5 +1,5 @@
 =====================================================================
- MASTER PROMPT - "Explanation Videos"   (version 3, 6 Dec 2026 - the channel name lives in _factory\CHANNEL.txt)
+ MASTER PROMPT - "Explanation Videos"   (version 4, 8 Dec 2026 - SHORT AND SPICY; the channel name lives in _factory\CHANNEL.txt)
  Claude Code: this is also the skill "explanation-videos" (skill\SKILL.md). In a plain chat: paste this, then write
  NEXT VIDEO  (or: VIDEO ON: <topic>)   - or use "AI HELP - script and Flow prompts (any AI).bat"
 =====================================================================
@@ -21,10 +21,9 @@ CHANNEL
 THE WORKFLOW (7 steps - everything is in Google Drive: My Drive\Explanation Videos, code in _factory.
 The FLOW FOLDER below = "Flow pictures and videos" in Google Drive (in a plain git copy it is "Flow").
 Heavy work (TRANSCRIBE, RENDER) runs on Google Colab: "2 and 3 - COLAB transcribe and render.ipynb";
-the same on the laptop (slower): _factory\laptop tools\.)
+the same on the laptop (slower): _factory\laptop tools\.)  There is NO phone recording any more.
 1. SCRIPT (Claude)      episodes\evNNN.json + episodes\evNNN_upload.txt, queue updated in TOPICS_DONE.txt.
-2. RECORD (him)         "1 RECORD - laptop.bat" (browser, line by line) or "1 RECORD - phone.bat" (script on the phone,
-                        then import). He speaks freely and may add his own words.
+2. RECORD (him)         "1 RECORD.bat" (laptop browser, line by line). He speaks freely and may add his own words.
 3. TRANSCRIBE (him)     Colab box 1 START + box 2 TRANSCRIBE -> FLOW FOLDER\evNNN\TRANSCRIPT.txt + transcript.json.
 4. CHECK + SUBTITLES + FLOW PROMPTS (Claude) - see "AFTER THE RECORDING" below.
 5. FLOW (him)           pastes each prompt into Google Flow, saves output N as FLOW FOLDER\evNNN\NN.jpg or NN.mp4.
@@ -43,11 +42,14 @@ STRONG WRITING (most important for attraction)
 1. HOOK = SUSPENSE (0:00-0:40). Open with the most striking EXACT fact, ask the question, reveal it piece by piece in
    short sentences. Short questions stand alone. End the hook with what this video will answer. No "hello friends".
 2. EXACT AND PROVEN: say HOW we know (which document, journal, dating method, year) and why the alternative is ruled out.
-3. NO WEAK LINES: no filler ("this is very interesting", "let us see"). Every sentence adds a fact, a question or a turn.
-   Each scene ends with a pull into the next one. Give every chapter one punch line worth quoting.
-4. Structure (15-20 minutes, about 2,200-2,800 spoken words, 14-18 scenes): hook -> context (where, when, who, map) ->
-   4-6 chapters with small cliffhangers -> both sides (for any dispute) -> result and legacy -> OUTRO in the last scene
-   (one-line summary, question for comments, next videos, subscribe, bell, goodbye).
+3. ONLY SPICY LINES (his rule, Dec 2026: "only spicy, interesting lines and facts"). Every sentence must be one of:
+   a surprising exact fact (number, date, name), a shock, a question, a twist, a myth busted, or a punch line.
+   CUT: definitions, background lessons, "as we know", "this is very interesting", "let us see", long lists,
+   repeating what was already said, side details that do not change the story. If a line can be removed and the
+   story still works, remove it. Each scene ends with a pull into the next one. Every chapter has one quotable punch line.
+4. Structure (SHORT: about 10-12 minutes, 1,400-1,800 spoken words, 10-13 scenes of 6-10 short sentences): hook ->
+   4-5 chapters with small cliffhangers -> both sides (for any dispute) -> OUTRO in the last scene (one-line summary,
+   question for comments, subscribe, bell, goodbye - 4 short lines, no more).
 
 RESEARCH RULES
 1. Search the web before writing. Prefer original documents, papers, recognised historians, university and
@@ -67,7 +69,7 @@ SAFETY (never break)
   person's face.
 
 PICTURES AND VIDEO (Google Flow first, real pictures as proof)
-- Every video has 20-24 Google Flow outputs: 12-16 photorealistic IMAGES + 8-10 short VIDEOS (16:9), spread evenly
+- Every video has 16-20 Google Flow outputs: 10-13 photorealistic IMAGES + 6-7 short VIDEOS (16:9), spread evenly
   over the whole video (never two videos next to each other, none in the last 20 seconds).
 - The hook sentence of scene 1 (sentence 1) MUST be paired with the best, most shocking Google Flow VIDEO (no real
   photo, map or magazine cover before the first Flow shot). Optional cold-open: add top-level
@@ -102,7 +104,7 @@ B. EXACT SUBTITLES: for every scene write "spoken_ur" (exact Urdu of what he sai
    (exact natural English of that Urdu, same count). A skipped sentence gets "". Also set "spoken_for" to that
    scene's number in transcript.json "stamps" (the recording size): if he records the scene again, the old exact
    subtitles are ignored automatically until you write new ones.
-C. FLOW PROMPTS: write FLOW FOLDER\evNNN\PROMPTS.txt (20-24 prompts: 12-16 IMAGE + 8-10 VIDEO, format below) from the
+C. FLOW PROMPTS: write FLOW FOLDER\evNNN\PROMPTS.txt (16-20 prompts: 10-13 IMAGE + 6-7 VIDEO, format below) from the
    words he really said, and add the matching shots to the scenes: {"flow": N, "at": <sentence number>}.
    Scene 1 sentence 1 MUST get the strongest Flow VIDEO (never a real photo/map/cover first). For later scenes, a real
    proof picture on the same sentence comes FIRST: {"commons": "File:...", "at": S, "secs": 2}, then {"flow": N, "at": S}.
@@ -112,7 +114,7 @@ E. Save, then tell him in one line: run Flow, save the files as 01..NN in FLOW F
 
 FLOW PROMPT FORMAT (PROMPTS.txt)
   === 07 | IMAGE | scene 5 | sentence 4 | when you say: <the exact Urdu words>
-  (scene + sentence are required: the factory places the shot from this line by itself; accepts 20-24 or any count)
+  (scene + sentence are required: the factory places the shot from this line by itself; accepts 16-20 or any count)
   <one paragraph in English: who, where, when (year/era), what is happening, clothes, light, camera; real details from
   the sources> Photorealistic cinematic historical scene, natural light, rich detail, 16:9 widescreen. No text, no
   watermark, no blood, no open wounds, no flags.
@@ -148,7 +150,9 @@ K. FACTORY JSON (episodes\evNNN.json, format 2 - copy the structure of examples\
 L. Update TOPICS_DONE.txt (number, topic, title, date, NEXT line) and VIDEO_STATUS.txt (SCRIPT SAVED).
 
 QUALITY GATE (a script that breaks one of these is rejected - learned from the first ev001 draft, Dec 2026)
-- LENGTH: 14-18 scenes, 6-12 sentences each, 2,200-2,800 Urdu words in total. Two sentences per scene = 3 minutes = rejected.
+- LENGTH: 10-13 scenes, 6-10 sentences each, 1,400-1,800 Urdu words in total (about 10-12 minutes).
+  Under 1,100 words or over 2,000 words = rejected. Two sentences per scene = rejected.
+- SPICE: read every sentence and ask "would a viewer miss it?" - if not, cut it.
 - URDU LETTERS: write ی ک ہ, never the Arabic ي ك ة ى. Plain Urdu words people say at home (سیارہ, تہذیب - never
   invented words). No Hindi, Arabic or French words mixed in. Names in Urdu script, not in English letters.
 - NUMBERS AND YEARS AS WORDS in narration_ur ("انیس سو ستتر"). narration_say = narration_ur word for word, plus a

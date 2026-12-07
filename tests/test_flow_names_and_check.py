@@ -66,3 +66,10 @@ def test_checker_passes_real_episode():
         return
     errors, _ = validate_episodes.validate_episode(ep)
     assert errors == []
+
+
+def test_checker_rejects_too_long_script(tmp_path):
+    long = {"narration_ur": "یہ ایک لمبا جملہ ہے۔ " * 700, "subtitle_en": ["This is a long sentence."] * 700,
+            "mood": "calm", "key": {"en": "k", "ur": "ک"}, "shots": []}
+    errors, _ = validate_episodes.validate_episode(_write(tmp_path, [long], upload=False))
+    assert any("too long" in e for e in errors)

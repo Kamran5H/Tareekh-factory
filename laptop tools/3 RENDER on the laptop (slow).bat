@@ -1,11 +1,12 @@
-title Explanation Videos - RENDER
 @echo off
-chcp 65001 >nul
-set PYTHONIOENCODING=utf-8
-pushd "%~dp0.." || (echo Factory folder not found & pause & exit /b 1)
+title Explanation Videos - RENDER on the laptop (slow - Colab is faster)
+pushd "%~dp0.." || (echo The _factory folder was not found. & pause & exit /b 1)
 call factory\setup.bat || goto end
-set /p NUM=Which video number? (example 16, or just Enter = every recorded video): 
-python factory\render.py %NUM%
+set "NUM="
+set /p NUM=Which video number? (example 1): 
+if "%NUM%"=="" (echo No number typed. & goto end)
+chcp 65001 >nul
+%PY% factory\render.py %NUM%
 :end
 popd
 echo.

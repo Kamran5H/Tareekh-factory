@@ -1,6 +1,6 @@
 ---
 name: explanation-videos
-description: Make Urdu explainer documentaries for Kamran's YouTube channel "Explanation Videos" (name in _factory/CHANNEL.txt; Kamran records, makes Flow visuals, uploads) - researched Urdu script with punch lines, own-voice recording, exact Urdu transcript + English subtitles, 20-24 Google Flow prompts (12-16 images + 8-10 videos), exact Wikimedia Commons/NASA/museum proof pictures checked via PICTURES_CHECK.jpg, render on Google Colab with 2.5D parallax, voice cleanup, music and automatic CHECK preview/report. Use when the user says NEXT VIDEO, VIDEO ON <topic>, "transcribed evNNN", "flow done", "render", Colab, or asks about the video factory, its scripts, subtitles, Flow prompts or videos.
+description: Make Urdu explainer documentaries for Kamran's YouTube channel "Explanation Videos" (name in _factory/CHANNEL.txt; Kamran records, makes Flow visuals, uploads) - short (10-12 min) spicy researched Urdu script with punch lines, own-voice recording, exact Urdu transcript + English subtitles, 16-20 Google Flow prompts (10-13 images + 6-7 videos), exact Wikimedia Commons/NASA/museum proof pictures checked via PICTURES_CHECK.jpg, render on Google Colab with 2.5D parallax, voice cleanup, music and automatic CHECK preview/report. Use when the user says NEXT VIDEO, VIDEO ON <topic>, "transcribed evNNN", "flow done", "render", Colab, or asks about the video factory, its scripts, subtitles, Flow prompts or videos.
 ---
 
 # Explanation Videos - video factory
@@ -10,9 +10,10 @@ Everything lives in Google Drive: `G:\My Drive\Explanation Videos\` on the lapto
 Channel name, Urdu watermark, hashtag, channel id and the video prefix (`ev` -> ev001) are in `_factory\CHANNEL.txt`
 (`factory/channel.py`). The earlier channel's work (Tareekh Ki Kahani, tk001-tk015) is archived in
 `_factory\_old Tareekh Ki Kahani\` - never remake those topics.
-- Top level = only working things: `1 RECORD - laptop.bat`, `1 RECORD - phone.bat`,
+- Top level = only working things: `1 RECORD.bat`, `AI HELP - script and Flow prompts (any AI).bat`,
   `2 and 3 - COLAB transcribe and render.ipynb`, `4 DETAILS - after uploading.bat`, `START HERE.txt`, and the folders
-  `Flow pictures and videos\` (= FLOW FOLDER), `Phone recordings\`, `Ready to Upload\`.
+  `Flow pictures and videos\` (= FLOW FOLDER), `Ready to Upload\`. NO phone recording any more (old phone tools are in
+  `_factory\_old phone tools\`; never bring them back).
 - `_factory\` = code and data (no .git inside, Drive must not sync git): `factory\` code (`paths.py` decides the
   folders: Drive layout when `START HERE.txt` sits next to `_factory`, else plain repo layout `Flow\`, `factory\_work`),
   `episodes\`, `images\`, `recordings\`, `music\`, `TOPICS_DONE.txt`, `VIDEO_STATUS.txt`, `colab\` (notebook source),
@@ -38,7 +39,7 @@ Claude cannot press Run in Colab: the user runs the boxes; Claude reads the resu
    pictures, a photo on the hook sentence, too-short scripts and an unreadable upload file). Facts it cannot check:
    re-read every number, name and date against the sources yourself.
 4. Update `TOPICS_DONE.txt` and `VIDEO_STATUS.txt`. Commit (git-dir above; the hook syncs it to GitHub).
-5. Tell him: record with `1 RECORD - laptop.bat` (or phone), then Colab box 1 START + box 2 TRANSCRIBE.
+5. Tell him: record with `1 RECORD.bat`, then Colab box 2 TRANSCRIBE (it runs box 1 START by itself).
 
 ## Step 4 - "transcribed evNNN": check, exact subtitles, Flow prompts
 1. Read `Flow pictures and videos\evNNN\transcript.json` (stamps, missing_scenes, sentences: scene, sentence, start,
@@ -50,7 +51,7 @@ Claude cannot press Run in Colab: the user runs the boxes; Claude reads the resu
    spoken_ur = his exact words, fixing only Whisper spelling. spoken_en = faithful English of exactly that Urdu.
    WRONG WORD OR FACT SPOKEN: subtitles (Urdu + English), prompts and visuals show the CORRECT version, never the
    spoken mistake (never leave it "" = automatic). Still list it so he can re-record. Do not change narration_ur.
-4. Write `Flow pictures and videos\evNNN\PROMPTS.txt`: 20-24 prompts (12-16 IMAGE + 8-10 VIDEO), master-prompt format,
+4. Write `Flow pictures and videos\evNNN\PROMPTS.txt`: 16-20 prompts (10-13 IMAGE + 6-7 VIDEO), master-prompt format,
    "when you say: <his first Urdu words>", spread evenly, Scene 1 sentence 1 MUST get the strongest Flow VIDEO
    (optionally add `"cold_open": {"flow": 1, "secs": 4}` at episode root), videos never adjacent, videos on sentences
    of 5-10 s, prefer sentences with no shot yet. Details true to the sources. No gore, no injured children.
@@ -61,6 +62,20 @@ Claude cannot press Run in Colab: the user runs the boxes; Claude reads the resu
 6. Run `python factory/pics_only.py evNNN` and inspect `images\evNNN\PICTURES_CHECK.jpg` (and `SHOTLIST_evNNN.txt`)
    before telling Kamran to render. Fix/replace any bad `"commons"` or `"search"` shot or add `"skip": true`. Commit.
 7. Tell him: make the outputs in Google Flow, save as `01.jpg ... NN.mp4` in that folder, then Colab box 3 RENDER.
+
+## SHORT AND SPICY (his rule, 8 Dec 2026 - always apply)
+- Videos are about 10-12 minutes: 10-13 scenes, 6-10 short sentences each, 1,400-1,800 Urdu words
+  (validate_episodes errors under 1,100 or over 2,000). Only spicy lines: surprising exact facts, shocks, questions,
+  twists, myths busted, punch lines. Cut definitions, background lessons, filler and repeats.
+- ev001 was cut from 16 to 12 scenes on 8 Dec 2026 (scene 1 unchanged, so its recording was kept; the long script is in
+  `episodes\_old drafts\ev001_long_16_scenes_recorded.json`, old takes in `recordings\_old ev001 long version (16 scenes)\`).
+- Bats: `factory\setup.bat` finds Python (sets %PY%: python or py -3) and installs once per computer (marker in
+  %LOCALAPPDATA%\ExplanationVideos, not in Drive). Never put `chcp 65001` before a `set /p` (it empties the answer):
+  each bat switches to UTF-8 just before its main Python program. Bats must have CRLF line endings.
+- Colab notebook: edit only `colab\make_notebook.py`, then `python colab/make_notebook.py` writes BOTH copies.
+  Never install torch/CLIP there (breaks Colab's GPU). Boxes 2 and 3 run box 1 by themselves; box 1 finds the folder
+  in My Drive, a shortcut or a shared drive, and points LD_LIBRARY_PATH at cuDNN/cuBLAS. If the GPU speech model
+  still fails, transcribe.py switches to the processor by itself; listen.py goes on when one scene fails.
 
 ## QUALITY RULES (user feedback on the first video, Dec 2026 - always apply)
 1. OPENING (first 30-60 s): attractive, shocking, full of suspense, perfect visuals. Scene 1 sentence 1 MUST be paired

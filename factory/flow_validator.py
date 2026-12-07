@@ -158,15 +158,15 @@ def validate_prompts_against_episode(
     video_count = sum(1 for p in prompts if p.type_ == "VIDEO")
     total = len(prompts)
 
-    if total < 20:
-        warnings.append(f"Only {total} prompts (recommended: 20-24)")
-    elif total > 24:
-        warnings.append(f"{total} prompts (recommended max: 24)")
+    if total < 16:
+        warnings.append(f"Only {total} prompts (recommended: 16-20)")
+    elif total > 22:
+        warnings.append(f"{total} prompts (recommended max: 20)")
 
-    if image_count < 12:
-        warnings.append(f"Only {image_count} IMAGE prompts (recommended: 12-16)")
-    if video_count < 8:
-        warnings.append(f"Only {video_count} VIDEO prompts (recommended: 8-10)")
+    if image_count < 10:
+        warnings.append(f"Only {image_count} IMAGE prompts (recommended: 10-13)")
+    if video_count < 6:
+        warnings.append(f"Only {video_count} VIDEO prompts (recommended: 6-7)")
 
     # Check Scene 1 Sentence 1 has a VIDEO
     first_scene_first_sentence = False

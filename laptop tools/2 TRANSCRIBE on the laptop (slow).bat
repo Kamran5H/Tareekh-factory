@@ -1,11 +1,12 @@
-title Explanation Videos - TRANSCRIBE (what you really said)
 @echo off
-chcp 65001 >nul
-set PYTHONIOENCODING=utf-8
-pushd "%~dp0.." || (echo Factory folder not found & pause & exit /b 1)
+title Explanation Videos - TRANSCRIBE on the laptop (slow - Colab is faster)
+pushd "%~dp0.." || (echo The _factory folder was not found. & pause & exit /b 1)
 call factory\setup.bat || goto end
-echo The first time this downloads a 1.5 GB speech model - please wait.
-python factory\listen.py %*
+echo.
+echo  Only use this when Colab does not work. The first time it downloads a 1.5 GB speech model.
+echo.
+chcp 65001 >nul
+%PY% factory\listen.py %*
 :end
 popd
 echo.

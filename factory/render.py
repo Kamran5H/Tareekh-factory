@@ -649,7 +649,7 @@ def main():
         if miss:
             print(f"\n  {e.stem}: STOPPED - some recordings are missing, so the video would get a robot voice:")
             for m in miss: print("    -", m)
-            print("  Fix: copy ALL phone files into  Phone recordings\\" + e.stem + "  and run IMPORT_PHONE.bat " + str(int(e.stem[2:])) + " again (it shows what it imported), then render.")
+            print("  Fix: record the missing scenes with  1 RECORD.bat  (Google Drive must finish uploading them), then run RENDER again.")
             continue
         try: render(e)
         except Exception as ex: print(f"\n  ERROR in {e.stem}: {ex}")

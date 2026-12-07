@@ -98,10 +98,10 @@ def validate_episode(path, online=False):
 
     scenes = data.get("scenes") or []
     if not scenes: return errors + ["no scenes"], warns
-    if not 12 <= len(scenes) <= 20: warns.append(f"{len(scenes)} scenes (aim for 14-18)")
+    if not 8 <= len(scenes) <= 14: warns.append(f"{len(scenes)} scenes (aim for 10-13)")
     words = sum(len((sc.get("narration_ur") or "").split()) for sc in scenes if isinstance(sc.get("narration_ur"), str))
-    if words < 1800: errors.append(f"only {words} Urdu words - far too short for a 15-20 minute video (aim 2,200-2,800)")
-    elif words > 3400: warns.append(f"{words} Urdu words - longer than 20 minutes (aim 2,200-2,800)")
+    if words < 1100: errors.append(f"only {words} Urdu words - far too short even for a 10 minute video (aim 1,400-1,800)")
+    elif words > 2000: errors.append(f"{words} Urdu words - too long: keep only the spicy lines (aim 1,400-1,800, about 10-12 minutes)")
     seen, chapters, flows, commons = {}, 0, [], {}
     for si, sc in enumerate(scenes, 1):
         w = f"scene {si}"

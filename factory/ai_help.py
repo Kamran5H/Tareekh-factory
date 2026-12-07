@@ -1,7 +1,7 @@
 """AI HELP: do the "Claude steps" with ANY AI chat (ChatGPT, Gemini, Claude.ai ...).
 
     python factory/ai_help.py script            -> copies a full request for a NEW SCRIPT to the clipboard
-    python factory/ai_help.py prompts 16        -> copies a request for the FACT CHECK + 20-24 FLOW PROMPTS of ev016
+    python factory/ai_help.py prompts 16        -> copies a request for the FACT CHECK + 16-20 FLOW PROMPTS of ev016
     python factory/ai_help.py save 16           -> reads the AI's answer from the clipboard and saves it in the right place
 
 The answer may contain: the episode JSON (new script), the upload file, PROMPTS.txt, and/or exact subtitle fixes.
@@ -110,7 +110,7 @@ Follow the MASTER PROMPT rules (SAFETY, PICTURES AND VIDEO, VISUAL QUALITY, AFTE
 Give me, in this order:
 A) FACT CHECK: every wrong word, name, number, date or fact he said (scene.sentence, what he said, the correct
    wording, source) and which scenes he should record again.
-B) 20 to 24 Google Flow prompts (8-10 VIDEO + 12-16 IMAGE) inside ONE ```text code block. Each header line MUST be exactly:
+B) 16 to 20 Google Flow prompts (6-7 VIDEO + 10-13 IMAGE) inside ONE ```text code block. Each header line MUST be exactly:
    === 07 | IMAGE | scene 5 | sentence 4 | when you say: <his first Urdu words of that sentence>
    then one paragraph prompt. Spread them evenly over the whole video; the hook sentence of scene 1 (sentence 1)
    MUST be paired with the strongest, most shocking Flow VIDEO (so the first 30-45 seconds open with Flow first);

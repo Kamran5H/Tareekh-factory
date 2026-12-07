@@ -26,6 +26,7 @@ TRANSLATE_MODEL = os.environ.get("TK_WHISPER_EN", "medium")   # turbo cannot tra
 ON = os.environ.get("TK_TRANSCRIBE", "1") != "0"
 VERSION = 2
 _M = {}
+_CPU_ONLY = [os.environ.get("TK_WHISPER_CPU") == "1"]   # set to True after the GPU failed once
 
 
 def _model(name):
@@ -38,7 +39,7 @@ def _model(name):
     dev, ct = "cpu", "int8"
     try:
         import ctranslate2
-        if ctranslate2.get_cuda_device_count() > 0: dev, ct = "cuda", "float16"     # Colab GPU: about 10x faster
+        if not _CPU_ONLY[0] and ctranslate2.get_cuda_device_count() > 0: dev, ct = "cuda", "float16"   # Colab GPU: about 10x faster
     except Exception: pass
     print(f"    (speech model on {dev.upper()})", flush=True)
     try:
@@ -77,16 +78,23 @@ def _to16k(a48):
 
 def hear(a48, prompt=""):
     """[(word, start, end)] from 48 kHz mono audio."""
-    m = _model(MODEL_NAME)
-    segs, _info = m.transcribe(_to16k(a48), language="ur", task="transcribe", word_timestamps=True, beam_size=5,
-                               vad_filter=False, condition_on_previous_text=False,
-                               initial_prompt=(prompt or "")[:500] or None)
-    out = []
-    for s in segs:
-        for w in (s.words or []):
-            t = (w.word or "").strip()
-            if t: out.append((t, float(w.start), float(w.end)))
-    return out
+    for attempt in (1, 2):
+        m = _model(MODEL_NAME)
+        try:
+            segs, _info = m.transcribe(_to16k(a48), language="ur", task="transcribe", word_timestamps=True, beam_size=5,
+                                       vad_filter=False, condition_on_previous_text=False,
+                                       initial_prompt=(prompt or "")[:500] or None)
+            out = []
+            for s in segs:
+                for w in (s.words or []):
+                    t = (w.word or "").strip()
+                    if t: out.append((t, float(w.start), float(w.end)))
+            return out
+        except Exception as e:
+            if attempt == 1 and not _CPU_ONLY[0]:     # GPU library problem (cuDNN / cuBLAS on Colab): carry on with the processor
+                print(f"    (GPU speech model failed: {str(e)[:160]} - switching to the processor, slower but it works)", flush=True)
+                _CPU_ONLY[0] = True; _M.clear(); continue
+            raise
 
 
 def translate(a48, t0, t1):
