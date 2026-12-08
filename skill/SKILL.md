@@ -122,3 +122,6 @@ Claude cannot press Run in Colab: the user runs the boxes; Claude reads the resu
   `old tools\kilo first try (not used)\`. Tests: `python -m pytest -q tests` (must stay green).
 - On this laptop commons.wikimedia.org's API is often blocked; en.wikipedia.org's API (which serves Commons file info)
   and upload.wikimedia.org work - the checker uses them.
+
+## FLOW HELPER (8 Dec 2026)
+- Top-level `3 FLOW HELPER - paste prompts and save downloads.bat` -> `factory/flow_helper.py`: F9 pastes the next prompt from PROMPTS.txt into Google Flow (all IMAGE prompts first, then tells him to switch to VIDEO), F8 again, F7 back; it watches his Downloads folder and moves each finished Flow file to `Flow pictures and videos\evNNN\NN.ext` (images fill IMAGE numbers, videos VIDEO numbers, in prompt order, or by prompt words in the file name). U undo, Q quit. It never clicks Generate/Download or Colab (Google account safety): he does those.
