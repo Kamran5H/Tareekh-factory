@@ -73,7 +73,7 @@ def skipped_pictures(ep):
 
 def build_description(ep, d, links_ok):
     """upload.txt description + chapters + sources; picture credits of the pictures really used; Flow note.
-    links_ok=False (channel not phone-verified): YouTube refuses web links, so they are taken out."""
+    links_ok=False (no 'advanced features' yet): YouTube refuses web links, so they are taken out."""
     meta = Y.parse_upload(d, ep)
     desc = meta["desc"]
     desc = re.sub(r"\nPictures: [^\n]*", "", desc)
@@ -217,7 +217,7 @@ def add_subtitles(page, vid, label, path, warn):
     say(f"{label} subtitles published")
 
 
-def post_comment(page, vid, text, verified, warn):
+def post_comment(page, vid, text, can_pin, warn):
     page.goto(f"https://www.youtube.com/watch?v={vid}", wait_until="domcontentloaded"); time.sleep(6)
     page.evaluate("document.querySelector('video') && document.querySelector('video').pause()")
     for _ in range(12):
@@ -228,7 +228,7 @@ def post_comment(page, vid, text, verified, warn):
     box.click(); page.keyboard.insert_text(text); time.sleep(0.8)
     page.locator("ytd-commentbox #submit-button").first.click(); time.sleep(4)
     say("comment posted")
-    if not verified: return
+    if not can_pin: return
     try:
         page.locator("ytd-comment-thread-renderer #action-menu button").first.click(timeout=8000); time.sleep(1)
         page.locator("ytd-menu-navigation-item-renderer, tp-yt-paper-item").filter(has_text="Pin").first.click(timeout=5000); time.sleep(1.5)
@@ -251,9 +251,11 @@ def main():
     if ep not in left:
         sys.exit(f"  {ep} is not in the list above (missing video/upload.txt, or already published).")
     f = episode_files(ep)
-    verified = yes("Is the channel phone-verified (youtube.com/verify)?  If not: no links, no custom thumbnail, no pinning",
+    verified = yes("Is the channel phone-verified (youtube.com/verify)?  If not: no custom thumbnail",
                    "y" if prefs.get("verified") else "n")
-    meta = build_description(ep, f["dir"], verified)
+    advanced = yes("Does the channel have ADVANCED features (Studio > Settings > Channel > Feature eligibility)?"
+                   "  If not: no web links in the description, no pinned comment", "y" if prefs.get("advanced") else "n")
+    meta = build_description(ep, f["dir"], advanced)
     print(f"\n  TITLE : {meta['title']}\n  TAGS  : {', '.join(meta['tags'])}\n  ------ DESCRIPTION ({len(meta['desc'])} chars) ------")
     print("  " + meta["desc"].replace("\n", "\n  "))
     print("  ------------------------------------------")
@@ -268,8 +270,8 @@ def main():
         dflt = dt.datetime.combine(dt.date.today() + dt.timedelta(days=1), dt.datetime.strptime(st["long_time"], "%H:%M").time())
         when = Y.parse_when(ask("Date and time (YYYY-MM-DD HH:MM, minutes 00/15/30/45)", dflt.strftime("%Y-%m-%d %H:%M")))
     pinned = Y.parse_upload(f["dir"], ep)["pinned"]
-    do_comment = bool(pinned) and mode != "private" and yes("Post the comment from upload.txt" + (" and pin it" if verified else "") + "?")
-    PREFS.write_text(json.dumps({"verified": verified, "vis": v}), encoding="utf-8")
+    do_comment = bool(pinned) and mode != "private" and yes("Post the comment from upload.txt" + (" and pin it" if advanced else "") + "?")
+    PREFS.write_text(json.dumps({"verified": verified, "advanced": advanced, "vis": v}), encoding="utf-8")
     print(f"\n  READY: {ep} -> {mode.upper()}{' ' + when.strftime('%Y-%m-%d %H:%M') if when else ''}")
     if ask("Type YES to upload and publish (anything else stops)", "").upper() != "YES":
         say("Stopped. Nothing was uploaded."); return
@@ -314,7 +316,7 @@ def main():
                     try: add_subtitles(page, vid, label, f[key], warn)
                     except Exception as e: warn(f"{label} subtitles: {str(e)[:150]}")
             if do_comment:
-                try: post_comment(page, vid, pinned, verified, warn)
+                try: post_comment(page, vid, pinned, advanced, warn)
                 except Exception as e: warn(f"comment: {str(e)[:150]}")
         page.close()
     print("\n  ==================  DONE  ==================")
