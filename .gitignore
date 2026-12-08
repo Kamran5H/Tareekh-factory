@@ -42,3 +42,4 @@ _old */Flow */**/*.png
 .pytest_cache/
 .ruff_cache/
 episodes/_old drafts/
+factory/publish_settings.json
