@@ -59,7 +59,7 @@ Claude cannot press Run in Colab: the user runs the boxes; Claude reads the resu
    existing picture name (`"img": "05b"`) and names Flow shots `05f07`, so Shorts' "image" and downloaded pictures
    never shift. Adding by hand: give the new shot `"img": "<scene>f<NN>"` and never re-order old shots.
    Then `python factory/flow_validator.py NNN` must say VALID.
-6. Run `python factory/pics_only.py evNNN` and inspect `images\evNNN\PICTURES_CHECK.jpg` (and `SHOTLIST_evNNN.txt`)
+6. Colab box 2 TRANSCRIBE (and laptop tools\2 TRANSCRIBE) already ran `pics_only.py` after listening (his rule: all heavy work in Colab). Only re-run `python factory/pics_only.py evNNN` yourself after changing a picture; inspect `images\evNNN\PICTURES_CHECK.jpg` (and `SHOTLIST_evNNN.txt`)
    before telling Kamran to render. Fix/replace any bad `"commons"` or `"search"` shot or add `"skip": true`. Commit.
 7. Tell him: make the outputs in Google Flow, save as `01.jpg ... NN.mp4` in that folder, then Colab box 3 RENDER.
 
@@ -86,7 +86,7 @@ Claude cannot press Run in Colab: the user runs the boxes; Claude reads the resu
    over loose `"search"` (search now auto-rejects portrait, <1000 px, covers, logos, skylines, hotels, military/USACE,
    graphic medical/wound photos, map-only images when unrequested, and unrelated animals, logging every rejection in
    `SHOTLIST_evNNN.txt`). Never a photo that contradicts the facts (e.g. coins for "shekel").
-4. BEFORE telling him to render: run `python factory/pics_only.py evNNN` on the laptop,
+4. BEFORE telling him to render: TRANSCRIBE already made the sheet (re-run `python factory/pics_only.py evNNN` only after a picture fix),
    LOOK at `images\evNNN\PICTURES_CHECK.jpg` (and SHOTLIST), and fix `"commons"` or add `"skip": true` for any bad shot.
 
 ## Step 6 - after RENDER

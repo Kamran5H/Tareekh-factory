@@ -301,7 +301,8 @@
     {
      "search": "Big Ear radio telescope Ohio",
      "at": 2,
-     "img": "03b"
+     "img": "03b",
+     "skip": true
     },
     {
      "card": {
@@ -512,17 +513,17 @@
      "img": "05f08"
     },
     {
+     "search": "Project Mogul balloon train",
+     "at": 2,
+     "img": "05c"
+    },
+    {
      "card": {
       "ur": "انیس سو چورانوے: منصوبہ موگل",
       "en": "1994: Project Mogul"
      },
      "at": 4,
      "img": "05b"
-    },
-    {
-     "search": "Project Mogul balloon train",
-     "at": 5,
-     "img": "05c"
     },
     {
      "flow": 9,
@@ -834,7 +835,8 @@
     {
      "search": "Diary of Merer papyrus",
      "at": 4,
-     "img": "08d"
+     "img": "08d",
+     "skip": true
     },
     {
      "flow": 13,
@@ -1328,7 +1330,8 @@
     {
      "commons": "File:Pale Blue Dot.jpg",
      "at": 5,
-     "img": "12e"
+     "img": "12e",
+     "skip": true
     },
     {
      "card": {
@@ -1378,7 +1381,7 @@
    "title": "The 72-Second Signal From Space – 72 सेकंड का सिग्नल – بہتر سیکنڈ کا سگنل #Shorts",
    "scenes": [
     {
-     "image": "03b",
+     "image": "02c",
      "text_on_screen": "Big Ear, Ohio – 1977",
      "narration_ur": "پندرہ اگست انیس سو ستتر کی رات، امریکہ کی ایک ریڈیو دوربین آسمان کو سن رہی تھی۔",
      "narration_roman": "",
@@ -1432,7 +1435,7 @@
      "narration_say": "لیکن انیس سو نوے میں اہرام کے قریب ان مزدوروں کی قبریں ملیں جنہوں نے یہ اہرام بنائے۔"
     },
     {
-     "image": "08d",
+     "image": "08a",
      "text_on_screen": "Diary of Merer",
      "narration_ur": "دو ہزار تیرہ میں میرر نامی افسر کی ڈائری ملی، جو بتاتی ہے کہ پتھر کشتیوں سے کیسے لایا گیا۔",
      "narration_roman": "",

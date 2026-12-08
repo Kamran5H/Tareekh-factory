@@ -20,7 +20,7 @@ Press ▶ on the box you need. Box 2 and box 3 start box 1 by themselves if you 
 | Box | What it does | When |
 |---|---|---|
 | **1. START** | connects your Google Drive and gets the tools ready (2–3 min) | every time you open this page |
-| **2. TRANSCRIBE** | listens to your recordings and writes every word | after you record |
+| **2. TRANSCRIBE** | listens to your recordings, writes every word, gets the real proof pictures + check sheet | after you record |
 | **3. RENDER** | makes the finished video, Shorts, thumbnail and subtitles | after the Flow pictures/videos are saved |
 
 Everything is saved in **My Drive › Explanation Videos**. When a box says **DONE**, wait one minute (Google Drive saves the files), then you can close the page.
@@ -111,9 +111,12 @@ print(f"{ep}: {len(_wavs)} recordings found in Google Drive")
 if LISTEN_AGAIN:
     for f in glob.glob(f"{FACTORY}/recordings/{ep}/_text/*.json"): os.remove(f)
 code = tk("listen.py", ep)
+print("\nNow getting the real proof pictures and making the picture check sheet ...")
+_pc = tk("pics_only.py", ep)
 print(f"\n{'✅ DONE' if code == 0 else '❌ STOPPED'} in {(time.time() - _t0) / 60:.1f} min")
+if _pc != 0: print("⚠️  The proof pictures had a problem (RENDER will try again) - the transcript is fine.")
 if code == 0:
-    print(f"Open  My Drive › Explanation Videos › Flow pictures and videos › {ep} › TRANSCRIPT.txt")
+    print(f"Written:  Flow pictures and videos › {ep} › TRANSCRIPT.txt   and   _factory › images › {ep} › PICTURES_CHECK.jpg")
     print(f"Then tell Claude:  transcribed {ep}")
 '''
 
