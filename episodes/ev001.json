@@ -31,7 +31,7 @@
     "پندرہ اگست، انیس سو ستتر کی رات۔",
     "امریکہ کی ریاست اوہائیو میں ایک بہت بڑی ریڈیو دوربین خاموشی سے آسمان کو سن رہی تھی۔",
     "اچانک ستاروں کی طرف سے ایک سگنل آیا، جو بہتر سیکنڈ تک چلا۔",
-    "یہ آسمان کے عام شور سے تقریباً تیس گنا زیادہ تیز تھا۔",
+    "یہ آسمان کے عام شور سے تقریباً تیس گنا تیز تھا۔",
     "کچھ دن بعد ایک سائنسدان نے کمپیوٹر کا پرنٹ دیکھا، حیرت سے اس کے گرد دائرہ لگایا اور لکھا: واؤ!",
     "پھر دوربین بار بار آسمان کی اسی جگہ کی طرف مڑی۔",
     "سگنل دوبارہ کبھی نہیں آیا۔",
@@ -54,23 +54,36 @@
    "spoken_for": "6629804",
    "shots": [
     {
+     "flow": 1,
+     "at": 1,
+     "img": "01f01"
+    },
+    {
      "card": {
       "ur": "بہتر سیکنڈ",
       "en": "72 seconds"
      },
-     "at": 3
+     "at": 3,
+     "img": "01a"
     },
     {
      "commons": "File:Wow signal.jpg",
      "at": 5,
-     "secs": 3
+     "secs": 3,
+     "img": "01b"
+    },
+    {
+     "flow": 2,
+     "at": 8,
+     "img": "01f02"
     },
     {
      "card": {
       "ur": "کیا ہم اکیلے ہیں؟",
       "en": "Are we alone?"
      },
-     "at": 9
+     "at": 9,
+     "img": "01c"
     }
    ],
    "mood": "tense",
@@ -119,52 +132,95 @@
     "The story goes that Fermi suddenly asked: but where is everybody?",
     "This puzzle is now called the Fermi paradox: aliens should exist, yet we see no one."
    ],
+   "spoken_ur": [
+    "اس سوال کو سمجھنے کے لیے پہلے یہ دیکھیں کہ کائنات کتنی بڑی ہے۔",
+    "انیس سو پچانوے میں ہبل خلائی دوربین کو آسمان کے ایک ایسے ٹکڑے کی طرف موڑا گیا جو بالکل خالی لگتا تھا۔",
+    "جب تصویر بنی تو اس خالی جگہ میں تقریباً تین ہزار کہکشائیں نظر آئیں۔",
+    "اور ہر کہکشاں میں اربوں ستارے ہوتے ہیں۔",
+    "ہماری اپنی کہکشاں، ملکی وے، میں ہی ایک سو سے چار سو ارب تک ستارے ہیں۔",
+    "تو اتنی بڑی کائنات میں صرف ایک زمین پر زندگی ہے؟",
+    "یہی سوال انیس سو پچاس میں ایک مشہور سائنسدان نے دوپہر کے کھانے پر پوچھا تھا۔",
+    "یہ سائنسدان تھے نوبیل انعام یافتہ اینریکو فرمی، جنہوں نے دنیا کا پہلا ایٹمی ری ایکٹر بنایا تھا۔",
+    "روایت ہے کہ فرمی نے اچانک پوچھا: لیکن سب ہیں کہاں؟",
+    "یہی الجھن آج فرمی پیراڈوکس کہلاتی ہے: ایلینز کو ہونا چاہیے، مگر نظر کوئی نہیں آتا۔"
+   ],
+   "spoken_en": [
+    "To understand this question, first look at how big the universe is.",
+    "In 1995 the Hubble Space Telescope was pointed at a patch of sky that looked completely empty.",
+    "When the picture was made, that empty spot showed about three thousand galaxies.",
+    "And every galaxy holds billions of stars.",
+    "Our own galaxy, the Milky Way, alone has between one hundred and four hundred billion stars.",
+    "So in a universe this big, is there life on only one Earth?",
+    "A famous scientist asked exactly this question over lunch in 1950.",
+    "That scientist was the Nobel Prize winner Enrico Fermi, who built the world's first nuclear reactor.",
+    "The story goes that Fermi suddenly asked: but where is everybody?",
+    "This puzzle is now called the Fermi paradox: aliens should exist, yet we see no one."
+   ],
+   "spoken_for": "7430446",
    "shots": [
+    {
+     "flow": 3,
+     "at": 1,
+     "img": "02f03"
+    },
     {
      "commons": "File:Hubble Space Telescope.jpg",
      "at": 2,
-     "secs": 2
+     "secs": 2,
+     "img": "02a"
     },
     {
      "search": "Hubble Deep Field 1995",
-     "at": 3
+     "at": 3,
+     "img": "02b"
     },
     {
      "commons": "File:Milky Way Arch.jpg",
-     "at": 5
+     "at": 5,
+     "img": "02c"
     },
     {
      "card": {
       "ur": "ایک سو سے چار سو ارب ستارے",
       "en": "100-400 billion stars"
      },
-     "at": 5
+     "at": 5,
+     "img": "02d"
     },
     {
      "card": {
       "ur": "صرف ایک زمین؟",
       "en": "Only one Earth?"
      },
-     "at": 6
+     "at": 6,
+     "img": "02e"
+    },
+    {
+     "flow": 4,
+     "at": 7,
+     "img": "02f04"
     },
     {
      "commons": "File:Enrico Fermi 1943-49.jpg",
      "at": 8,
-     "secs": 2
+     "secs": 2,
+     "img": "02f"
     },
     {
      "card": {
       "ur": "لیکن سب ہیں کہاں؟",
       "en": "But where is everybody?"
      },
-     "at": 9
+     "at": 9,
+     "img": "02g"
     },
     {
      "card": {
       "ur": "فرمی پیراڈوکس",
       "en": "The Fermi paradox"
      },
-     "at": 10
+     "at": 10,
+     "img": "02h"
     }
    ],
    "mood": "epic",
@@ -207,6 +263,25 @@
     "The truth is that the Wow! signal is still a mystery, but a signal heard only once is not proof of a message.",
     "Meanwhile, we had started sending messages to the stars ourselves."
    ],
+   "spoken_ur": [
+    "اب واپس چلتے ہیں اسی رات کی طرف جہاں سے ہم نے بات شروع کی تھی۔",
+    "اوہائیو سٹیٹ یونیورسٹی کی اس دوربین کا نام تھا بگ ایئر، یعنی بڑا کان۔",
+    "جیری ایمن اور دوسرے سائنسدانوں نے برسوں اسی جگہ کو بار بار سنا، مگر کچھ نہ ملا۔",
+    "دو ہزار چوبیس میں سائنسدانوں کی ایک ٹیم نے ایک قدرتی وجہ پیش کی۔",
+    "ان کے مطابق کسی طاقتور ستارے کی اچانک چمک نے ٹھنڈی ہائیڈروجن کے ایک بادل کو چند لمحوں کے لیے روشن کر دیا ہوگا۔",
+    "سچ یہ ہے کہ واؤ سگنل آج بھی ایک معمہ ہے، لیکن ایک بار آنے والا سگنل کسی پیغام کا ثبوت نہیں ہوتا۔",
+    "اسی دوران ہم نے خود بھی ستاروں کو پیغام بھیجنا شروع کر دیا تھا۔"
+   ],
+   "spoken_en": [
+    "Now let us go back to the night where we began.",
+    "That Ohio State University telescope was called Big Ear.",
+    "Jerry Ehman and other scientists listened to that spot again and again for years, but found nothing.",
+    "In 2024 a team of scientists proposed a natural cause.",
+    "In their view, a sudden flash from a powerful star may have made a cloud of cold hydrogen glow for a moment.",
+    "The truth is that the Wow! signal is still a mystery, but a signal heard only once is not proof of a message.",
+    "Meanwhile, we had started sending messages to the stars ourselves."
+   ],
+   "spoken_for": "5150444",
    "shots": [
     {
      "map": {
@@ -220,25 +295,34 @@
       ],
       "title": "Big Ear, Ohio State University"
      },
-     "at": 2
+     "at": 2,
+     "img": "03a"
     },
     {
      "search": "Big Ear radio telescope Ohio",
-     "at": 2
+     "at": 2,
+     "img": "03b"
     },
     {
      "card": {
       "ur": "دو ہزار چوبیس: ہائیڈروجن کا بادل؟",
       "en": "2024: a glowing hydrogen cloud?"
      },
-     "at": 5
+     "at": 5,
+     "img": "03c"
+    },
+    {
+     "flow": 5,
+     "at": 5,
+     "img": "03f05"
     },
     {
      "card": {
       "ur": "ایک بار کا سگنل ثبوت نہیں",
       "en": "One signal is not proof"
      },
-     "at": 6
+     "at": 6,
+     "img": "03d"
     }
    ],
    "mood": "tense",
@@ -280,6 +364,23 @@
     "The famous scientist Stephen Hawking warned that meeting a far more advanced civilisation could also be dangerous for us.",
     "And when no answer came from the sky, people turned their eyes to strange events here on Earth."
    ],
+   "spoken_ur": [
+    "سولہ نومبر انیس سو چوہتر کو پورٹو ریکو کی آریسیبو دوربین سے ستاروں کی طرف ایک طاقتور پیغام بھیجا گیا۔",
+    "تین سال بعد، انیس سو ستتر میں، ناسا نے وائجر نامی دو خلائی جہازوں پر سونے کی پرت والے ریکارڈ بھیجے۔",
+    "ان میں زمین کی آوازیں، موسیقی، اور پچپن زبانوں میں سلام ہیں، یعنی گریٹنگز۔",
+    "ان پچپن زبانوں میں اردو بھی شامل ہے۔",
+    "مشہور سائنسدان سٹیفن ہاکنگ نے خبردار کیا تھا کہ کسی بہت ترقی یافتہ تہذیب سے ملنا ہمارے لیے خطرناک بھی ہو سکتا ہے۔",
+    "اور جب آسمان سے کوئی جواب نہ آیا، تو لوگوں کی نظریں زمین پر ہونے والے عجیب واقعات کی طرف مڑ گئیں۔"
+   ],
+   "spoken_en": [
+    "On 16 November 1974, a powerful message was sent towards the stars from the Arecibo telescope in Puerto Rico.",
+    "Three years later, in 1977, NASA sent gold-plated records on two spacecraft called Voyager.",
+    "They carry the sounds of Earth, music, and greetings in fifty-five languages.",
+    "Urdu is one of those fifty-five languages.",
+    "The famous scientist Stephen Hawking warned that meeting a far more advanced civilisation could also be dangerous for us.",
+    "And when no answer came from the sky, people turned their eyes to strange events here on Earth."
+   ],
+   "spoken_for": "5133164",
    "shots": [
     {
      "map": {
@@ -293,31 +394,46 @@
       ],
       "title": "Arecibo, 1974"
      },
-     "at": 1
+     "at": 1,
+     "img": "04a"
     },
     {
      "commons": "File:Arecibo Observatory Aerial View.jpg",
      "at": 1,
-     "secs": 2
+     "secs": 2,
+     "img": "04b"
+    },
+    {
+     "flow": 6,
+     "at": 1,
+     "img": "04f06"
     },
     {
      "commons": "File:Voyager Golden Record.jpg",
      "at": 2,
-     "secs": 3
+     "secs": 3,
+     "img": "04c"
     },
     {
      "card": {
       "ur": "پچپن زبانیں، اردو بھی",
       "en": "55 languages, Urdu too"
      },
-     "at": 4
+     "at": 4,
+     "img": "04d"
     },
     {
      "card": {
       "ur": "ہاکنگ: احتیاط",
       "en": "Hawking: be careful"
      },
-     "at": 5
+     "at": 5,
+     "img": "04e"
+    },
+    {
+     "flow": 7,
+     "at": 5,
+     "img": "04f07"
     }
    ],
    "mood": "calm",
@@ -355,6 +471,25 @@
     "So the truth was hidden, but what was hidden was a military secret, not aliens.",
     "We find the same lesson in the Nevada desert."
    ],
+   "spoken_ur": [
+    "جون انیس سو سینتالیس میں، امریکہ کی ریاست نیو میکسیکو میں، ایک فارم کے نگران میک بریزل کو زمین پر عجیب ملبہ ملا۔",
+    "آٹھ جولائی کو قریبی روزویل کے فضائی اڈے نے اعلان کر دیا کہ انہیں ایک اڑن ڈسک ملی ہے۔",
+    "مگر اسی شام ایک جنرل نے اعلان کیا کہ یہ صرف موسم ناپنے والا ایک غبارہ تھا۔",
+    "آخرکار انیس سو چورانوے میں امریکی فضائیہ نے اپنی رپورٹ میں اصل بات بتائی۔",
+    "یہ ملبہ موگل نامی ایک خفیہ منصوبے کا تھا، جس میں بڑے غباروں کے ذریعے سوویت یونین کے ایٹمی دھماکوں کی آواز سننے کی کوشش کی جاتی تھی۔",
+    "یعنی سچ چھپایا گیا تھا، مگر ایلینز کو نہیں، ایک فوجی راز کو۔",
+    "یہی سبق ہمیں نیواڈا کے صحرا میں بھی ملتا ہے۔"
+   ],
+   "spoken_en": [
+    "In June 1947, in the American state of New Mexico, a ranch foreman named Mac Brazel found strange debris on the land.",
+    "On 8 July the nearby Roswell air base announced that it had found a flying disc.",
+    "But that very evening a general announced that it was only a weather balloon.",
+    "Finally, in 1994, the US Air Force told the real story in its report.",
+    "The debris came from a secret project called Mogul, which used large balloons to try to hear Soviet nuclear tests.",
+    "So the truth was hidden, but what was hidden was a military secret, not aliens.",
+    "We find the same lesson in the Nevada desert."
+   ],
+   "spoken_for": "5332846",
    "shots": [
     {
      "map": {
@@ -368,18 +503,31 @@
       ],
       "title": "Roswell, New Mexico, 1947"
      },
-     "at": 1
+     "at": 1,
+     "img": "05a"
+    },
+    {
+     "flow": 8,
+     "at": 1,
+     "img": "05f08"
     },
     {
      "card": {
       "ur": "انیس سو چورانوے: منصوبہ موگل",
       "en": "1994: Project Mogul"
      },
-     "at": 4
+     "at": 4,
+     "img": "05b"
     },
     {
      "search": "Project Mogul balloon train",
-     "at": 5
+     "at": 5,
+     "img": "05c"
+    },
+    {
+     "flow": 9,
+     "at": 5,
+     "img": "05f09"
     }
    ],
    "mood": "tense",
@@ -423,6 +571,25 @@
     "So Area 51 did have secrets, but they were built by engineers from Earth.",
     "But there are some events that still have no full explanation."
    ],
+   "spoken_ur": [
+    "لاس ویگاس سے تقریباً ایک سو تیس کلومیٹر شمال میں، صحرا کے بیچ ایک فوجی اڈہ ہے جسے دنیا ایریا اکیاون کہتی ہے۔",
+    "لوگ کہتے رہے کہ وہاں ایلینز کے جہاز اور لاشیں چھپا کر رکھی گئی ہیں۔",
+    "پھر دو ہزار تیرہ میں سی آئی اے کی ایک پرانی خفیہ تاریخ عام کی گئی، جس میں اس اڈے کا ذکر سرکاری طور پر مانا گیا۔",
+    "اس کے مطابق یہ جگہ انیس سو پچپن میں یو ٹو جاسوس طیارے کی آزمائش کے لیے بنی تھی۔",
+    "شام کے وقت سورج کی روشنی اس کے چاندی جیسے جسم سے ٹکراتی، تو نیچے لوگوں کو آسمان میں ایک چمکتی چیز نظر آتی۔",
+    "تو ایریا اکیاون میں راز ضرور تھے، لیکن وہ زمین کے انجینئروں کے بنائے ہوئے تھے۔",
+    "مگر کچھ واقعات ایسے بھی ہیں جن کی پوری وضاحت آج تک نہیں ہو سکی۔"
+   ],
+   "spoken_en": [
+    "About one hundred and thirty kilometres north of Las Vegas, in the middle of the desert, is a military base the world calls Area 51.",
+    "People kept saying that alien ships and bodies were hidden there.",
+    "Then in 2013 an old secret CIA history was released, which officially admitted the base.",
+    "According to it, the site was built in 1955 to test the U-2 spy plane.",
+    "In the evening, sunlight struck its silvery body, and people below saw a shining object in the sky.",
+    "So Area 51 did have secrets, but they were built by engineers from Earth.",
+    "But there are some events that still have no full explanation."
+   ],
+   "spoken_for": "5401000",
    "shots": [
     {
      "map": {
@@ -442,28 +609,42 @@
       ],
       "title": "Area 51, Nevada"
      },
-     "at": 1
+     "at": 1,
+     "img": "06a"
+    },
+    {
+     "flow": 10,
+     "at": 1,
+     "img": "06f10"
     },
     {
      "card": {
       "ur": "سی آئی اے، دو ہزار تیرہ",
       "en": "CIA history, released 2013"
      },
-     "at": 3
+     "at": 3,
+     "img": "06b"
     },
     {
      "card": {
       "ur": "انیس سو پچپن: یو ٹو",
       "en": "1955: the U-2 test site"
      },
-     "at": 4
+     "at": 4,
+     "img": "06c"
+    },
+    {
+     "flow": 11,
+     "at": 5,
+     "img": "06f11"
     },
     {
      "card": {
       "ur": "راز، مگر زمین کے",
       "en": "Secrets, but made on Earth"
      },
-     "at": 6
+     "at": 6,
+     "img": "06d"
     }
    ],
    "mood": "tense",
@@ -500,6 +681,23 @@
     "So unidentified only means that we do not know yet; it does not mean alien.",
     "Some people go even further and say aliens already came to Earth thousands of years ago."
    ],
+   "spoken_ur": [
+    "نومبر دو ہزار چار میں امریکی بحری بیڑے یو ایس ایس نمٹز کے پائلٹس کو بحرالکاہل کے اوپر ایک عجیب چیز کی طرف بھیجا گیا۔",
+    "پائلٹس کے مطابق یہ سفید رنگ کی، تقریباً بارہ میٹر لمبی، ٹِک ٹیک ٹافی جیسی شکل کی چیز تھی، جس کے نہ پر تھے نہ دھواں۔",
+    "ان کا کہنا تھا کہ یہ ناقابلِ یقین تیزی سے مڑی اور غائب ہو گئی۔",
+    "مارچ دو ہزار چوبیس میں پینٹاگون کے ایک نئے دفتر نے لکھا کہ کسی خلائی مخلوق کی ٹیکنالوجی کا کوئی ثبوت نہیں ملا۔",
+    "تو نامعلوم کا مطلب صرف اتنا ہے کہ ہم ابھی نہیں جانتے، اس کا مطلب ایلین نہیں۔",
+    "کچھ لوگ اس سے بھی آگے جا کر کہتے ہیں کہ ایلینز ہزاروں سال پہلے زمین پر آ چکے ہیں۔"
+   ],
+   "spoken_en": [
+    "In November 2004, pilots from the American aircraft carrier USS Nimitz were sent towards a strange object over the Pacific.",
+    "According to the pilots, it was white, about twelve metres long, shaped like a Tic Tac mint, with no wings and no smoke.",
+    "They said it turned unbelievably fast and disappeared.",
+    "In March 2024 a new Pentagon office wrote that no evidence of extraterrestrial technology had been found.",
+    "So unidentified only means that we do not know yet; it does not mean alien.",
+    "Some people go even further and say aliens already came to Earth thousands of years ago."
+   ],
+   "spoken_for": "4861486",
    "shots": [
     {
      "map": {
@@ -513,28 +711,37 @@
       ],
       "title": "Pacific Ocean, November 2004"
      },
-     "at": 1
+     "at": 1,
+     "img": "07a"
     },
     {
      "card": {
       "ur": "ٹِک ٹیک، دو ہزار چار",
       "en": "The Tic Tac, 2004"
      },
-     "at": 2
+     "at": 2,
+     "img": "07b"
+    },
+    {
+     "flow": 12,
+     "at": 2,
+     "img": "07f12"
     },
     {
      "card": {
       "ur": "دو ہزار چوبیس: کوئی ثبوت نہیں",
       "en": "2024: no evidence of alien technology"
      },
-     "at": 4
+     "at": 4,
+     "img": "07c"
     },
     {
      "card": {
       "ur": "نامعلوم ≠ ایلین",
       "en": "Unidentified is not alien"
      },
-     "at": 5
+     "at": 5,
+     "img": "07d"
     }
    ],
    "mood": "tense",
@@ -573,10 +780,30 @@
     "Underestimating the minds of ancient people is unfair to their hard work.",
     "Now the question is: if life exists somewhere else, where should we look for it?"
    ],
+   "spoken_ur": [
+    "ان کا دعویٰ ہے کہ مصر کے اہرام اور پیرو کی نازکا لکیریں انسان اکیلے نہیں بنا سکتا تھا۔",
+    "انیس سو نوے میں غزہ کے اہرام کے قریب ان مزدوروں کی قبریں ملیں جنہوں نے یہ اہرام بنائے تھے۔",
+    "دو ہزار تیرہ میں بحیرۂ احمر کے کنارے وادی الجرف سے دنیا کے سب سے پرانے لکھے ہوئے کاغذ ملے۔",
+    "ان میں میرر نامی ایک افسر کی ڈائری ہے، جو بتاتی ہے کہ کشتیوں کے ذریعے چونے کا پتھر بڑے اہرام تک کیسے لایا جاتا تھا۔",
+    "نازکا کی لکیریں بھی تقریباً دو ہزار سال پہلے کے مقامی لوگوں نے بنائیں، اوپر کے سرخی مائل پتھر ہٹا کر نیچے کی ہلکی مٹی ظاہر کر کے۔",
+    "پرانے انسانوں کی عقل کو کم سمجھنا ان کی محنت کے ساتھ ناانصافی ہے۔",
+    "اب سوال یہ ہے کہ اگر زندگی کہیں اور ہے، تو اسے ڈھونڈیں کہاں؟"
+   ],
+   "spoken_en": [
+    "They claim that humans alone could not have built the pyramids of Egypt or the Nazca lines of Peru.",
+    "In 1990, near the pyramids of Giza, the tombs of the workers who built them were found.",
+    "In 2013, at Wadi al-Jarf on the Red Sea coast, the oldest inscribed papyri in the world were found.",
+    "Among them is the diary of an official named Merer, which tells how limestone was brought by boat to the Great Pyramid.",
+    "The Nazca lines were also made by local people about two thousand years ago, by moving the reddish stones on top to show the lighter ground below.",
+    "Underestimating the minds of ancient people is unfair to their hard work.",
+    "Now the question is: if life exists somewhere else, where should we look for it?"
+   ],
+   "spoken_for": "5926126",
    "shots": [
     {
      "commons": "File:All Gizah Pyramids.jpg",
-     "at": 1
+     "at": 1,
+     "img": "08a"
     },
     {
      "map": {
@@ -596,30 +823,41 @@
       ],
       "title": "Giza and Wadi al-Jarf"
      },
-     "at": 2
+     "at": 2,
+     "img": "08b"
     },
     {
      "search": "Giza pyramid builders tombs",
-     "at": 2
+     "at": 2,
+     "img": "08c"
     },
     {
      "search": "Diary of Merer papyrus",
-     "at": 4
+     "at": 4,
+     "img": "08d"
+    },
+    {
+     "flow": 13,
+     "at": 4,
+     "img": "08f13"
     },
     {
      "commons": "File:Líneas de Nazca, Nazca, Perú, 2015-07-29, DD 54.JPG",
-     "at": 5
+     "at": 5,
+     "img": "08e"
     },
     {
      "commons": "File:Nazca colibri.jpg",
-     "at": 5
+     "at": 5,
+     "img": "08f"
     },
     {
      "card": {
       "ur": "انسانی ہاتھوں کا کمال",
       "en": "Made by human hands"
      },
-     "at": 6
+     "at": 6,
+     "img": "08g"
     }
    ],
    "mood": "calm",
@@ -660,55 +898,99 @@
     "In September 2025, NASA said the chemistry of these spots could be a potential biosignature.",
     "But NASA itself said the same chemistry can also happen without life, so this is not proof yet."
    ],
+   "spoken_ur": [
+    "انیس سو بانوے تک ہم سورج کے علاوہ کسی ستارے کا ایک بھی سیارہ نہیں جانتے تھے۔",
+    "ستمبر دو ہزار پچیس تک ناسا کی فہرست میں چھ ہزار سے زیادہ تصدیق شدہ سیارے ہو چکے ہیں۔",
+    "ان میں کچھ زمین جتنے ہیں، اور اپنے ستارے سے اتنے فاصلے پر ہیں جہاں پانی لیکویڈ، یعنی مائع، فارم میں رہ سکتا ہے۔",
+    "لیکن ایک ضروری بات یاد رکھیں: رہنے کے قابل ہونے کا مطلب یہ نہیں کہ وہاں کوئی رہتا ہے۔",
+    "اس لیے سائنسدان پہلے اپنے پڑوس، یعنی مریخ، پر زندگی کے نشان ڈھونڈ رہے ہیں۔",
+    "آج مریخ ایک ٹھنڈا اور خشک صحرا ہے۔",
+    "فروری دو ہزار اکیس میں ناسا کی پرسیویرنس گاڑی جیزیرو نامی ایک گڑھے میں اتری، جو کبھی ایک جھیل تھا۔",
+    "جولائی دو ہزار چوبیس میں اسے ایک چٹان ملی جس پر چیتے کی کھال جیسے چھوٹے دھبے تھے۔",
+    "ستمبر دو ہزار پچیس میں ناسا نے بتایا کہ ان دھبوں کی کیمسٹری ایک ممکنہ حیاتیاتی نشان ہو سکتی ہے، یعنی بائیولوجیکل سائن۔",
+    "لیکن ناسا نے خود کہا کہ یہی کیمیائی عمل، یعنی کیمیکل ری ایکشن، زندگی کے بغیر بھی ہو سکتا ہے، اس لیے یہ ابھی پروف یا ثبوت نہیں ہے۔"
+   ],
+   "spoken_en": [
+    "Until 1992 we did not know a single planet around any star other than the Sun.",
+    "By September 2025, NASA's list had more than six thousand confirmed planets.",
+    "Some of them are Earth-sized and lie at a distance from their star where water can stay liquid.",
+    "But remember one important thing: habitable does not mean inhabited.",
+    "That is why scientists are first searching for signs of life next door, on Mars.",
+    "Today Mars is a cold, dry desert.",
+    "In February 2021, NASA's Perseverance rover landed in a crater called Jezero, which was once a lake.",
+    "In July 2024 it found a rock with small spots like a leopard's skin.",
+    "In September 2025, NASA said the chemistry of these spots could be a potential biosignature.",
+    "But NASA itself said the same chemistry can also happen without life, so this is not proof yet."
+   ],
+   "spoken_for": "7903724",
    "shots": [
     {
      "card": {
       "ur": "انیس سو بانوے",
       "en": "1992: the first exoplanets"
      },
-     "at": 1
+     "at": 1,
+     "img": "09a"
     },
     {
      "card": {
       "ur": "چھ ہزار سے زیادہ سیارے",
       "en": "6,000+ planets (NASA, 2025)"
      },
-     "at": 2
+     "at": 2,
+     "img": "09b"
     },
     {
      "commons": "File:TRAPPIST-1e artist impression 2018.png",
      "at": 3,
-     "secs": 2
+     "secs": 2,
+     "img": "09c"
     },
     {
      "card": {
       "ur": "رہنے کے قابل ≠ آباد",
       "en": "Habitable is not inhabited"
      },
-     "at": 4
+     "at": 4,
+     "img": "09d"
+    },
+    {
+     "flow": 14,
+     "at": 5,
+     "img": "09f14"
     },
     {
      "commons": "File:OSIRIS Mars true color.jpg",
-     "at": 6
+     "at": 6,
+     "img": "09e"
     },
     {
      "commons": "File:Jezero crater on Mars, sol 14 of Perseverance mission.png",
-     "at": 7
+     "at": 7,
+     "img": "09f"
     },
     {
      "commons": "File:1-PIA26368-Perseverance Finds a Rock with Leopard Spots-annotated.png",
-     "at": 8
+     "at": 8,
+     "img": "09g"
+    },
+    {
+     "flow": 15,
+     "at": 8,
+     "img": "09f15"
     },
     {
      "commons": "File:Sapphire-canyon-sample.jpg",
-     "at": 9
+     "at": 9,
+     "img": "09h"
     },
     {
      "card": {
       "ur": "ممکنہ نشان، ثبوت نہیں",
       "en": "Potential sign, not proof"
      },
-     "at": 10
+     "at": 10,
+     "img": "09i"
     }
    ],
    "mood": "epic",
@@ -756,50 +1038,102 @@
     "But many other experts re-checked the same data and said the hint is not that strong.",
     "Carl Sagan used to say that extraordinary claims require extraordinary evidence."
    ],
+   "spoken_ur": [
+    "مشتری کا چاند یوروپا باہر سے برف کا ایک گولا ہے۔",
+    "لیکن ناسا کے گلیلیو مشن نے انیس سو نوے کی دہائی میں ایسے اشارے پائے کہ اس برف کے نیچے کھارے پانی کا ایک بہت بڑا سمندر ہے، یعنی سالٹ واٹر کا سمندر۔",
+    "زحل کا ایک چھوٹا سا چاند اینسیلاڈس اس سے بھی زیادہ حیران کرتا ہے۔",
+    "اس کے جنوبی قطب سے پانی کے فوارے سیکڑوں کلومیٹر اوپر خلا میں اچھلتے ہیں۔",
+    "ناسا کا کیسینی جہاز ان فواروں کے بیچ سے گزرا، اور اسے پانی، نمک، نامیاتی مادے اور ہائیڈروجن ملی۔",
+    "یعنی زندگی کے اجزا موجود ہیں، لیکن خود زندگی کا ابھی کوئی نشان نہیں ملا۔",
+    "اور اب ہمارے پاس ایک ایسی دوربین ہے جو دوسرے ستاروں کے سیاروں کی ہوا تک کو پرکھ سکتی ہے۔",
+    "دسمبر دو ہزار اکیس میں جیمز ویب خلائی دوربین خلا میں بھیجی گئی۔",
+    "دو ہزار تئیس میں ویب نے تقریباً ایک سو چوبیس نوری سال دور کے ٹو اٹھارہ بی نامی سیارے کی ہوا میں میتھین اور کاربن ڈائی آکسائیڈ پائی۔",
+    "اپریل دو ہزار پچیس میں کیمبرج یونیورسٹی کی ایک ٹیم نے کہا کہ وہاں ایک ایسی گیس کا اشارہ ہے جو زمین پر صرف جاندار بناتے ہیں۔",
+    "لیکن کئی دوسرے ماہرین نے اسی ڈیٹا کو دوبارہ جانچا اور کہا کہ یہ اشارہ اتنا مضبوط نہیں۔",
+    "کارل سیگن کہا کرتے تھے کہ غیر معمولی دعوے کے لیے غیر معمولی ثبوت چاہیے۔"
+   ],
+   "spoken_en": [
+    "Jupiter's moon Europa is a ball of ice on the outside.",
+    "But in the 1990s NASA's Galileo mission found signs that under this ice lies a huge ocean of salty water.",
+    "A small moon of Saturn, Enceladus, is even more surprising.",
+    "From its south pole, fountains of water shoot hundreds of kilometres up into space.",
+    "NASA's Cassini spacecraft flew through these fountains and found water, salt, organic molecules and hydrogen.",
+    "So the ingredients of life are there, but no sign of life itself has been found yet.",
+    "And now we have a telescope that can even test the air of planets around other stars.",
+    "In December 2021 the James Webb Space Telescope was launched into space.",
+    "In 2023 Webb found methane and carbon dioxide in the air of a planet called K2-18b, about one hundred and twenty-four light-years away.",
+    "In April 2025 a team from Cambridge University said there was a hint of a gas that, on Earth, only living things make.",
+    "But many other experts re-checked the same data and said the hint is not that strong.",
+    "Carl Sagan used to say that extraordinary claims require extraordinary evidence."
+   ],
+   "spoken_for": "9854440",
    "shots": [
     {
      "commons": "File:PIA19048 realistic color Europa mosaic.jpg",
-     "at": 1
+     "at": 1,
+     "img": "10a"
+    },
+    {
+     "flow": 16,
+     "at": 2,
+     "img": "10f16"
     },
     {
      "commons": "File:PIA17202 - Approaching Enceladus.jpg",
-     "at": 3
+     "at": 3,
+     "img": "10b"
+    },
+    {
+     "flow": 17,
+     "at": 4,
+     "img": "10f17"
     },
     {
      "commons": "File:Enceladus plume molecules.jpg",
-     "at": 5
+     "at": 5,
+     "img": "10c"
     },
     {
      "card": {
       "ur": "اجزا ہیں، زندگی کا نشان نہیں",
       "en": "Ingredients, not life"
      },
-     "at": 6
+     "at": 6,
+     "img": "10d"
+    },
+    {
+     "flow": 18,
+     "at": 7,
+     "img": "10f18"
     },
     {
      "search": "K2-18b artist impression",
-     "at": 9
+     "at": 9,
+     "img": "10e"
     },
     {
      "card": {
       "ur": "میتھین + کاربن ڈائی آکسائیڈ",
       "en": "Methane + CO2 (2023)"
      },
-     "at": 9
+     "at": 9,
+     "img": "10f"
     },
     {
      "card": {
       "ur": "دو ہزار پچیس: زندگی کی گیس؟",
       "en": "2025: a gas made by life?"
      },
-     "at": 10
+     "at": 10,
+     "img": "10g"
     },
     {
      "card": {
       "ur": "غیر معمولی دعویٰ = غیر معمولی ثبوت",
       "en": "Extraordinary claims, extraordinary evidence"
      },
-     "at": 12
+     "at": 12,
+     "img": "10h"
     }
    ],
    "mood": "epic",
@@ -831,6 +1165,25 @@
     "So not everything strange is alien, but everything strange deserves a careful look.",
     "So if aliens exist, why this silence so far?"
    ],
+   "spoken_ur": [
+    "انیس اکتوبر دو ہزار سترہ کو ہوائی کی ایک دوربین نے ایک ایسی چیز دیکھی جو کسی دوسرے ستارے کی طرف سے آئی تھی۔",
+    "سب سے عجیب بات یہ تھی کہ سورج سے دور جاتے ہوئے اس کی رفتار تھوڑی سی بڑھی، حالانکہ اس سے کوئی گیس نکلتی نظر نہیں آئی۔",
+    "ہارورڈ کے سائنسدان آوی لوب نے کہا کہ یہ کسی تہذیب کا بنایا ہوا روشنی سے چلنے والا بادبان بھی ہو سکتا ہے۔",
+    "زیادہ تر ماہرینِ فلکیات نے اس سے اتفاق نہیں کیا۔",
+    "دو ہزار تئیس میں ایک تحقیق نے کہا کہ برف میں پھنسی ہائیڈروجن گیس کا آہستہ آہستہ نکلنا، جو دوربین کو نظر نہیں آتی، اس رفتار کی وجہ ہو سکتا ہے۔",
+    "یعنی ہر عجیب چیز ایلین نہیں ہوتی، لیکن ہر عجیب چیز کو غور سے دیکھنا ضرور چاہیے۔",
+    "تو اگر ایلینز ہیں، تو اب تک یہ خاموشی کیوں ہے؟"
+   ],
+   "spoken_en": [
+    "On 19 October 2017 a telescope in Hawaii spotted an object that had come from another star.",
+    "The strangest thing was that it sped up slightly while moving away from the Sun, though no gas was seen coming off it.",
+    "Harvard scientist Avi Loeb said it could even be a light-powered sail built by a civilisation.",
+    "Most astronomers did not agree.",
+    "In 2023 a study said that hydrogen gas slowly escaping from its ice, invisible to telescopes, could explain the push.",
+    "So not everything strange is alien, but everything strange deserves a careful look.",
+    "So if aliens exist, why this silence so far?"
+   ],
+   "spoken_for": "5324204",
    "shots": [
     {
      "map": {
@@ -844,28 +1197,37 @@
       ],
       "title": "Pan-STARRS, Hawaii, 2017"
      },
-     "at": 1
+     "at": 1,
+     "img": "11a"
+    },
+    {
+     "flow": 19,
+     "at": 1,
+     "img": "11f19"
     },
     {
      "card": {
       "ur": "رفتار بڑھی، گیس نظر نہیں آئی",
       "en": "Sped up, no gas seen"
      },
-     "at": 2
+     "at": 2,
+     "img": "11b"
     },
     {
      "card": {
       "ur": "روشنی کا بادبان؟",
       "en": "A light sail?"
      },
-     "at": 3
+     "at": 3,
+     "img": "11c"
     },
     {
      "card": {
       "ur": "دو ہزار تئیس: ہائیڈروجن",
       "en": "2023: escaping hydrogen"
      },
-     "at": 5
+     "at": 5,
+     "img": "11d"
     }
    ],
    "mood": "tense",
@@ -900,45 +1262,81 @@
     "For more true, science-based stories like this, subscribe to the channel and press the bell button.",
     "See you in the next video, goodbye."
    ],
+   "spoken_ur": [
+    "ماہرِ معاشیات رابن ہینسن کا خیال ہے کہ زندگی سے خلائی تہذیب تک کے راستے میں ایک بڑی چھلنی ہے، جسے پار کرنا تقریباً ناممکن ہے۔",
+    "انیس سو تہتر میں جان بال نے کہا کہ شاید ایلینز ہمیں دور سے دیکھ رہے ہیں، جیسے ہم چڑیا گھر میں جانوروں کو دیکھتے ہیں۔",
+    "چینی ادیب لیو سی شن نے اپنے ایک ناول میں ایک ڈراؤنا خیال پیش کیا کہ کائنات ایک اندھیرا جنگل ہے جہاں ہر تہذیب چھپ کر رہتی ہے۔",
+    "سچ یہ ہے کہ آج تک ایلینز کا کوئی ثبوت نہیں ملا، اور یہ بھی ثابت نہیں ہوا کہ وہ نہیں ہیں۔",
+    "فروری انیس سو نوے میں وائجر ون نے تقریباً چھ ارب کلومیٹر دور سے زمین کی تصویر لی، روشنی کا ایک ننھا سا نقطہ۔",
+    "کارل سیگن نے اسے ہلکا نیلا نقطہ کہا، اور یاد دلایا کہ ہم سب اور ہماری پوری تاریخ اسی ایک ذرے پر ہے۔",
+    "آپ کیا سوچتے ہیں، کیا ہم اکیلے ہیں؟",
+    "اپنی رائے کمنٹ میں ضرور لکھیں۔",
+    "ایسی ہی سچی اور سائنسی کہانیوں کے لیے چینل کو سبسکرائب کریں اور گھنٹی کا بٹن دبا دیں۔",
+    "اگلی ویڈیو میں ملتے ہیں، اللہ حافظ۔"
+   ],
+   "spoken_en": [
+    "Economist Robin Hanson thinks there is a great filter on the road from life to a space civilisation, one that is almost impossible to pass.",
+    "In 1973 John Ball suggested that aliens may be watching us from afar, the way we watch animals in a zoo.",
+    "The Chinese writer Liu Cixin, in one of his novels, offered a frightening idea: the universe is a dark forest where every civilisation hides.",
+    "The truth is that no proof of aliens has been found so far, and it has not been proven that they do not exist.",
+    "In February 1990 Voyager 1 photographed the Earth from about six billion kilometres away: a tiny dot of light.",
+    "Carl Sagan called it the pale blue dot, and reminded us that all of us and our whole history are on that one speck.",
+    "What do you think, are we alone?",
+    "Please write your view in the comments.",
+    "For more true, science-based stories like this, subscribe to the channel and press the bell button.",
+    "See you in the next video, goodbye."
+   ],
+   "spoken_for": "7131882",
    "shots": [
     {
      "card": {
       "ur": "بڑی چھلنی",
       "en": "The Great Filter (Hanson)"
      },
-     "at": 1
+     "at": 1,
+     "img": "12a"
     },
     {
      "card": {
       "ur": "چڑیا گھر کا خیال، انیس سو تہتر",
       "en": "The Zoo Hypothesis, 1973"
      },
-     "at": 2
+     "at": 2,
+     "img": "12b"
     },
     {
      "card": {
       "ur": "اندھیرا جنگل (ناول)",
       "en": "The Dark Forest (a novel)"
      },
-     "at": 3
+     "at": 3,
+     "img": "12c"
+    },
+    {
+     "flow": 20,
+     "at": 3,
+     "img": "12f20"
     },
     {
      "card": {
       "ur": "نہ ثبوت ہاں کا، نہ ناں کا",
       "en": "No proof either way"
      },
-     "at": 4
+     "at": 4,
+     "img": "12d"
     },
     {
      "commons": "File:Pale Blue Dot.jpg",
-     "at": 5
+     "at": 5,
+     "img": "12e"
     },
     {
      "card": {
       "ur": "کیا ہم اکیلے ہیں؟",
       "en": "Are we alone?"
      },
-     "at": 7
+     "at": 7,
+     "img": "12f"
     }
    ],
    "mood": "calm",
