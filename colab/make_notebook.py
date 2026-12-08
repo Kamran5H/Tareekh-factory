@@ -79,6 +79,13 @@ os.environ.update({"TK_WORK": "/content/work", "TK_NVENC": "1" if _nvenc else "0
                    "TK_PARALLAX": "1" if _gpu else "0",
                    "LD_LIBRARY_PATH": ":".join(_libs + [os.environ.get("LD_LIBRARY_PATH", "")]).strip(":"),
                    "PYTHONIOENCODING": "utf-8", "PYTHONUNBUFFERED": "1", "HF_HUB_DISABLE_PROGRESS_BARS": "1"})
+# Hugging Face token (optional, only from Colab's 🔑 Secrets - never written in this notebook): faster speech-model download, no warning
+try:
+    from google.colab import userdata
+    _hf = userdata.get("HF_TOKEN")
+    if _hf: os.environ["HF_TOKEN"] = _hf; print("Hugging Face token: found in Colab Secrets ✅")
+except Exception:
+    print("Hugging Face token: not set (fine - only a warning). To add it: 🔑 Secrets on the left > HF_TOKEN.")
 os.makedirs("/content/work", exist_ok=True)
 if FACTORY + "/factory" not in sys.path: sys.path.insert(0, FACTORY + "/factory")
 import channel   # video number -> ev001 (prefix in CHANNEL.txt)
