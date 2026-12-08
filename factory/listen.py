@@ -39,7 +39,12 @@ def main():
     data = json.loads(jf.read_text(encoding="utf-8"))
     rec = RECS / ep
     scenes = data["scenes"]
-    have = [i for i in range(1, len(scenes) + 1) if (rec / f"{i:02d}.wav").exists()]
+    try:                                                    # shortened script: cut the missing scenes out of the old takes
+        import reuse_takes
+        reuse_takes.fill(ep, scenes)
+    except Exception as ex:
+        print(f"  (could not re-use the old recordings: {str(ex)[:200]})", flush=True)
+    have =[i for i in range(1, len(scenes) + 1) if (rec / f"{i:02d}.wav").exists()]
     gone = [i for i in range(1, len(scenes) + 1) if i not in have]
     if not have:
         print(f"  No recordings found in  recordings / {ep} .")

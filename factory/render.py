@@ -645,6 +645,11 @@ def main():
         eps = todo
         if not eps: print("Nothing recorded to render."); return
     for e in eps:
+        try:                                                # shortened script: cut the missing scenes out of the old takes
+            import reuse_takes
+            reuse_takes.fill(e.stem, json.loads(e.read_text(encoding="utf-8"))["scenes"])
+        except Exception as ex:
+            print(f"  (could not re-use the old recordings: {str(ex)[:200]})", flush=True)
         miss = missing_takes(e)
         if miss:
             print(f"\n  {e.stem}: STOPPED - some recordings are missing, so the video would get a robot voice:")
