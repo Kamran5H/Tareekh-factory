@@ -1,0 +1,26 @@
+EXPLANATION VIDEOS - HOW TO MAKE ONE VIDEO
+===========================================================================
+Double-click  "Explanation Studio"  on the desktop   (or  0 START - Explanation Studio.bat  in this folder).
+Always press the YELLOW button. It moves to the next step by itself.
+
+1  RECORD          The script is on the screen. Record, read it exactly, Stop, next scene.
+2  FLOW PICTURES   Google Flow opens, and a black helper window. Set Flow to IMAGE, 16:9. Click the prompt box, press F9
+                   (the prompt is pasted), press Generate. Again for each prompt. It tells you when to switch to VIDEO.
+                   Then download every result: names and saving happen by themselves.
+3  MAKE VIDEO      Colab opens. Press the play button of box 3 and wait for DONE. Nothing to type.
+                   (First time only: Runtime > Change runtime type > T4 GPU > Save.)
+4  PUBLISH         Look at the finished video first. It uploads only after you type YES.
+
+You do not need to transcribe. Colab listens to your voice by itself to time the subtitles.
+
+THE NEXT VIDEO (Claude, or ChatGPT / Gemini when Claude's limit is finished)
+   Claude:   type  NEXT VIDEO   or   VIDEO ON: <topic>
+   Others:   in the Studio press  New script  -> type a topic -> paste (Ctrl+V) into the chat -> copy its whole answer
+             -> press  Save AI answer.  Script, upload text and Flow prompts are saved together.
+             Mistakes found? They are copied by themselves: paste them into the same chat, copy the new answer, save again.
+
+A picture is wrong?     Studio > Drop a wrong picture, then MAKE VIDEO again with MAKE_AGAIN ticked in box 3.
+Record a scene again?   Studio > RECORD, then MAKE VIDEO again with MAKE_AGAIN ticked.
+After some days on YouTube:  AI HELP.bat > 5  shows where the viewers left.
+
+The other files here are the parts that the Studio opens. You can also start them by hand.

@@ -46,9 +46,11 @@ The FLOW FOLDER below = "Flow pictures and videos" in Google Drive (in a plain g
 Heavy work (TRANSCRIBE, RENDER) runs on Google Colab: "2 and 3 - COLAB transcribe and render.ipynb";
 the same on the laptop (slower): _factory\laptop tools\.)  There is NO phone recording any more.
 1. SCRIPT (Claude)      episodes\evNNN.json + episodes\evNNN_upload.txt, queue updated in TOPICS_DONE.txt.
-2. RECORD (him)         "1 RECORD.bat" (laptop browser, line by line). He speaks freely and may add his own words.
-3. TRANSCRIBE (him)     Colab box 1 START + box 2 TRANSCRIBE -> FLOW FOLDER\evNNN\TRANSCRIPT.txt + transcript.json.
-4. CHECK + SUBTITLES + FLOW PROMPTS (Claude) - see "AFTER THE RECORDING" below.
+2. RECORD (him)         "1 RECORD.bat" (laptop browser, line by line). He reads the script exactly as written.
+3. FLOW PROMPTS (Claude) written TOGETHER with the script (step 1), so he never waits: see C under "AFTER THE RECORDING".
+4. NO TRANSCRIBE STEP (Kamran, 25 Dec 2026). RENDER listens by itself to time the subtitles. Colab box 2 is only for a
+                        video where he did not follow the script; then "AFTER THE RECORDING" below applies.
+   He does everything from one window: "0 START - Explanation Studio.bat" (Record, Flow pictures, Make video, Publish).
 5. FLOW (him)           pastes each prompt into Google Flow, saves output N as FLOW FOLDER\evNNN\NN.jpg or NN.mp4.
 6. RENDER (him)         Colab box 1 START + box 3 RENDER -> Ready to Upload\evNNN\ (video, 3 Shorts, thumbnail, Urdu + English .srt, chapters).
 7. UPLOAD (him)         uploads the files in YouTube Studio by hand, then "4 DETAILS - after uploading.bat".
@@ -180,7 +182,7 @@ K. FACTORY JSON (episodes\evNNN.json, format 2 - copy the structure of examples\
    Optional: "thumb_image":"01f02" (the picture for the thumbnail; without it the best opening picture is used) and
    "thumb_text"/"thumb_ur" inside a Short (its own cover words). "thumb_sub" is not used any more.
    Before recording, shots are real pictures, maps and cards (6-10 per scene, "at" = sentence number, in order).
-   Flow shots ({"flow": N}) are added in step 4C. After recording, step 4B adds "spoken_ur" and "spoken_en".
+   Flow shots ({"flow": N}) are added from PROMPTS.txt by the factory. "spoken_ur"/"spoken_en" only if he did not follow the script.
 L. Update TOPICS_DONE.txt (number, topic, title, date, NEXT line) and VIDEO_STATUS.txt (SCRIPT SAVED).
 
 QUALITY GATE (a script that breaks one of these is rejected - learned from the first ev001 draft, Dec 2026)

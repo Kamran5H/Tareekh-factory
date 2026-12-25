@@ -10,18 +10,18 @@ import sys
 from pathlib import Path
 
 md = lambda s: {"cell_type": "markdown", "metadata": {}, "source": s}
-code = lambda s: {"cell_type": "code", "metadata": {"cellView": "form"}, "execution_count": None, "outputs": [], "source": s}
+code = lambda s, i: {"cell_type": "code", "metadata": {"cellView": "form", "id": i}, "execution_count": None, "outputs": [], "source": s}
 
 INTRO = """# 🎬 Explanation Videos — Colab
 **First time only:** menu **Runtime → Change runtime type → T4 GPU → Save**.
 
-Press ▶ on the box you need. Box 2 and box 3 start box 1 by themselves if you forgot it.
+**To make your video press only ▶ of box 3.** It starts box 1 by itself and finds the right video. Nothing to type.
 
 | Box | What it does | When |
 |---|---|---|
 | **1. START** | connects your Google Drive and gets the tools ready (2–3 min) | every time you open this page |
-| **2. TRANSCRIBE** | listens to your recordings, writes every word, gets the real proof pictures + check sheet | after you record |
-| **3. RENDER** | makes the finished video, Shorts, thumbnail and subtitles | after the Flow pictures/videos are saved |
+| 2. TRANSCRIBE (not needed) | writes down every word you said, to compare it with the script | only if you did not read the script exactly |
+| **3. RENDER** | makes the finished video, Shorts, thumbnail and subtitles | after recording and saving the Flow pictures |
 
 Everything is saved in **My Drive › Explanation Videos**. When a box says **DONE**, wait one minute (Google Drive saves the files), then you can close the page.
 """
@@ -106,7 +106,7 @@ AUTO = "if 'tk' not in globals():\n    print('Box 1 was not run yet - running it
 
 BOX1 = "# @title ▶ 1. START — connect Google Drive and get ready\n" + START + 'print("Next: box 2 (TRANSCRIBE) or box 3 (RENDER).")\n'
 
-TRANSCRIBE = r'''# @title ▶ 2. TRANSCRIBE — write down every word you said
+TRANSCRIBE = r'''# @title ▶ 2. TRANSCRIBE (not needed) — write down every word you said
 VIDEO_NUMBER = "1"  # @param {type:"string"}
 LISTEN_AGAIN = False  # @param {type:"boolean"}
 # @markdown Tick **LISTEN_AGAIN** only if you recorded a scene again and the old text is still shown.
@@ -128,12 +128,18 @@ if code == 0:
 '''
 
 RENDER = r'''# @title ▶ 3. RENDER — make the finished video
-VIDEO_NUMBER = "1"  # @param {type:"string"}
+VIDEO_NUMBER = ""  # @param {type:"string"}
 MAKE_AGAIN = False  # @param {type:"boolean"}
-# @markdown Tick **MAKE_AGAIN** to throw away an old finished video of this number and make it new.
+# @markdown Leave VIDEO_NUMBER empty: it takes the video you recorded. Tick **MAKE_AGAIN** to throw away an old finished video of this number and make it new.
 ''' + AUTO + r'''import os, glob, shutil, time
 _t0 = time.time()
-ep = channel.ep(VIDEO_NUMBER)
+if VIDEO_NUMBER.strip(): ep = channel.ep(VIDEO_NUMBER)
+else:
+    import importlib, steps
+    importlib.reload(steps)
+    ep, _msg = steps.pick_render()
+    if not ep: raise SystemExit("❌ " + _msg)
+    print(_msg)
 out = f"{TOP}/Ready to Upload/{ep}"
 if MAKE_AGAIN and os.path.isdir(out):
     for f in glob.glob(out + "/*.mp4"): os.remove(f)
@@ -152,7 +158,7 @@ nb = {"nbformat": 4, "nbformat_minor": 0,
       "metadata": {"colab": {"provenance": [], "gpuType": "T4", "name": "Explanation Videos - Colab"},
                    "accelerator": "GPU", "kernelspec": {"name": "python3", "display_name": "Python 3"},
                    "language_info": {"name": "python"}},
-      "cells": [md(INTRO), code(BOX1), code(TRANSCRIBE), code(RENDER)]}
+      "cells": [md(INTRO), code(BOX1, "start"), code(TRANSCRIBE, "transcribe"), code(RENDER, "render")]}
 
 if __name__ == "__main__":
     here = Path(__file__).resolve().parent

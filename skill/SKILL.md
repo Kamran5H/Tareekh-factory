@@ -10,7 +10,8 @@ Everything lives in Google Drive: `G:\My Drive\Explanation Videos\` on the lapto
 Channel name, Urdu watermark, hashtag, channel id and the video prefix (`ev` -> ev001) are in `_factory\CHANNEL.txt`
 (`factory/channel.py`). The earlier channel's work (Tareekh Ki Kahani, tk001-tk015) is archived in
 `_factory\_old Tareekh Ki Kahani\` - never remake those topics.
-- Top level = only working things: `1 RECORD.bat`, `AI HELP - script and Flow prompts (any AI).bat`,
+- Top level = only working things: `0 START - Explanation Studio.bat` (the ONE window he uses: `factory/studio.py`, state in
+  `factory/steps.py`; the other files are opened by it), `1 RECORD.bat`, `AI HELP - script and Flow prompts (any AI).bat`,
   `2 and 3 - COLAB transcribe and render.ipynb`, `4 DETAILS - after uploading.bat`, `START HERE.txt`, and the folders
   `Flow pictures and videos\` (= FLOW FOLDER), `Ready to Upload\`. NO phone recording any more (old phone tools are in
   `_factory\_old phone tools\`; never bring them back).
@@ -42,9 +43,12 @@ Claude cannot press Run in Colab: the user runs the boxes; Claude reads the resu
    upload file; it warns about a long hook or scene, more than 5 chapters, a long title or thumbnail text). Facts it cannot check:
    re-read every number, name and date against the sources yourself.
 4. Update `TOPICS_DONE.txt` and `VIDEO_STATUS.txt`. Commit (git-dir above; the hook syncs it to GitHub).
-5. Tell him: record with `1 RECORD.bat`, then Colab box 2 TRANSCRIBE (it runs box 1 START by itself).
+5. ALSO WRITE THE FLOW PROMPTS NOW (Step 4, points 4-5), from the script. He reads it exactly, so there is NO transcribe step
+   (his decision, 25 Dec 2026). RENDER listens by itself for the subtitle times and gets the proof pictures.
+6. Tell him: open Explanation Studio and press the yellow button. Never list more steps than that.
+- `factory/` top-level bats and START HERE.txt are not in git: after changing one, copy it to `top level files/` and commit.
 
-## Step 4 - "transcribed evNNN": check, exact subtitles, Flow prompts
+## Step 4 - Flow prompts (with the script); points 0-3 only if he says "transcribed evNNN"
 0. TRANSCRIPT.txt starts with "RE-RECORD THESE LINES" (`python factory/rerecord.py NNN`): give him that list first.
 1. Read `Flow pictures and videos\evNNN\transcript.json` (stamps, missing_scenes, sentences: scene, sentence, start,
    said, added, script, skipped) and the scene JSON.
@@ -63,7 +67,7 @@ Claude cannot press Run in Colab: the user runs the boxes; Claude reads the resu
    existing picture name (`"img": "05b"`) and names Flow shots `05f07`, so Shorts' "image" and downloaded pictures
    never shift. Adding by hand: give the new shot `"img": "<scene>f<NN>"` and never re-order old shots.
    Then `python factory/flow_validator.py NNN` must say VALID.
-6. Colab box 2 TRANSCRIBE (and laptop tools\2 TRANSCRIBE) already ran `pics_only.py` after listening (his rule: all heavy work in Colab). Only re-run `python factory/pics_only.py evNNN` yourself after changing a picture; inspect `images\evNNN\PICTURES_CHECK.jpg` (and `SHOTLIST_evNNN.txt`)
+6. Look at every Commons picture when you write the script (small versions are enough). Run `python factory/pics_only.py evNNN` yourself after changing a picture; inspect `images\evNNN\PICTURES_CHECK.jpg` (and `SHOTLIST_evNNN.txt`)
    before telling Kamran to render. Fix/replace any bad `"commons"` or `"search"` shot or add `"skip": true`. Commit.
 7. Tell him: make the outputs in Google Flow, save as `01.jpg ... NN.mp4` in that folder, then Colab box 3 RENDER.
 

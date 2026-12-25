@@ -21,18 +21,30 @@
    ],
    "shots": [
     {
+     "flow": 1,
+     "at": 1,
+     "img": "01f01"
+    },
+    {
      "card": {
       "ur": "دو ستمبر ۱۸۵۴",
       "en": "2 September 1854"
      },
-     "at": 2
+     "at": 2,
+     "img": "01a"
+    },
+    {
+     "flow": 2,
+     "at": 2,
+     "img": "01f02"
     },
     {
      "card": {
       "ur": "سولہ گھنٹے",
       "en": "Sixteen hours"
      },
-     "at": 3
+     "at": 3,
+     "img": "01b"
     },
     {
      "map": {
@@ -53,22 +65,26 @@
       "title": "London, 1854",
       "tight": true
      },
-     "at": 4
+     "at": 4,
+     "img": "01c"
     },
     {
      "commons": "File:Area around Golden Square during Cholera Epidemic. Wellcome L0005796.jpg",
-     "at": 5
+     "at": 5,
+     "img": "01d"
     },
     {
      "card": {
       "ur": "موت کیسے پہنچی؟",
       "en": "How did death get there?"
      },
-     "at": 6
+     "at": 6,
+     "img": "01e"
     },
     {
      "commons": "File:Punch-A Court for King Cholera.png",
-     "at": 7
+     "at": 7,
+     "img": "01f"
     }
    ],
    "mood": "tense",
@@ -109,42 +125,60 @@
       "title": "Broad Street, Soho",
       "tight": true
      },
-     "at": 1
+     "at": 1,
+     "img": "02a"
     },
     {
      "card": {
       "ur": "جمعرات، ۳۱ اگست",
       "en": "Thursday, 31 August"
      },
-     "at": 2
+     "at": 2,
+     "img": "02b"
+    },
+    {
+     "flow": 3,
+     "at": 2,
+     "img": "02f03"
     },
     {
      "card": {
       "ur": "تین دن، ۱۲۷ موتیں",
       "en": "Three days, 127 deaths"
      },
-     "at": 3
+     "at": 3,
+     "img": "02c"
     },
     {
      "commons": "File:Il cholera di Palermo del 1835.jpg",
      "at": 4,
-     "skip": true
+     "skip": true,
+     "img": "02d"
     },
     {
      "commons": "File:Punch-A Court for King Cholera.png",
-     "at": 5
+     "at": 5,
+     "img": "02e"
+    },
+    {
+     "flow": 4,
+     "at": 5,
+     "img": "02f04"
     },
     {
      "commons": "File:Cholera-nlm nlmuid-101393375-imgAA.JPG",
-     "at": 6
+     "at": 6,
+     "img": "02f"
     },
     {
      "commons": "File:Monster Soup commonly called Thames Water. Wellcome V0011218.jpg",
-     "at": 7
+     "at": 7,
+     "img": "02g"
     },
     {
      "commons": "File:John Snow.jpg",
-     "at": 8
+     "at": 8,
+     "img": "02h"
     }
    ],
    "mood": "tense",
@@ -178,41 +212,54 @@
    "shots": [
     {
      "commons": "File:John Snow.jpg",
-     "at": 1
+     "at": 1,
+     "img": "03a"
     },
     {
      "card": {
       "ur": "ہوا یا پیٹ؟",
       "en": "Air, or stomach?"
      },
-     "at": 2
+     "at": 2,
+     "img": "03b"
     },
     {
      "commons": "File:Area around Golden Square during Cholera Epidemic. Wellcome L0005796.jpg",
-     "at": 3
+     "at": 3,
+     "img": "03c"
+    },
+    {
+     "flow": 5,
+     "at": 3,
+     "img": "03f05"
     },
     {
      "commons": "File:Punch-A Court for King Cholera.png",
-     "at": 4
+     "at": 4,
+     "img": "03d"
     },
     {
      "commons": "File:John Snow memorial and pub.jpg",
-     "at": 5
+     "at": 5,
+     "img": "03e"
     },
     {
      "commons": "File:Snow-cholera-map-1.jpg",
-     "at": 6
+     "at": 6,
+     "img": "03f"
     },
     {
      "commons": "File:Cholera-nlm nlmuid-101393375-imgAA.JPG",
-     "at": 7
+     "at": 7,
+     "img": "03g"
     },
     {
      "card": {
       "ur": "شک، ثبوت نہیں",
       "en": "Suspicion, not proof"
      },
-     "at": 8
+     "at": 8,
+     "img": "03h"
     }
    ],
    "mood": "calm",
@@ -244,7 +291,8 @@
       "ur": "وہی ہوا، مگر زندہ",
       "en": "Same air, but alive"
      },
-     "at": 1
+     "at": 1,
+     "img": "04a"
     },
     {
      "map": {
@@ -266,40 +314,52 @@
       "tight": true,
       "routes": "none"
      },
-     "at": 2
+     "at": 2,
+     "img": "04b"
     },
     {
      "card": {
       "ur": "۵۳۵ لوگ",
       "en": "535 people"
      },
-     "at": 3
+     "at": 3,
+     "img": "04c"
+    },
+    {
+     "flow": 6,
+     "at": 3,
+     "img": "04f06"
     },
     {
      "commons": "File:Snow-cholera-map-1.jpg",
-     "at": 4
+     "at": 4,
+     "img": "04d"
     },
     {
      "card": {
       "ur": "مرے کتنے؟",
       "en": "How many died?"
      },
-     "at": 5
+     "at": 5,
+     "img": "04e"
     },
     {
      "card": {
       "ur": "صرف پانچ",
       "en": "Only five"
      },
-     "at": 6
+     "at": 6,
+     "img": "04f"
     },
     {
      "commons": "File:Area around Golden Square during Cholera Epidemic. Wellcome L0005796.jpg",
-     "at": 7
+     "at": 7,
+     "img": "04g"
     },
     {
      "commons": "File:John Snow.jpg",
-     "at": 8
+     "at": 8,
+     "img": "04h"
     }
    ],
    "mood": "tense",
@@ -332,40 +392,52 @@
    "shots": [
     {
      "commons": "File:Punch-A Court for King Cholera.png",
-     "at": 1
+     "at": 1,
+     "img": "05a"
     },
     {
      "card": {
       "ur": "۷۰ سے زیادہ مزدور",
       "en": "More than 70 workers"
      },
-     "at": 2
+     "at": 2,
+     "img": "05b"
     },
     {
      "commons": "File:John Snow.jpg",
-     "at": 3
+     "at": 3,
+     "img": "05c"
     },
     {
      "card": {
       "ur": "ایک بھی نہیں",
       "en": "Not one"
      },
-     "at": 4
+     "at": 4,
+     "img": "05d"
     },
     {
      "card": {
       "ur": "مفت بیئر، زندگی",
       "en": "Free beer, saved lives"
      },
-     "at": 5
+     "at": 5,
+     "img": "05e"
+    },
+    {
+     "flow": 7,
+     "at": 5,
+     "img": "05f07"
     },
     {
      "commons": "File:Cholera-nlm nlmuid-101393375-imgAA.JPG",
-     "at": 6
+     "at": 6,
+     "img": "05f"
     },
     {
      "commons": "File:Snow-cholera-map-1.jpg",
-     "at": 7
+     "at": 7,
+     "img": "05g"
     }
    ],
    "mood": "calm",
@@ -397,44 +469,57 @@
       "ur": "گھر نمبر ۳۷",
       "en": "Number 37"
      },
-     "at": 1
+     "at": 1,
+     "img": "06a"
     },
     {
      "commons": "File:Area around Golden Square during Cholera Epidemic. Wellcome L0005796.jpg",
-     "at": 2
+     "at": 2,
+     "img": "06b"
     },
     {
      "card": {
       "ur": "پانی کے دو ٹب",
       "en": "Two tubs of water"
      },
-     "at": 3
+     "at": 3,
+     "img": "06c"
+    },
+    {
+     "flow": 8,
+     "at": 3,
+     "img": "06f08"
     },
     {
      "commons": "File:Snow-cholera-map-1.jpg",
-     "at": 4
+     "at": 4,
+     "img": "06d"
     },
     {
      "commons": "File:John Snow memorial and pub.jpg",
-     "at": 5
+     "at": 5,
+     "img": "06e"
     },
     {
      "card": {
       "ur": "۱۸ مزدور مر گئے",
       "en": "18 workers died"
      },
-     "at": 6
+     "at": 6,
+     "img": "06f"
     },
     {
      "card": {
       "ur": "ایلی",
       "en": "Eley"
      },
-     "at": 7
+     "at": 7,
+     "img": "06g"
     },
     {
      "commons": "File:John Snow.jpg",
-     "at": 8
+     "at": 8,
+     "img": "06h"
     }
    ],
    "mood": "tense",
@@ -463,44 +548,62 @@
    "shots": [
     {
      "commons": "File:John Snow memorial and pub.jpg",
-     "at": 1
+     "at": 1,
+     "img": "07a"
     },
     {
      "card": {
       "ur": "۸ ستمبر ۱۸۵۴",
       "en": "8 September 1854"
      },
-     "at": 2
+     "at": 2,
+     "img": "07b"
+    },
+    {
+     "flow": 9,
+     "at": 2,
+     "img": "07f09"
     },
     {
      "commons": "File:Pump Handle - John Snow 2.jpg",
-     "at": 3
+     "at": 3,
+     "img": "07c"
     },
     {
      "commons": "File:Snow-cholera-map-1.jpg",
-     "at": 4
+     "at": 4,
+     "img": "07d"
     },
     {
      "card": {
       "ur": "کس نے یقین کیا؟",
       "en": "Who believed him?"
      },
-     "at": 5
+     "at": 5,
+     "img": "07e"
     },
     {
      "card": {
       "ur": "پادری ہنری وائٹ ہیڈ",
       "en": "Rev. Henry Whitehead"
      },
-     "at": 6
+     "at": 6,
+     "img": "07f"
     },
     {
      "commons": "File:Area around Golden Square during Cholera Epidemic. Wellcome L0005796.jpg",
-     "at": 7
+     "at": 7,
+     "img": "07g"
+    },
+    {
+     "flow": 10,
+     "at": 7,
+     "img": "07f10"
     },
     {
      "commons": "File:Pump Handle - John Snow 2.jpg",
-     "at": 8
+     "at": 8,
+     "img": "07h"
     }
    ],
    "mood": "tense",
@@ -537,44 +640,62 @@
       "ur": "گھر نمبر ۴۰",
       "en": "Number 40"
      },
-     "at": 1
+     "at": 1,
+     "img": "08a"
     },
     {
      "card": {
       "ur": "پانچ مہینے کی بچی",
       "en": "A five-month-old baby"
      },
-     "at": 2
+     "at": 2,
+     "img": "08b"
     },
     {
      "commons": "File:Punch-A Court for King Cholera.png",
-     "at": 3
+     "at": 3,
+     "img": "08c"
+    },
+    {
+     "flow": 11,
+     "at": 3,
+     "img": "08f11"
     },
     {
      "commons": "File:Installation of the sewerage system of the Metropolis Wellcome M0010346.jpg",
-     "at": 4
+     "at": 4,
+     "img": "08d"
     },
     {
      "card": {
       "ur": "تین فٹ سے بھی کم",
       "en": "Less than 3 feet"
      },
-     "at": 5
+     "at": 5,
+     "img": "08e"
+    },
+    {
+     "flow": 12,
+     "at": 5,
+     "img": "08f12"
     },
     {
      "commons": "File:Monster Soup commonly called Thames Water. Wellcome V0011218.jpg",
-     "at": 6
+     "at": 6,
+     "img": "08f"
     },
     {
      "commons": "File:Pump Handle - John Snow 2.jpg",
-     "at": 7
+     "at": 7,
+     "img": "08g"
     },
     {
      "card": {
       "ur": "اس نے مان لیا",
       "en": "He admitted it"
      },
-     "at": 8
+     "at": 8,
+     "img": "08h"
     }
    ],
    "mood": "tense",
@@ -607,15 +728,18 @@
       "ur": "ہیمپسٹیڈ کی بیوہ",
       "en": "The widow of Hampstead"
      },
-     "at": 1
+     "at": 1,
+     "img": "09a"
     },
     {
      "commons": "File:John Snow.jpg",
-     "at": 2
+     "at": 2,
+     "img": "09b"
     },
     {
      "commons": "File:John Snow Pub 1.jpg",
-     "at": 3
+     "at": 3,
+     "img": "09c"
     },
     {
      "map": {
@@ -642,26 +766,41 @@
       "title": "One bottle, every day",
       "tight": true
      },
-     "at": 4
+     "at": 4,
+     "img": "09d"
+    },
+    {
+     "flow": 13,
+     "at": 4,
+     "img": "09f13"
     },
     {
      "card": {
       "ur": "۳۱ اگست کی بوتل",
       "en": "The bottle of 31 August"
      },
-     "at": 5
+     "at": 5,
+     "img": "09e"
     },
     {
      "commons": "File:Vibrio cholerae.jpg",
-     "at": 6
+     "at": 6,
+     "img": "09f"
+    },
+    {
+     "flow": 14,
+     "at": 6,
+     "img": "09f14"
     },
     {
      "commons": "File:John Snow memorial and pub.jpg",
-     "at": 7
+     "at": 7,
+     "img": "09g"
     },
     {
      "commons": "File:Snow-cholera-map-1.jpg",
-     "at": 8
+     "at": 8,
+     "img": "09h"
     }
    ],
    "mood": "epic",
@@ -790,5 +929,6 @@
     }
    ]
   }
- ]
+ ],
+ "thumb_image": "01f01"
 }

@@ -25,6 +25,8 @@ import flowprompts
 import pace
 import paths
 import rerecord
+import steps
+from transcribe import split_sentences
 
 EPIS = ROOT / "episodes"
 MASTER = next(ROOT.glob("PROMPT - *.txt"))
@@ -67,12 +69,12 @@ def latest_example():
     return json.dumps(d, ensure_ascii=False, indent=1)
 
 
-def req_script():
+def req_script(topic=""):
     topics = (ROOT / "TOPICS_DONE.txt").read_text(encoding="utf-8")
     up = (EXAMPLES / "example_upload.txt").read_text(encoding="utf-8")
     return f"""You are the script writer of the Urdu YouTube explainer documentary channel "{channel.NAME}".
 Follow EVERY rule of the MASTER PROMPT below exactly. Write the NEXT video (the NEXT line of TOPICS_DONE),
-unless I name another topic here: ____________
+unless I name another topic here: {topic or "____________"}
 
 Research first and use only real, checkable facts with sources. Then give parts A to L of the master prompt.
 LENGTH: 7-8 minutes. {pace.MIN_SCENES}-{pace.MAX_SCENES} scenes, {pace.MIN_SENTENCES}-{pace.MAX_SENTENCES} short sentences each, {pace.AIM_WORDS} Urdu words in total
@@ -81,10 +83,15 @@ ONE STORY, not a tour: follow the STORY SPINE section (one question asked in the
 60 seconds, 3-5 stops from the weakest to the strongest evidence, no "آج ہم دیکھیں گے" opener).
 Never write stage words (موسیقی، میوزک، وقفہ، music, pause) inside narration_ur or narration_say: I read them aloud.
 TITLE: one line, max {pace.TITLE_CHARS} characters. The Urdu and Hindi lines go in the description. thumb_text: max {pace.THUMB_WORDS} words.
-VERY IMPORTANT for my computer, at the end give exactly these two blocks and nothing after them:
+VERY IMPORTANT for my computer, at the end give exactly these three blocks and nothing after them:
 1) the factory JSON (part K) inside ONE ```json code block  (same structure as the EXAMPLE JSON below,
    "id" = the new number, subtitle_en has exactly one English line per Urdu sentence)
 2) the upload file inside ONE ```text code block, with exactly the same headings as the EXAMPLE UPLOAD FILE below.
+3) 10 to 14 Google Flow prompts (4-5 VIDEO + 6-9 IMAGE) inside ONE ```text code block. I read the script exactly as you write it,
+   so write them now. Follow FLOW PROMPT FORMAT; each header line MUST be exactly:
+   === 07 | IMAGE | scene 5 | sentence 4 | when you say: <the first Urdu words of that sentence>
+   Number 01 is a VIDEO on scene 1 sentence 1. VIDEO only on sentences of 5-10 s after that, never two VIDEO numbers in a row,
+   spread evenly to the last scene. Do NOT put "flow" shots or "cold_open" in the JSON: my computer adds them from this block.
 
 ===== MASTER PROMPT =====
 {MASTER.read_text(encoding="utf-8")}
@@ -103,8 +110,15 @@ VERY IMPORTANT for my computer, at the end give exactly these two blocks and not
 def req_prompts(ep):
     jf = EPIS / f"{ep}.json"; tf = paths.FLOW / ep / "transcript.json"
     if not jf.exists(): sys.exit(f"  {jf.name} not found - is the script saved?")
-    if not tf.exists(): sys.exit(f"  {ep}: run TRANSCRIBE first (no transcript.json).")
-    d = json.loads(jf.read_text(encoding="utf-8")); t = json.loads(tf.read_text(encoding="utf-8"))
+    d = json.loads(jf.read_text(encoding="utf-8"))
+    if tf.exists(): t = json.loads(tf.read_text(encoding="utf-8"))
+    else:                                                      # not transcribed: he reads the script exactly as written
+        t = {"sentences": []}
+        for i, sc in enumerate(d["scenes"], 1):
+            at = 0.0
+            for j, x in enumerate(split_sentences(sc["narration_ur"]), 1):
+                t["sentences"].append({"scene": i, "sentence": j, "start": round(at, 2), "said": x, "script": x, "added": "", "skipped": False})
+                at += pace.spoken_seconds(x)
     rows = t["sentences"]; lines = []
     for k, x in enumerate(rows):
         nxt = rows[k + 1] if k + 1 < len(rows) and rows[k + 1]["scene"] == x["scene"] else None
@@ -307,21 +321,15 @@ def drop(ep, names):
 
 def next_step(ep):
     """The one thing to do now for this video, found from the files that exist."""
-    jf = EPIS / f"{ep}.json"; data = json.loads(jf.read_text(encoding="utf-8")); n = len(data.get("scenes", []))
-    rec = ROOT / "recordings" / ep; flow = paths.FLOW / ep; ready = paths.READY / ep
-    num = int(re.sub(r"[^0-9]", "", ep)); head = f"  {ep} ({data.get('title', '')})\n    NEXT STEP: "
-    if (ready / "published.json").exists(): return head + "nothing - it is on YouTube. Finished."
-    if ready.exists() and any(ready.glob("*.mp4")): return head + "look at CHECK - preview.jpg and CHECK - report.txt in Ready to Upload, then 5 PUBLISH."
-    gone = [i for i in range(1, n + 1) if not (rec / f"{i:02d}.wav").exists()]
-    if gone: return head + "1 RECORD.bat - still to record: scene " + ", ".join(map(str, gone))
-    if not (flow / "transcript.json").exists(): return head + f"Colab box 2 TRANSCRIBE, number {num} (first wait until Google Drive has uploaded the recordings)."
-    if not (flow / "PROMPTS.txt").exists():
-        return head + f"read RE-RECORD THESE LINES at the top of TRANSCRIPT.txt, then AI HELP > 2 (number {num}) -> AI chat -> copy its answer -> AI HELP > 3."
-    want = flowprompts.read_prompts(ep); cold = flowprompts.read_cold_open(ep)
-    import v2
-    miss = sorted({p[0] for p in want} | ({cold["flow"]} if cold else set())); miss = [i for i in miss if not v2.flow_file(ep, i)]
-    if miss: return head + "3 FLOW HELPER.bat - Flow outputs still missing: " + ", ".join(f"{i:02d}" for i in miss)
-    return head + f"look at _factory / images / {ep} / PICTURES_CHECK.jpg (wrong picture? AI HELP > 7), then Colab box 3 RENDER, number {num}."
+    s = steps.status(ep); num = s["num"]; head = f"  {ep} ({s['title']})\n    NEXT STEP: "
+    return head + {
+        "done": "nothing - it is on YouTube. Finished.",
+        "publish": "look at CHECK - preview.jpg and CHECK - report.txt in Ready to Upload, then 5 PUBLISH.",
+        "record": "1 RECORD.bat - still to record: scene " + ", ".join(map(str, s["to_record"])),
+        "prompts": f"no Flow prompts yet: AI HELP > 2 (number {num}) -> AI chat -> copy its answer -> AI HELP > 3.",
+        "flow": "3 FLOW HELPER.bat - Flow outputs still missing: " + ", ".join(f"{i:02d}" for i in s["flow_missing"]),
+        "video": f"Colab box 3 RENDER (number {num}, or leave it empty). First wait until Google Drive has uploaded the recordings.",
+    }[s["step"]]
 
 
 def show_next():
@@ -335,7 +343,7 @@ def main():
     a = [x for x in sys.argv[1:] if not x.startswith("--")] or [""]
     mode = a[0].lower(); num = a[1] if len(a) > 1 else ""
     if mode == "script":
-        to_clipboard(req_script()); print("  COPIED. Open ChatGPT / Gemini / Claude, press Ctrl+V and send.")
+        to_clipboard(req_script(" ".join(a[1:]).strip())); print("  COPIED. Open ChatGPT / Gemini / Claude, press Ctrl+V and send.")
     elif mode == "prompts":
         ep = ep_name(num) or sys.exit("  Type the video number.")
         to_clipboard(req_prompts(ep)); print(f"  COPIED ({ep}). Open ChatGPT / Gemini / Claude, press Ctrl+V and send.")
