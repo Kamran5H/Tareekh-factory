@@ -5,3 +5,6 @@ ev001: SCRIPT SHORTENED 8 Dec 2026 to 12 scenes / about 11 minutes, only the spi
        NO new recording needed: every line is word for word from his 16-scene takes. TRANSCRIBE/RENDER cut scenes 2-12
        out of  recordings\_old ev001 long version (16 scenes)  by themselves (factory\reuse_takes.py). Scenes 1-6 already built.
        Next: Colab box 2 TRANSCRIBE (1), then "transcribed ev001".
+
+ev002: SCRIPT SAVED 25 Dec 2026 - The Water Pump That Killed a Woman Miles Away (9 scenes, about 7 minutes).
+       Next: 1 RECORD.bat, then Colab box 2 TRANSCRIBE (2). AI HELP > 6 always shows the next step.

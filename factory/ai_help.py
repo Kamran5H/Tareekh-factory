@@ -2,6 +2,9 @@
 
     python factory/ai_help.py script            -> copies a full request for a NEW SCRIPT to the clipboard
     python factory/ai_help.py prompts 16        -> copies a request for the FACT CHECK + 10-14 FLOW PROMPTS of ev016
+    python factory/ai_help.py next              -> shows where every video stands and the ONE next step
+    python factory/ai_help.py fix 16            -> copies the mistakes the checker found + the script, for the AI to repair
+    python factory/ai_help.py drop 16 "05b 07c" -> leaves wrong real pictures out of the video
     python factory/ai_help.py save 16           -> reads the AI's answer from the clipboard and saves it in the right place
 
 The answer may contain: the episode JSON (new script), the upload file, PROMPTS.txt, and/or exact subtitle fixes.
@@ -194,9 +197,7 @@ def save(ep_arg):
         if bad: done.append("WARNING - ask the AI to fix: " + "; ".join(bad))
         up = find_upload(text)
         if up: (EPIS / f"{ep}_upload.txt").write_text(up, encoding="utf-8"); done.append(f"upload file saved: episodes/{ep}_upload.txt")
-        td = ROOT / "TOPICS_DONE.txt"
-        if ep not in td.read_text(encoding="utf-8"):
-            with td.open("a", encoding="utf-8") as f: f.write(f"\n{ep} | AI HELP | {d.get('title', '')} | {datetime.date.today()}\n")
+        add_topic(ep, d.get("title", ""))
         ep_arg = ep
     # 2. Flow prompts
     ep = ep_name(ep_arg)
@@ -246,7 +247,88 @@ def save(ep_arg):
         print(f"\n  CHECK of {ep}: {len(errors)} error(s), {len(warns)} warning(s)")
         for e in errors: print("    ERROR  ", e)
         for w in warns[:15]: print("    warning", w)
-        if errors: print("\n  Paste these ERROR lines back to the AI and ask it to fix them, then COPY + SAVE again.")
+        if errors: fix(ep, errors)
+        else: print("\n" + next_step(ep))
+
+
+def add_topic(ep, title):
+    """One line for this video in TOPICS_DONE.txt, and the NEXT line moves on to the following number."""
+    f = ROOT / "TOPICS_DONE.txt"; t = f.read_text(encoding="utf-8")
+    if re.search(rf"^{re.escape(ep)}\s*\|", t, re.M): return
+    row = f"{ep} | {title} | {title} | {datetime.date.today()}\n\n"
+    new = f"NEXT: {channel.ep(int(re.sub(r'[^0-9]', '', ep)) + 1)} = (topic not chosen yet)"
+    m = re.search(r"^NEXT:.*$", t, re.M)
+    t = t[:m.start()] + row + new + t[m.end():] if m else t.rstrip() + "\n\n" + row + new + "\n"
+    f.write_text(t, encoding="utf-8")
+
+
+def fix(ep, errors=None):
+    """Copies the checker's errors + the current script, so any AI can repair it."""
+    jf = EPIS / f"{ep}.json"; up = EPIS / f"{ep}_upload.txt"
+    if not jf.exists(): sys.exit(f"  {jf.name} not found - is the script saved?")
+    if errors is None:
+        import validate_episodes
+        errors = validate_episodes.validate_episode(jf, online=True)[0]
+    if not errors: print(f"  {ep}: no errors - nothing to fix.\n" + next_step(ep)); return
+    to_clipboard(f"""My computer checked your script {ep} and found these mistakes. Fix ONLY these; change nothing else.
+Rules: {pace.MIN_SCENES}-{pace.MAX_SCENES} scenes, {pace.MIN_SENTENCES}-{pace.MAX_SENTENCES} sentences each, {pace.AIM_WORDS} Urdu words in total; subtitle_en has exactly one line per
+Urdu sentence; narration_say is narration_ur word for word plus {{sounds}}; if you add or remove a sentence, also move the "at" numbers.
+
+MISTAKES:
+""" + "\n".join("- " + e for e in errors) + f"""
+
+Give back the COMPLETE JSON inside ONE ```json block and the COMPLETE upload file inside ONE ```text block, nothing after them.
+
+===== CURRENT JSON =====
+{jf.read_text(encoding="utf-8")}
+
+===== CURRENT UPLOAD FILE =====
+{up.read_text(encoding="utf-8") if up.exists() else "(missing - write it with the headings of this example)" + chr(10) + (EXAMPLES / "example_upload.txt").read_text(encoding="utf-8")}
+""")
+    print(f"\n  COPIED: the {len(errors)} mistake(s) and the script. Paste into the AI chat (Ctrl+V), send, COPY its answer, then option 3 (SAVE) again.")
+
+
+def drop(ep, names):
+    """Real pictures that do not fit are left out ("skip": true). names = the names on PICTURES_CHECK.jpg, e.g. 05b 07c."""
+    import pace as _pace
+    if _pace.is_finished(ep): sys.exit(f"  {ep} is finished - not changed.")
+    jf = EPIS / f"{ep}.json"; data = json.loads(jf.read_text(encoding="utf-8")); left = {n.lower() for n in names}
+    used = {str(x.get("image")) for sh in data.get("shorts", []) for x in sh.get("scenes", [])}
+    for i, sc in enumerate(data["scenes"], 1):
+        for k, s in enumerate(sc.get("shots", [])):
+            name = s.get("img") or f"{i:02d}{chr(97 + k)}"
+            if name.lower() not in left or s.get("flow") is not None or s.get("map") or s.get("card"): continue
+            left.discard(name.lower())
+            if name in used: print(f"  {name}: a Short uses this picture - not dropped. Put a better one at  images / {ep} / {name}.jpg"); continue
+            s["skip"] = True; s["skip_why"] = "dropped by hand"; print(f"  {name}: dropped")
+    for n in sorted(left): print(f"  {n}: no real picture with this name")
+    jf.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def next_step(ep):
+    """The one thing to do now for this video, found from the files that exist."""
+    jf = EPIS / f"{ep}.json"; data = json.loads(jf.read_text(encoding="utf-8")); n = len(data.get("scenes", []))
+    rec = ROOT / "recordings" / ep; flow = paths.FLOW / ep; ready = paths.READY / ep
+    num = int(re.sub(r"[^0-9]", "", ep)); head = f"  {ep} ({data.get('title', '')})\n    NEXT STEP: "
+    if (ready / "published.json").exists(): return head + "nothing - it is on YouTube. Finished."
+    if ready.exists() and any(ready.glob("*.mp4")): return head + "look at CHECK - preview.jpg and CHECK - report.txt in Ready to Upload, then 5 PUBLISH."
+    gone = [i for i in range(1, n + 1) if not (rec / f"{i:02d}.wav").exists()]
+    if gone: return head + "1 RECORD.bat - still to record: scene " + ", ".join(map(str, gone))
+    if not (flow / "transcript.json").exists(): return head + f"Colab box 2 TRANSCRIBE, number {num} (first wait until Google Drive has uploaded the recordings)."
+    if not (flow / "PROMPTS.txt").exists():
+        return head + f"read RE-RECORD THESE LINES at the top of TRANSCRIPT.txt, then AI HELP > 2 (number {num}) -> AI chat -> copy its answer -> AI HELP > 3."
+    want = flowprompts.read_prompts(ep); cold = flowprompts.read_cold_open(ep)
+    import v2
+    miss = sorted({p[0] for p in want} | ({cold["flow"]} if cold else set())); miss = [i for i in miss if not v2.flow_file(ep, i)]
+    if miss: return head + "3 FLOW HELPER.bat - Flow outputs still missing: " + ", ".join(f"{i:02d}" for i in miss)
+    return head + f"look at _factory / images / {ep} / PICTURES_CHECK.jpg (wrong picture? AI HELP > 7), then Colab box 3 RENDER, number {num}."
+
+
+def show_next():
+    files = [f for f in sorted(EPIS.glob(channel.GLOB + ".json")) if channel.is_ep(f.stem)]
+    print("\n" + "\n\n".join(next_step(f.stem) for f in files))
+    m = re.search(r"^NEXT:.*$", (ROOT / "TOPICS_DONE.txt").read_text(encoding="utf-8"), re.M)
+    if m: print(f"\n  New video ({m.group(0)[6:].strip()}):\n    AI HELP > 1 -> paste into the AI chat (write your topic on the ____ line) -> copy its answer -> AI HELP > 3")
 
 
 def main():
@@ -259,6 +341,12 @@ def main():
         to_clipboard(req_prompts(ep)); print(f"  COPIED ({ep}). Open ChatGPT / Gemini / Claude, press Ctrl+V and send.")
     elif mode == "save":
         save(num)
+    elif mode == "next":
+        show_next()
+    elif mode == "fix":
+        fix(ep_name(num) or sys.exit("  Type the video number."))
+    elif mode == "drop":
+        drop(ep_name(num) or sys.exit("  Type the video number."), re.findall(r"\d{2}[a-z]\w*", " ".join(a[2:])))
     else:
         print(__doc__)
 

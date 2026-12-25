@@ -116,6 +116,8 @@ Claude cannot press Run in Colab: the user runs the boxes; Claude reads the resu
   shots are used: `factory\upload_settings.txt ai_label=auto`).
 
 ## Factory facts (verified 4 Dec 2026)
+- AI HELP > 6 (`ai_help.py next`) = next step of every video; > 7 (`drop`) skips a wrong real picture; > 8 (`fix`) copies the
+  checker's errors + script for the AI (SAVE does this by itself). SAVE also moves the NEXT number in TOPICS_DONE.txt on.
 - AI HELP (top-level bat -> `factory/ai_help.py`): lets him do steps 1 and 4 with any AI chat: copies a full request
   (master prompt + example JSON / transcript) to the clipboard, then SAVE reads the copied answer: episode JSON +
   upload file, PROMPTS.txt (headers `=== NN | IMAGE | scene S | sentence J | ...`) and {"spoken": {"S.J": [ur, en]}} fixes.

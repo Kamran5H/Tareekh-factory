@@ -1,0 +1,60 @@
+EV002 - UPLOAD DETAILS  (topic: John Snow and the Broad Street pump, London 1854)
+===========================================================
+
+TITLE (best, already used as the file name)
+The Water Pump That Killed a Woman Miles Away
+
+OTHER TITLE OPTIONS
+2. 535 People Lived Here. Why Did Only 5 Die?
+3. The Bottle That Carried Death Across London
+4. 127 Dead in 3 Days: Who Was the Killer?
+5. The Doctor Nobody Believed in 1854
+
+THUMBNAIL
+Made by RENDER: one subject (the old street pump, Flow picture of the hook) + "DON'T DRINK IT" + موت کا پانی.
+(No bodies, no sick people. Warm lamp light, not a blue picture.)
+
+DESCRIPTION  (paste; replace the CHAPTERS block with the file ev002_chapters.txt made by RENDER)
+-----------------------------------------------------------
+In September 1854 cholera killed 127 people around one London street in three days. Miles away, a widow who had not been near that street for months died of it too. How? The true detective story of Dr John Snow, a brewery, a priest who wanted to prove him wrong, and one bottle of water.
+सितंबर १८५४ में लंदन की एक गली में तीन दिन में १२७ लोग हैज़े से मर गए। मीलों दूर एक औरत भी मरी, जो महीनों से वहाँ गई ही नहीं थी। मौत उस तक कैसे पहुँची?
+ستمبر اٹھارہ سو چون میں لندن کی ایک گلی میں تین دن میں ایک سو ستائیس لوگ ہیضے سے مر گئے۔ میلوں دور ایک عورت بھی مری، جو مہینوں سے وہاں گئی ہی نہیں تھی۔ موت اس تک کیسے پہنچی؟
+
+CHAPTERS
+(paste from ev002_chapters.txt)
+
+SOURCES (main)
+- John Snow, "On the Mode of Communication of Cholera", 2nd edition, 1855 (full text and notes, UCLA School of Public Health): https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_a.html
+- Pump handle, baby Lewis and Rev. Henry Whitehead (UCLA): https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_e.html
+- London Museum, "John Snow: Cholera & the Broad Street pump": https://www.londonmuseum.org.uk/collections/london-stories/john-snow-cholera-broad-street-pump/
+- 1854 Broad Street cholera outbreak: https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak
+
+#JohnSnow #Cholera #London #History #Urdu
+
+TAGS (15)
+john snow, broad street pump, cholera 1854, london history, cholera outbreak, epidemiology, henry whitehead, soho london, history of medicine, medical mystery, history in urdu, urdu documentary, explanation videos, science history, true story
+
+PINNED COMMENT
+آپ کے خیال میں سب سے بڑا ثبوت کیا تھا: بیئر فیکٹری، پادری کی کھوج، یا بیوہ کی بوتل؟
+Which proof convinced you most: the brewery, the priest or the bottle? Main sources: John Snow's own 1855 book and Rev. Whitehead's reports (UCLA). Links in the description.
+
+SUBTITLES TO UPLOAD (YouTube Studio > Subtitles > Add language)
+- Urdu: ev002_subtitles_Urdu.srt
+- English: ev002_subtitles_English.srt
+
+FACT-CHECK TABLE
+Claim | Source | Confidence
+Widow died 2 Sept 1854 at West End, Hampstead; cholera 16 hours; not near Broad Street for many months | Snow 1855, quoting the Weekly Return | high
+A cart took a large bottle of the pump's water to her daily; she and her niece drank the 31 August water; both died | Snow 1855 | high
+127 deaths in three days | UCLA (Summers) | high
+Workhouse: 535 inmates, 5 deaths, more than 100 expected, own well | Snow 1855 | high
+Percussion-cap factory, 37 Broad Street: about 200 workers, two tubs of pump water, 18 died at home; owner Mr Eley; the Hampstead widow was the widow of a percussion-cap maker | Snow 1855; name Susannah Eley and her sons: London histories (UCLA) | high
+Brewery: above 70 workmen, none died (two mildly ill), owner Huggins "believes they do not drink water at all" | Snow 1855 | high
+Snow spoke to the officials 7 September, handle removed next day | Snow 1855 | high
+Outbreak was already falling before the handle was removed | Snow 1855; Whitehead 1867 | high
+Whitehead first believed an investigation would refute Snow, later agreed | Whitehead, quoted by UCLA | high
+Baby Frances Lewis, 5 months, 40 Broad Street, ill from 28-29 August; cesspool 2 ft 8 in from the well | Surveyor's report 1855, UCLA | high; her doctor wrote "diarrhea", Whitehead believed it was cholera
+Father attacked on 8 September, the day the handle was removed | Whitehead 1867 | high
+
+NOTES FOR THE RECORDING
+- Say the last lines of scene 9 softly. The bottle line is the heart of the video.

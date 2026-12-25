@@ -1,0 +1,794 @@
+{
+ "id": "ev002",
+ "format": 2,
+ "title": "The Water Pump That Killed a Woman Miles Away",
+ "thumb_text": "DON'T DRINK IT",
+ "thumb_ur": "موت کا پانی",
+ "scenes": [
+  {
+   "text_on_screen": "2 September 1854",
+   "narration_ur": "دو ستمبر، اٹھارہ سو چون۔ لندن کے کنارے، ہیمپسٹیڈ کے علاقے میں ایک بیوہ عورت شام کو بیمار پڑی، اور اگلے ہی دن مر گئی۔ وجہ تھی ہیضہ۔ مگر ہیضے کی خوفناک وبا تو وہاں سے کئی میل دور، شہر کے بیچ، ایک گلی میں پھٹی تھی۔ اور یہ عورت کئی مہینوں سے اس گلی کے قریب بھی نہیں گئی تھی۔ تو پھر موت اس کے گھر تک کیسے پہنچی؟ اس ایک سوال میں وہ راز چھپا تھا جسے لندن کے بڑے بڑے ڈاکٹر ماننے کو تیار نہیں تھے۔",
+   "narration_say": "دو ستمبر، اٹھارہ سو چون۔ لندن کے کنارے، ہیمپسٹیڈ {ہیمپ-اِس-ٹَیڈ} کے علاقے میں ایک بیوہ عورت شام کو بیمار پڑی، اور اگلے ہی دن مر گئی۔ وجہ تھی ہیضہ۔ مگر ہیضے کی خوفناک وبا تو وہاں سے کئی میل دور، شہر کے بیچ، ایک گلی میں پھٹی تھی۔ اور یہ عورت کئی مہینوں سے اس گلی کے قریب بھی نہیں گئی تھی۔ تو پھر موت اس کے گھر تک کیسے پہنچی؟ اس ایک سوال میں وہ راز چھپا تھا جسے لندن کے بڑے بڑے ڈاکٹر ماننے کو تیار نہیں تھے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The second of September, 1854.",
+    "On the edge of London, in Hampstead, a widow fell ill in the evening and was dead the very next day.",
+    "The cause was cholera.",
+    "But the terrible outbreak was miles away, around one street in the middle of the city.",
+    "And this woman had not been near that street for many months.",
+    "So how did death reach her home?",
+    "Inside that one question was a secret that London's leading doctors refused to accept."
+   ],
+   "shots": [
+    {
+     "card": {
+      "ur": "دو ستمبر ۱۸۵۴",
+      "en": "2 September 1854"
+     },
+     "at": 2
+    },
+    {
+     "card": {
+      "ur": "سولہ گھنٹے",
+      "en": "Sixteen hours"
+     },
+     "at": 3
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Soho",
+        51.513,
+        -0.137,
+        "London"
+       ],
+       [
+        "Hampstead",
+        51.55,
+        -0.19,
+        "London"
+       ]
+      ],
+      "title": "London, 1854",
+      "tight": true
+     },
+     "at": 4
+    },
+    {
+     "commons": "File:Area around Golden Square during Cholera Epidemic. Wellcome L0005796.jpg",
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "موت کیسے پہنچی؟",
+      "en": "How did death get there?"
+     },
+     "at": 6
+    },
+    {
+     "commons": "File:Punch-A Court for King Cholera.png",
+     "at": 7
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "2 September 1854",
+    "ur": "دو ستمبر اٹھارہ سو چون"
+   },
+   "feel": "آہستہ اور راز والے انداز میں۔ سوال کے بعد ایک لمحہ رکیں۔",
+   "delivery": [],
+   "sfx": "hit"
+  },
+  {
+   "text_on_screen": "127 deaths in 3 days",
+   "narration_ur": "یہ گلی تھی سوہو کی براڈ اسٹریٹ۔ اکتیس اگست، جمعرات کا دن، اور لوگ روز کی طرح نلکے سے پانی بھر رہے تھے۔ پھر صرف تین دن میں یہاں اور آس پاس ایک سو ستائیس لوگ مر گئے۔ کئی لوگ بیمار پڑنے کے چند گھنٹے بعد ہی ختم ہو گئے۔ جو بھاگ سکتے تھے، گھر اور سامان چھوڑ کر بھاگ گئے، اور چھ دن میں گلیاں خالی ہونے لگیں۔ ڈاکٹروں کا جواب تیار تھا: قاتل گندی ہوا ہے، بدبو ہے۔ اور سچ پوچھیں تو بدبو واقعی بہت تھی، کیونکہ گھروں کے نیچے گندگی کے گڑھے بھرے پڑے تھے۔ مگر ایک آدمی کو اس جواب میں ایک بڑا سوراخ نظر آ گیا۔",
+   "narration_say": "یہ گلی تھی سوہو {سو-ہو} کی براڈ اسٹریٹ۔ اکتیس اگست، جمعرات کا دن، اور لوگ روز کی طرح نلکے سے پانی بھر رہے تھے۔ پھر صرف تین دن میں یہاں اور آس پاس ایک سو ستائیس لوگ مر گئے۔ کئی لوگ بیمار پڑنے کے چند گھنٹے بعد ہی ختم ہو گئے۔ جو بھاگ سکتے تھے، گھر اور سامان چھوڑ کر بھاگ گئے، اور چھ دن میں گلیاں خالی ہونے لگیں۔ ڈاکٹروں کا جواب تیار تھا: قاتل گندی ہوا ہے، بدبو ہے۔ اور سچ پوچھیں تو بدبو واقعی بہت تھی، کیونکہ گھروں کے نیچے گندگی کے گڑھے بھرے پڑے تھے۔ مگر ایک آدمی کو اس جواب میں ایک بڑا سوراخ نظر آ گیا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The street was Broad Street, in Soho.",
+    "Thursday, 31 August, and people were filling water from the pump as on any other day.",
+    "Then in just three days, 127 people in and around it died.",
+    "Many were gone only hours after falling ill.",
+    "Those who could run left their homes and belongings and fled, and within six days the streets were emptying.",
+    "The doctors had their answer ready: the killer is bad air, the stink.",
+    "And honestly the stink was real, because the pits of waste under the houses were full.",
+    "But one man saw a big hole in that answer."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Broad Street",
+        51.5132,
+        -0.1366,
+        "Soho, London"
+       ]
+      ],
+      "title": "Broad Street, Soho",
+      "tight": true
+     },
+     "at": 1
+    },
+    {
+     "card": {
+      "ur": "جمعرات، ۳۱ اگست",
+      "en": "Thursday, 31 August"
+     },
+     "at": 2
+    },
+    {
+     "card": {
+      "ur": "تین دن، ۱۲۷ موتیں",
+      "en": "Three days, 127 deaths"
+     },
+     "at": 3
+    },
+    {
+     "commons": "File:Il cholera di Palermo del 1835.jpg",
+     "at": 4,
+     "skip": true
+    },
+    {
+     "commons": "File:Punch-A Court for King Cholera.png",
+     "at": 5
+    },
+    {
+     "commons": "File:Cholera-nlm nlmuid-101393375-imgAA.JPG",
+     "at": 6
+    },
+    {
+     "commons": "File:Monster Soup commonly called Thames Water. Wellcome V0011218.jpg",
+     "at": 7
+    },
+    {
+     "commons": "File:John Snow.jpg",
+     "at": 8
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "127 deaths in 3 days",
+    "ur": "تین دن، ایک سو ستائیس موتیں"
+   },
+   "feel": "تیز اور گھبراہٹ کے ساتھ۔ آخری جملہ آہستہ۔",
+   "delivery": [],
+   "chapter": {
+    "n": 1,
+    "ur": "موت کی گلی",
+    "en": "The street of death"
+   }
+  },
+  {
+   "text_on_screen": "Dr John Snow",
+   "narration_ur": "اس کا نام تھا ڈاکٹر جان اسنو۔ اس نے سوچا: اگر قاتل ہوا میں ہے، تو بیماری پیٹ سے کیوں شروع ہوتی ہے، سانس سے کیوں نہیں؟ وہ مرنے والوں کی فہرست لے کر خود گھر گھر گیا۔ ہر دروازے پر اس کا ایک ہی سوال تھا کہ آپ پانی کہاں سے پیتے تھے، اور تقریباً ہر جواب ایک ہی جگہ جا کر رکا۔ گلی کا پانی والا نلکا۔ بعد میں اس نے ہر موت کو نقشے پر ایک کالی لکیر بنا دیا، اور لکیریں اسی نلکے کے گرد جمع ہو گئیں۔ لیکن مخالف ہنس کر کہہ سکتے تھے کہ وہاں کی ہوا بھی تو سب سے گندی ہے! نقشہ شک پیدا کرتا ہے، ثبوت نہیں۔",
+   "narration_say": "اس کا نام تھا ڈاکٹر جان اسنو۔ اس نے سوچا: اگر قاتل ہوا میں ہے، تو بیماری پیٹ سے کیوں شروع ہوتی ہے، سانس سے کیوں نہیں؟ وہ مرنے والوں کی فہرست لے کر خود گھر گھر گیا۔ ہر دروازے پر اس کا ایک ہی سوال تھا کہ آپ پانی کہاں سے پیتے تھے، اور تقریباً ہر جواب ایک ہی جگہ جا کر رکا۔ گلی کا پانی والا نلکا۔ بعد میں اس نے ہر موت کو نقشے پر ایک کالی لکیر بنا دیا، اور لکیریں اسی نلکے کے گرد جمع ہو گئیں۔ لیکن مخالف ہنس کر کہہ سکتے تھے کہ وہاں کی ہوا بھی تو سب سے گندی ہے! نقشہ شک پیدا کرتا ہے، ثبوت نہیں۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "His name was Dr John Snow.",
+    "He thought: if the killer is in the air, why does the illness start in the stomach and not in the breathing?",
+    "He took the list of the dead and went from house to house himself.",
+    "At every door he had one question, where did you drink water from, and almost every answer led to one place.",
+    "The street's water pump.",
+    "Later he drew every death as a black bar on a map, and the bars crowded around that pump.",
+    "But his critics could laugh and say the air there is the dirtiest too!",
+    "A map creates suspicion, not proof."
+   ],
+   "shots": [
+    {
+     "commons": "File:John Snow.jpg",
+     "at": 1
+    },
+    {
+     "card": {
+      "ur": "ہوا یا پیٹ؟",
+      "en": "Air, or stomach?"
+     },
+     "at": 2
+    },
+    {
+     "commons": "File:Area around Golden Square during Cholera Epidemic. Wellcome L0005796.jpg",
+     "at": 3
+    },
+    {
+     "commons": "File:Punch-A Court for King Cholera.png",
+     "at": 4
+    },
+    {
+     "commons": "File:John Snow memorial and pub.jpg",
+     "at": 5
+    },
+    {
+     "commons": "File:Snow-cholera-map-1.jpg",
+     "at": 6
+    },
+    {
+     "commons": "File:Cholera-nlm nlmuid-101393375-imgAA.JPG",
+     "at": 7
+    },
+    {
+     "card": {
+      "ur": "شک، ثبوت نہیں",
+      "en": "Suspicion, not proof"
+     },
+     "at": 8
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Dr John Snow",
+    "ur": "ڈاکٹر جان اسنو"
+   },
+   "feel": "سوچتے ہوئے، جیسے جاسوس کی کہانی۔",
+   "delivery": []
+  },
+  {
+   "text_on_screen": "535 people, 5 deaths",
+   "narration_ur": "اسنو کو اب ایسے لوگ چاہیے تھے جو اسی گندی ہوا میں سانس لیتے ہوں، مگر زندہ ہوں۔ اور وہ اسے پولینڈ اسٹریٹ پر مل گئے، غریبوں کے ایک بڑے گھر میں۔ اندر پانچ سو پینتیس لوگ رہتے تھے، اور چاروں طرف کے گھروں میں لوگ مر رہے تھے۔ حساب سے یہاں سو سے زیادہ لاشیں ہونی چاہیے تھیں۔ مرے کتنے؟ صرف پانچ۔ وہی ہوا، وہی بدبو، مگر ایک فرق: اس عمارت کا اپنا کنواں تھا، اور یہاں سے کوئی پانی لینے براڈ اسٹریٹ نہیں جاتا تھا۔ پھر بھی ایک عمارت تو قسمت کا کھیل بھی ہو سکتی ہے، اس لیے اسنو نے ایک اور دروازہ کھٹکھٹایا۔",
+   "narration_say": "اسنو کو اب ایسے لوگ چاہیے تھے جو اسی گندی ہوا میں سانس لیتے ہوں، مگر زندہ ہوں۔ اور وہ اسے پولینڈ اسٹریٹ {پو-لَینڈ اِس-ٹریٹ} پر مل گئے، غریبوں کے ایک بڑے گھر میں۔ اندر پانچ سو پینتیس لوگ رہتے تھے، اور چاروں طرف کے گھروں میں لوگ مر رہے تھے۔ حساب سے یہاں سو سے زیادہ لاشیں ہونی چاہیے تھیں۔ مرے کتنے؟ صرف پانچ۔ وہی ہوا، وہی بدبو، مگر ایک فرق: اس عمارت کا اپنا کنواں تھا، اور یہاں سے کوئی پانی لینے براڈ اسٹریٹ نہیں جاتا تھا۔ پھر بھی ایک عمارت تو قسمت کا کھیل بھی ہو سکتی ہے، اس لیے اسنو نے ایک اور دروازہ کھٹکھٹایا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Now Snow needed people who breathed the same dirty air, yet were alive.",
+    "And he found them on Poland Street, in a big workhouse for the poor.",
+    "Inside lived 535 people, and in the houses all around, people were dying.",
+    "By that rate there should have been more than a hundred bodies here.",
+    "How many died?",
+    "Only five.",
+    "The same air, the same stink, but one difference: this building had its own well, and nobody here went to Broad Street for water.",
+    "Still, one building can be luck, so Snow knocked on one more door."
+   ],
+   "shots": [
+    {
+     "card": {
+      "ur": "وہی ہوا، مگر زندہ",
+      "en": "Same air, but alive"
+     },
+     "at": 1
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Broad Street pump",
+        51.5132,
+        -0.1366,
+        "Soho"
+       ],
+       [
+        "Workhouse, Poland Street",
+        51.5143,
+        -0.1375,
+        "Soho"
+       ]
+      ],
+      "title": "The workhouse, Poland Street",
+      "tight": true,
+      "routes": "none"
+     },
+     "at": 2
+    },
+    {
+     "card": {
+      "ur": "۵۳۵ لوگ",
+      "en": "535 people"
+     },
+     "at": 3
+    },
+    {
+     "commons": "File:Snow-cholera-map-1.jpg",
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "مرے کتنے؟",
+      "en": "How many died?"
+     },
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "صرف پانچ",
+      "en": "Only five"
+     },
+     "at": 6
+    },
+    {
+     "commons": "File:Area around Golden Square during Cholera Epidemic. Wellcome L0005796.jpg",
+     "at": 7
+    },
+    {
+     "commons": "File:John Snow.jpg",
+     "at": 8
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "535 people, 5 deaths",
+    "ur": "پانچ سو پینتیس لوگ، پانچ موتیں"
+   },
+   "feel": "'مرے کتنے؟' کے بعد رکیں۔ 'صرف پانچ' آہستہ۔",
+   "delivery": [],
+   "chapter": {
+    "n": 2,
+    "ur": "جو زندہ بچ گئے",
+    "en": "The ones who lived"
+   }
+  },
+  {
+   "text_on_screen": "70 workers, 0 deaths",
+   "narration_ur": "یہ دروازہ نلکے کے بالکل قریب تھا، براڈ اسٹریٹ کی بیئر فیکٹری۔ ستر سے زیادہ مزدور، موت کے عین بیچ میں۔ اسنو نے مالک، مسٹر ہگنز، سے پوچھا کہ آپ کے کتنے آدمی مرے؟ جواب ملا: ایک بھی نہیں۔ مزدوروں کو روز مفت بیئر ملتی تھی، اور مالک کے مطابق وہ گلی کا پانی پیتے ہی نہیں تھے۔ اب ہوا والی کہانی ٹوٹ رہی تھی۔ مگر اسی گلی میں، چند قدم دور، ایک اور فیکٹری کی کہانی بالکل الٹ تھی۔",
+   "narration_say": "یہ دروازہ نلکے کے بالکل قریب تھا، براڈ اسٹریٹ کی بیئر فیکٹری۔ ستر سے زیادہ مزدور، موت کے عین بیچ میں۔ اسنو نے مالک، مسٹر ہگنز {ہَگ-گِنز}، سے پوچھا کہ آپ کے کتنے آدمی مرے؟ جواب ملا: ایک بھی نہیں۔ مزدوروں کو روز مفت بیئر ملتی تھی، اور مالک کے مطابق وہ گلی کا پانی پیتے ہی نہیں تھے۔ اب ہوا والی کہانی ٹوٹ رہی تھی۔ مگر اسی گلی میں، چند قدم دور، ایک اور فیکٹری کی کہانی بالکل الٹ تھی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "This door was right near the pump: the brewery of Broad Street.",
+    "More than seventy workers, in the very middle of death.",
+    "Snow asked the owner, Mr Huggins: how many of your men died?",
+    "The answer: not one.",
+    "The workers got free beer every day, and the owner said they never drank the street's water.",
+    "Now the bad air story was breaking.",
+    "But in the same street, a few steps away, another factory had exactly the opposite story."
+   ],
+   "shots": [
+    {
+     "commons": "File:Punch-A Court for King Cholera.png",
+     "at": 1
+    },
+    {
+     "card": {
+      "ur": "۷۰ سے زیادہ مزدور",
+      "en": "More than 70 workers"
+     },
+     "at": 2
+    },
+    {
+     "commons": "File:John Snow.jpg",
+     "at": 3
+    },
+    {
+     "card": {
+      "ur": "ایک بھی نہیں",
+      "en": "Not one"
+     },
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "مفت بیئر، زندگی",
+      "en": "Free beer, saved lives"
+     },
+     "at": 5
+    },
+    {
+     "commons": "File:Cholera-nlm nlmuid-101393375-imgAA.JPG",
+     "at": 6
+    },
+    {
+     "commons": "File:Snow-cholera-map-1.jpg",
+     "at": 7
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "70 workers, 0 deaths",
+    "ur": "ستر مزدور، کوئی موت نہیں"
+   },
+   "feel": "ہلکی مسکراہٹ کے ساتھ۔ آخری جملے میں تجسس۔",
+   "delivery": []
+  },
+  {
+   "text_on_screen": "18 of 200 workers",
+   "narration_ur": "گھر نمبر سینتیس، بندوق کی ٹوپیاں بنانے والی فیکٹری۔ یہاں تقریباً دو سو لوگ کام کرتے تھے، اور مالک ان کا خیال بھی رکھتا تھا۔ اس نے پانی کے دو بڑے ٹب رکھوائے ہوئے تھے، تاکہ کام کرتے ہوئے کوئی پیاسا نہ رہے۔ پانی کہاں سے آتا تھا؟ اسی نلکے سے۔ یہاں کے اٹھارہ مزدور اپنے گھروں میں جا کر ہیضے سے مر گئے۔ اس فیکٹری کا نام یاد رکھیے گا، ایلی، کیونکہ یہ نام اس کہانی میں ایک بار پھر آئے گا۔ سات ستمبر کی شام اسنو علاقے کے افسروں کے سامنے کھڑا ہوا، اور ان سے صرف ایک چیز مانگی۔",
+   "narration_say": "گھر نمبر سینتیس، بندوق کی ٹوپیاں بنانے والی فیکٹری۔ یہاں تقریباً دو سو لوگ کام کرتے تھے، اور مالک ان کا خیال بھی رکھتا تھا۔ اس نے پانی کے دو بڑے ٹب رکھوائے ہوئے تھے، تاکہ کام کرتے ہوئے کوئی پیاسا نہ رہے۔ پانی کہاں سے آتا تھا؟ اسی نلکے سے۔ یہاں کے اٹھارہ مزدور اپنے گھروں میں جا کر ہیضے سے مر گئے۔ اس فیکٹری کا نام یاد رکھیے گا، ایلی {اِی-لی}، کیونکہ یہ نام اس کہانی میں ایک بار پھر آئے گا۔ سات ستمبر کی شام اسنو علاقے کے افسروں کے سامنے کھڑا ہوا، اور ان سے صرف ایک چیز مانگی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Number 37, a factory that made percussion caps for guns.",
+    "About two hundred people worked here, and the owner looked after them too.",
+    "Two big tubs of water were always kept ready, so that nobody had to work thirsty.",
+    "Where did the water come from?",
+    "From that very pump.",
+    "Eighteen of these workers died of cholera in their own homes.",
+    "Remember the name of this factory, Eley, because this name will come back once more in this story.",
+    "On the evening of 7 September, Snow stood before the parish officials and asked them for just one thing."
+   ],
+   "shots": [
+    {
+     "card": {
+      "ur": "گھر نمبر ۳۷",
+      "en": "Number 37"
+     },
+     "at": 1
+    },
+    {
+     "commons": "File:Area around Golden Square during Cholera Epidemic. Wellcome L0005796.jpg",
+     "at": 2
+    },
+    {
+     "card": {
+      "ur": "پانی کے دو ٹب",
+      "en": "Two tubs of water"
+     },
+     "at": 3
+    },
+    {
+     "commons": "File:Snow-cholera-map-1.jpg",
+     "at": 4
+    },
+    {
+     "commons": "File:John Snow memorial and pub.jpg",
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "۱۸ مزدور مر گئے",
+      "en": "18 workers died"
+     },
+     "at": 6
+    },
+    {
+     "card": {
+      "ur": "ایلی",
+      "en": "Eley"
+     },
+     "at": 7
+    },
+    {
+     "commons": "File:John Snow.jpg",
+     "at": 8
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "18 of 200 workers",
+    "ur": "دو سو میں سے اٹھارہ مزدور"
+   },
+   "feel": "'اسی نلکے سے' اکیلا اور بھاری۔ نام 'ایلی' صاف بولیں۔",
+   "delivery": []
+  },
+  {
+   "text_on_screen": "The pump handle",
+   "narration_ur": "نلکے کا ہینڈل۔ افسروں کو یقین نہیں تھا، مگر وہ ڈرے ہوئے تھے، اور اگلے دن ہینڈل اتار دیا گیا۔ فلموں میں یہاں تالیاں بجتی ہیں، مگر اصل کہانی اتنی آسان نہیں۔ وبا تو ہینڈل اترنے سے پہلے ہی کم ہو رہی تھی، کیونکہ بہت سے لوگ بھاگ چکے تھے، اور یہ بات خود اسنو نے اپنی کتاب میں لکھی۔ اس لیے بہت کم لوگوں نے اس پر یقین کیا۔ علاقے کے پادری ہنری وائٹ ہیڈ نے تو کہا کہ میں اسے غلط ثابت کر کے دکھاؤں گا۔ وہ ہر گھر کو جانتا تھا، ہر مرنے والے کا نام جانتا تھا۔ اور اسی دشمن کے ہاتھ وہ چیز لگی جو اسنو کو کبھی نہیں ملی تھی۔",
+   "narration_say": "نلکے کا ہینڈل۔ افسروں کو یقین نہیں تھا، مگر وہ ڈرے ہوئے تھے، اور اگلے دن ہینڈل اتار دیا گیا۔ فلموں میں یہاں تالیاں بجتی ہیں، مگر اصل کہانی اتنی آسان نہیں۔ وبا تو ہینڈل اترنے سے پہلے ہی کم ہو رہی تھی، کیونکہ بہت سے لوگ بھاگ چکے تھے، اور یہ بات خود اسنو نے اپنی کتاب میں لکھی۔ اس لیے بہت کم لوگوں نے اس پر یقین کیا۔ علاقے کے پادری ہنری وائٹ ہیڈ {وائٹ-ہَیڈ} نے تو کہا کہ میں اسے غلط ثابت کر کے دکھاؤں گا۔ وہ ہر گھر کو جانتا تھا، ہر مرنے والے کا نام جانتا تھا۔ اور اسی دشمن کے ہاتھ وہ چیز لگی جو اسنو کو کبھی نہیں ملی تھی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The handle of the pump.",
+    "The officials did not believe him, but they were frightened, and the next day the handle was taken off.",
+    "In films people clap here, but the real story is not that simple.",
+    "The outbreak was already fading, even before the handle came off, because so many people had fled, and Snow himself wrote this in his book.",
+    "So very few people believed him.",
+    "The local priest, Henry Whitehead, even said a careful investigation would prove him wrong.",
+    "He knew those homes and those families better than anyone.",
+    "And it was this opponent who found the thing Snow never had."
+   ],
+   "shots": [
+    {
+     "commons": "File:John Snow memorial and pub.jpg",
+     "at": 1
+    },
+    {
+     "card": {
+      "ur": "۸ ستمبر ۱۸۵۴",
+      "en": "8 September 1854"
+     },
+     "at": 2
+    },
+    {
+     "commons": "File:Pump Handle - John Snow 2.jpg",
+     "at": 3
+    },
+    {
+     "commons": "File:Snow-cholera-map-1.jpg",
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "کس نے یقین کیا؟",
+      "en": "Who believed him?"
+     },
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "پادری ہنری وائٹ ہیڈ",
+      "en": "Rev. Henry Whitehead"
+     },
+     "at": 6
+    },
+    {
+     "commons": "File:Area around Golden Square during Cholera Epidemic. Wellcome L0005796.jpg",
+     "at": 7
+    },
+    {
+     "commons": "File:Pump Handle - John Snow 2.jpg",
+     "at": 8
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "The pump handle",
+    "ur": "نلکے کا ہینڈل"
+   },
+   "feel": "پہلے دو لفظ اکیلے۔ پادری کی بات میں چیلنج۔",
+   "delivery": [],
+   "chapter": {
+    "n": 3,
+    "ur": "دشمن کی گواہی",
+    "en": "The witness against"
+   }
+  },
+  {
+   "text_on_screen": "Less than 3 feet",
+   "narration_ur": "گھر نمبر چالیس، نلکے کے بالکل سامنے۔ یہاں پانچ مہینے کی ایک بچی، فرانسس، وبا پھٹنے سے پہلے ہی بیمار ہو چکی تھی۔ ماں نے پادری کو بتایا کہ وہ بچی کے گندے کپڑے دھو کر پانی گھر کے گڑھے میں ڈال دیتی تھی۔ گلی کھودی گئی تو سب خاموش ہو گئے۔ گڑھے کی اینٹیں گل چکی تھیں، اور کنواں وہاں سے تین فٹ سے بھی کم دور تھا۔ گندگی سیدھی پینے کے پانی میں جا رہی تھی۔ اور جس دن ہینڈل اترا، اسی دن بچی کے باپ کو بھی ہیضہ ہو گیا، مگر اب زہر نلکے سے باہر نہیں آ سکتا تھا۔ جو پادری اسنو کو غلط ثابت کرنے نکلا تھا، اسی نے لکھا کہ آہستہ آہستہ، اور نہ چاہتے ہوئے بھی، مجھے ماننا پڑا۔",
+   "narration_say": "گھر نمبر چالیس، نلکے کے بالکل سامنے۔ یہاں پانچ مہینے کی ایک بچی، فرانسس {فران-سِس}، وبا پھٹنے سے پہلے ہی بیمار ہو چکی تھی۔ ماں نے پادری کو بتایا کہ وہ بچی کے گندے کپڑے دھو کر پانی گھر کے گڑھے میں ڈال دیتی تھی۔ گلی کھودی گئی تو سب خاموش ہو گئے۔ گڑھے کی اینٹیں گل چکی تھیں، اور کنواں وہاں سے تین فٹ سے بھی کم دور تھا۔ گندگی سیدھی پینے کے پانی میں جا رہی تھی۔ اور جس دن ہینڈل اترا، اسی دن بچی کے باپ کو بھی ہیضہ ہو گیا، مگر اب زہر نلکے سے باہر نہیں آ سکتا تھا۔ جو پادری اسنو کو غلط ثابت کرنے نکلا تھا، اسی نے لکھا کہ آہستہ آہستہ، اور نہ چاہتے ہوئے بھی، مجھے ماننا پڑا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Number 40, right beside the pump.",
+    "Here a five-month-old baby, Frances, had fallen ill before the outbreak exploded.",
+    "Her mother told the priest that she washed the baby's soiled cloths and poured the water into the pit of the house.",
+    "The street was dug up, and there was the answer.",
+    "The bricks of the pit had rotted, and the well was less than three feet away.",
+    "The filth was seeping into the drinking water.",
+    "And on the very day the handle came off, the baby's father got cholera too, but now the poison could not come out of the pump.",
+    "The priest who set out to prove Snow wrong wrote that slowly, and reluctantly, he had to accept it."
+   ],
+   "shots": [
+    {
+     "card": {
+      "ur": "گھر نمبر ۴۰",
+      "en": "Number 40"
+     },
+     "at": 1
+    },
+    {
+     "card": {
+      "ur": "پانچ مہینے کی بچی",
+      "en": "A five-month-old baby"
+     },
+     "at": 2
+    },
+    {
+     "commons": "File:Punch-A Court for King Cholera.png",
+     "at": 3
+    },
+    {
+     "commons": "File:Installation of the sewerage system of the Metropolis Wellcome M0010346.jpg",
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "تین فٹ سے بھی کم",
+      "en": "Less than 3 feet"
+     },
+     "at": 5
+    },
+    {
+     "commons": "File:Monster Soup commonly called Thames Water. Wellcome V0011218.jpg",
+     "at": 6
+    },
+    {
+     "commons": "File:Pump Handle - John Snow 2.jpg",
+     "at": 7
+    },
+    {
+     "card": {
+      "ur": "اس نے مان لیا",
+      "en": "He admitted it"
+     },
+     "at": 8
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Less than 3 feet",
+    "ur": "تین فٹ سے بھی کم"
+   },
+   "feel": "ماں کی بات نرمی سے۔ 'تین فٹ' پر زور۔",
+   "delivery": [],
+   "sfx": "hit"
+  },
+  {
+   "text_on_screen": "One bottle of water",
+   "narration_ur": "مگر ہیمپسٹیڈ کی وہ بیوہ؟ اس کا نام تھا سوزانا ایلی، اور گھر نمبر سینتیس کی وہ فیکٹری اس کے اپنے بیٹوں کی تھی۔ وہ پہلے براڈ اسٹریٹ میں رہتی تھی، اور ہیمپسٹیڈ آ کر بھی اسے اسی نلکے کے پانی کا ذائقہ سب سے زیادہ پسند تھا۔ اس لیے روز ایک گاڑی وہاں سے اس کے لیے پانی کی بڑی بوتل لے کر آتی تھی۔ اکتیس اگست کی بوتل اس نے پی، اور اس کی بھانجی نے بھی، اور دونوں مر گئیں۔ جسے گھر والے محبت سمجھ کر بھیجتے رہے، اسی بوتل میں موت بند تھی۔ آپ کے گھر کا پانی کہاں سے آتا ہے، کمنٹ میں ضرور بتائیں۔ اور ایسی ہی سچی کہانیوں کے لیے چینل کو سبسکرائب کریں۔",
+   "narration_say": "مگر ہیمپسٹیڈ {ہیمپ-اِس-ٹَیڈ} کی وہ بیوہ؟ اس کا نام تھا سوزانا {سو-زَے-نا} ایلی {اِی-لی}، اور گھر نمبر سینتیس کی وہ فیکٹری اس کے اپنے بیٹوں کی تھی۔ وہ پہلے براڈ اسٹریٹ میں رہتی تھی، اور ہیمپسٹیڈ آ کر بھی اسے اسی نلکے کے پانی کا ذائقہ سب سے زیادہ پسند تھا۔ اس لیے روز ایک گاڑی وہاں سے اس کے لیے پانی کی بڑی بوتل لے کر آتی تھی۔ اکتیس اگست کی بوتل اس نے پی، اور اس کی بھانجی نے بھی، اور دونوں مر گئیں۔ جسے گھر والے محبت سمجھ کر بھیجتے رہے، اسی بوتل میں موت بند تھی۔ آپ کے گھر کا پانی کہاں سے آتا ہے، کمنٹ میں ضرور بتائیں۔ اور ایسی ہی سچی کہانیوں کے لیے چینل کو سبسکرائب کریں۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "But the widow in Hampstead?",
+    "Her name was Susannah Eley, and that factory at number 37 belonged to her own sons.",
+    "She had once lived in Broad Street, and even in Hampstead she still liked the taste of that pump's water best.",
+    "So every day a cart brought her a big bottle of it.",
+    "She drank the bottle of 31 August, and so did her niece, and both of them died.",
+    "The bottle her family sent with love had death sealed inside it.",
+    "Where does the water in your home come from? Tell me in the comments.",
+    "And for more true stories like this, subscribe to the channel."
+   ],
+   "shots": [
+    {
+     "card": {
+      "ur": "ہیمپسٹیڈ کی بیوہ",
+      "en": "The widow of Hampstead"
+     },
+     "at": 1
+    },
+    {
+     "commons": "File:John Snow.jpg",
+     "at": 2
+    },
+    {
+     "commons": "File:John Snow Pub 1.jpg",
+     "at": 3
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Broad Street",
+        51.5132,
+        -0.1366,
+        "Soho"
+       ],
+       [
+        "Hampstead",
+        51.55,
+        -0.19,
+        "London"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "One bottle, every day",
+      "tight": true
+     },
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "۳۱ اگست کی بوتل",
+      "en": "The bottle of 31 August"
+     },
+     "at": 5
+    },
+    {
+     "commons": "File:Vibrio cholerae.jpg",
+     "at": 6
+    },
+    {
+     "commons": "File:John Snow memorial and pub.jpg",
+     "at": 7
+    },
+    {
+     "commons": "File:Snow-cholera-map-1.jpg",
+     "at": 8
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "One bottle of water",
+    "ur": "پانی کی ایک بوتل"
+   },
+   "feel": "نام 'سوزانا ایلی' کے بعد رکیں۔ محبت والا جملہ بہت نرم اور آہستہ۔",
+   "delivery": [],
+   "chapter": {
+    "n": 4,
+    "ur": "جواب ایک بوتل میں",
+    "en": "The answer in a bottle"
+   }
+  }
+ ],
+ "shorts": [
+  {
+   "title": "70 Men Drank Beer. None of Them Died #Shorts",
+   "thumb_text": "BEER SAVED THEM",
+   "thumb_ur": "ایک بھی نہیں",
+   "scenes": [
+    {
+     "image": "03c",
+     "text_on_screen": "1854",
+     "narration_ur": "اٹھارہ سو چون، لندن کی ایک گلی میں لوگ گھنٹوں میں مر رہے تھے۔ تین دن میں ایک سو ستائیس موتیں۔",
+     "narration_say": "اٹھارہ سو چون، لندن کی ایک گلی میں لوگ گھنٹوں میں مر رہے تھے۔ تین دن میں ایک سو ستائیس موتیں۔"
+    },
+    {
+     "image": "05a",
+     "text_on_screen": "The brewery",
+     "narration_ur": "مگر اسی گلی میں ایک بیئر فیکٹری تھی، جہاں ستر سے زیادہ مزدور کام کرتے تھے۔ ان میں سے کتنے مرے؟ ایک بھی نہیں۔",
+     "narration_say": "مگر اسی گلی میں ایک بیئر فیکٹری تھی، جہاں ستر سے زیادہ مزدور کام کرتے تھے۔ ان میں سے کتنے مرے؟ ایک بھی نہیں۔"
+    },
+    {
+     "image": "05c",
+     "text_on_screen": "Dr John Snow",
+     "narration_ur": "ڈاکٹر جان اسنو یہ سن کر حیران رہ گیا۔ وہی گلی، وہی گندی ہوا، وہی بدبو، پھر یہ لوگ زندہ کیسے تھے؟",
+     "narration_say": "ڈاکٹر جان اسنو یہ سن کر حیران رہ گیا۔ وہی گلی، وہی گندی ہوا، وہی بدبو، پھر یہ لوگ زندہ کیسے تھے؟"
+    },
+    {
+     "image": "05f",
+     "text_on_screen": "The difference",
+     "narration_ur": "مالک نے بتایا کہ مزدوروں کو روز مفت بیئر ملتی ہے، اور وہ گلی کے نلکے کا پانی پیتے ہی نہیں۔",
+     "narration_say": "مالک نے بتایا کہ مزدوروں کو روز مفت بیئر ملتی ہے، اور وہ گلی کے نلکے کا پانی پیتے ہی نہیں۔"
+    },
+    {
+     "image": "07a",
+     "text_on_screen": "The pump",
+     "narration_ur": "ڈاکٹر سمجھ گیا کہ قاتل ہوا میں نہیں، پانی میں ہے۔ مگر وہ پانی زہریلا ہوا کیسے؟ پوری کہانی چینل پر دیکھیں۔",
+     "narration_say": "ڈاکٹر سمجھ گیا کہ قاتل ہوا میں نہیں، پانی میں ہے۔ مگر وہ پانی زہریلا ہوا کیسے؟ پوری کہانی چینل پر دیکھیں۔"
+    }
+   ]
+  },
+  {
+   "title": "The Priest Who Tried to Prove Him Wrong #Shorts",
+   "thumb_text": "LESS THAN 3FT",
+   "thumb_ur": "تین فٹ دور",
+   "scenes": [
+    {
+     "image": "07h",
+     "text_on_screen": "1854",
+     "narration_ur": "ایک ڈاکٹر کہتا تھا کہ لندن کی وبا ایک نلکے کے پانی سے پھیلی۔ علاقے کے پادری نے کہا، میں اسے غلط ثابت کروں گا۔",
+     "narration_say": "ایک ڈاکٹر کہتا تھا کہ لندن کی وبا ایک نلکے کے پانی سے پھیلی۔ علاقے کے پادری نے کہا، میں اسے غلط ثابت کروں گا۔"
+    },
+    {
+     "image": "07g",
+     "text_on_screen": "Door to door",
+     "narration_ur": "پادری ہنری وائٹ ہیڈ ان گھروں کو سب سے اچھی طرح جانتا تھا۔ وہ دروازے دروازے گیا اور ہر خاندان سے سوال کیے۔",
+     "narration_say": "پادری ہنری وائٹ ہیڈ {وائٹ-ہَیڈ} ان گھروں کو سب سے اچھی طرح جانتا تھا۔ وہ دروازے دروازے گیا اور ہر خاندان سے سوال کیے۔"
+    },
+    {
+     "image": "08c",
+     "text_on_screen": "Number 40",
+     "narration_ur": "گھر نمبر چالیس میں ایک ماں نے بتایا کہ اس کی پانچ مہینے کی بچی وبا سے پہلے بیمار ہوئی تھی، اور وہ گندا پانی گھر کے گڑھے میں ڈالتی تھی۔",
+     "narration_say": "گھر نمبر چالیس میں ایک ماں نے بتایا کہ اس کی پانچ مہینے کی بچی وبا سے پہلے بیمار ہوئی تھی، اور وہ گندا پانی گھر کے گڑھے میں ڈالتی تھی۔"
+    },
+    {
+     "image": "08d",
+     "text_on_screen": "They dug",
+     "narration_ur": "جب گلی کھودی گئی تو پتا چلا کہ گڑھے کی اینٹیں گل چکی ہیں، اور پینے کے پانی کا کنواں تین فٹ سے بھی کم دور ہے۔",
+     "narration_say": "جب گلی کھودی گئی تو پتا چلا کہ گڑھے کی اینٹیں گل چکی ہیں، اور پینے کے پانی کا کنواں تین فٹ سے بھی کم دور ہے۔"
+    },
+    {
+     "image": "07d",
+     "text_on_screen": "He admitted it",
+     "narration_ur": "پادری ڈاکٹر کو ہرانے نکلا تھا، مگر اسی نے سب سے بڑا ثبوت ڈھونڈ لیا۔ کیا آپ اپنی غلطی اس طرح مان سکتے ہیں؟",
+     "narration_say": "پادری ڈاکٹر کو ہرانے نکلا تھا، مگر اسی نے سب سے بڑا ثبوت ڈھونڈ لیا۔ کیا آپ اپنی غلطی اس طرح مان سکتے ہیں؟"
+    }
+   ]
+  },
+  {
+   "title": "535 People Inside. Only 5 Died. Why? #Shorts",
+   "thumb_text": "ONLY 5 DIED",
+   "thumb_ur": "صرف پانچ",
+   "scenes": [
+    {
+     "image": "01d",
+     "text_on_screen": "Soho, 1854",
+     "narration_ur": "لندن کا علاقہ سوہو، اٹھارہ سو چون۔ ایک عمارت میں پانچ سو پینتیس غریب لوگ رہتے تھے، اور چاروں طرف کے گھروں میں موت تھی۔",
+     "narration_say": "لندن کا علاقہ سوہو {سو-ہو}، اٹھارہ سو چون۔ ایک عمارت میں پانچ سو پینتیس غریب لوگ رہتے تھے، اور چاروں طرف کے گھروں میں موت تھی۔"
+    },
+    {
+     "image": "04d",
+     "text_on_screen": "Over 100 expected",
+     "narration_ur": "حساب سے اس عمارت میں سو سے زیادہ لوگوں کو مرنا چاہیے تھا۔ مرے صرف پانچ۔",
+     "narration_say": "حساب سے اس عمارت میں سو سے زیادہ لوگوں کو مرنا چاہیے تھا۔ مرے صرف پانچ۔"
+    },
+    {
+     "image": "02f",
+     "text_on_screen": "Bad air?",
+     "narration_ur": "اس وقت کے ڈاکٹر کہتے تھے کہ بیماری گندی ہوا سے پھیلتی ہے۔ مگر ہوا تو اندر بھی وہی تھی اور باہر بھی وہی۔",
+     "narration_say": "اس وقت کے ڈاکٹر کہتے تھے کہ بیماری گندی ہوا سے پھیلتی ہے۔ مگر ہوا تو اندر بھی وہی تھی اور باہر بھی وہی۔"
+    },
+    {
+     "image": "04h",
+     "text_on_screen": "One difference",
+     "narration_ur": "ڈاکٹر جان اسنو نے ایک ہی فرق ڈھونڈا۔ اس عمارت کا اپنا کنواں تھا، اور وہاں کا کوئی آدمی گلی کے نلکے سے پانی نہیں لاتا تھا۔",
+     "narration_say": "ڈاکٹر جان اسنو نے ایک ہی فرق ڈھونڈا۔ اس عمارت کا اپنا کنواں تھا، اور وہاں کا کوئی آدمی گلی کے نلکے سے پانی نہیں لاتا تھا۔"
+    },
+    {
+     "image": "07a",
+     "text_on_screen": "The handle",
+     "narration_ur": "چند دن بعد اس نلکے کا ہینڈل اتار دیا گیا۔ مگر میلوں دور ایک عورت بھی مری تھی۔ کیسے؟ جواب پوری ویڈیو میں ہے۔",
+     "narration_say": "چند دن بعد اس نلکے کا ہینڈل اتار دیا گیا۔ مگر میلوں دور ایک عورت بھی مری تھی۔ کیسے؟ جواب پوری ویڈیو میں ہے۔"
+    }
+   ]
+  }
+ ]
+}
