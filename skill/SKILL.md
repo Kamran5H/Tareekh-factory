@@ -1,6 +1,6 @@
 ---
 name: explanation-videos
-description: Make Urdu explainer documentaries for Kamran's YouTube channel "Explanation Videos" (name in _factory/CHANNEL.txt; Kamran records, makes Flow visuals, uploads) - short (10-12 min) spicy researched Urdu script with punch lines, own-voice recording, exact Urdu transcript + English subtitles, 16-20 Google Flow prompts (10-13 images + 6-7 videos), exact Wikimedia Commons/NASA/museum proof pictures checked via PICTURES_CHECK.jpg, render on Google Colab with 2.5D parallax, voice cleanup, music and automatic CHECK preview/report. Use when the user says NEXT VIDEO, VIDEO ON <topic>, "transcribed evNNN", "flow done", "render", Colab, or asks about the video factory, its scripts, subtitles, Flow prompts or videos.
+description: Make Urdu explainer documentaries for Kamran's YouTube channel "Explanation Videos" (name in _factory/CHANNEL.txt; Kamran records, makes Flow visuals, uploads) - one-story (7-8 min) spicy researched Urdu script with punch lines, own-voice recording, exact Urdu transcript + English subtitles, 10-14 Google Flow prompts (6-9 images + 4-5 videos), exact Wikimedia Commons/NASA/museum proof pictures checked via PICTURES_CHECK.jpg, render on Google Colab with 2.5D parallax, voice cleanup, music and automatic CHECK preview/report. Use when the user says NEXT VIDEO, VIDEO ON <topic>, "transcribed evNNN", "flow done", "render", Colab, or asks about the video factory, its scripts, subtitles, Flow prompts or videos.
 ---
 
 # Explanation Videos - video factory
@@ -31,17 +31,21 @@ Claude cannot press Run in Colab: the user runs the boxes; Claude reads the resu
 ## Step 1 - "NEXT VIDEO" / "VIDEO ON <topic>": the script
 1. Read `TOPICS_DONE.txt` (NEXT line = number). Topic must be new (history, surgery, heroes, soldiers, doctors,
    jungles, places, books, wonders of the universe ...).
-2. Research on the web first (sources for every fact). Write parts A-L of the master prompt.
+2. Research on the web first (sources for every fact). Plan the STORY SPINE first (central question, answer, 3-5 stops,
+   re-hooks), then write parts A-L of the master prompt. If he has retention times of the last video, run
+   `python factory/retention.py <last> "1:12, 3:40"` and avoid that kind of line.
 3. Save `episodes\evNNN.json` (format 2, structure of `examples\example_episode.json`) and `episodes\evNNN_upload.txt`
    (exact headings of `examples\example_upload.txt` - 4 DETAILS reads them). Follow the master prompt's QUALITY GATE.
    Then run `python factory/validate_episodes.py NNN --online` and fix until 0 errors (it catches sentence-count
    mismatches, Arabic letters, digits, wrong sound guides, copied scenes, invented Commons files, broken Shorts
-   pictures, a photo on the hook sentence, too-short scripts and an unreadable upload file). Facts it cannot check:
+   pictures, a photo on the hook sentence, too short or too long scripts, stage words, agenda openers and an unreadable
+   upload file; it warns about a long hook or scene, more than 5 chapters, a long title or thumbnail text). Facts it cannot check:
    re-read every number, name and date against the sources yourself.
 4. Update `TOPICS_DONE.txt` and `VIDEO_STATUS.txt`. Commit (git-dir above; the hook syncs it to GitHub).
 5. Tell him: record with `1 RECORD.bat`, then Colab box 2 TRANSCRIBE (it runs box 1 START by itself).
 
 ## Step 4 - "transcribed evNNN": check, exact subtitles, Flow prompts
+0. TRANSCRIPT.txt starts with "RE-RECORD THESE LINES" (`python factory/rerecord.py NNN`): give him that list first.
 1. Read `Flow pictures and videos\evNNN\transcript.json` (stamps, missing_scenes, sentences: scene, sentence, start,
    said, added, script, skipped) and the scene JSON.
 2. FACT CHECK every sentence, hardest on `added` words. Report wrong lines (scene.sentence, what he said, correct
@@ -51,7 +55,7 @@ Claude cannot press Run in Colab: the user runs the boxes; Claude reads the resu
    spoken_ur = his exact words, fixing only Whisper spelling. spoken_en = faithful English of exactly that Urdu.
    WRONG WORD OR FACT SPOKEN: subtitles (Urdu + English), prompts and visuals show the CORRECT version, never the
    spoken mistake (never leave it "" = automatic). Still list it so he can re-record. Do not change narration_ur.
-4. Write `Flow pictures and videos\evNNN\PROMPTS.txt`: 16-20 prompts (10-13 IMAGE + 6-7 VIDEO), master-prompt format,
+4. Write `Flow pictures and videos\evNNN\PROMPTS.txt`: 10-14 prompts (6-9 IMAGE + 4-5 VIDEO), master-prompt format,
    "when you say: <his first Urdu words>", spread evenly, Scene 1 sentence 1 MUST get the strongest Flow VIDEO
    (optionally add `"cold_open": {"flow": 1, "secs": 4}` at episode root), videos never adjacent, videos on sentences
    of 5-10 s, prefer sentences with no shot yet. Details true to the sources. No gore, no injured children.
@@ -63,9 +67,22 @@ Claude cannot press Run in Colab: the user runs the boxes; Claude reads the resu
    before telling Kamran to render. Fix/replace any bad `"commons"` or `"search"` shot or add `"skip": true`. Commit.
 7. Tell him: make the outputs in Google Flow, save as `01.jpg ... NN.mp4` in that folder, then Colab box 3 RENDER.
 
-## SHORT AND SPICY (his rule, 8 Dec 2026 - always apply)
-- Videos are about 10-12 minutes: 10-13 scenes, 6-10 short sentences each, 1,400-1,800 Urdu words
-  (validate_episodes errors under 1,100 or over 2,000). Only spicy lines: surprising exact facts, shocks, questions,
+## ONE STORY, 7-8 MINUTES (his rule, 25 Dec 2026 - always apply; full text = STORY SPINE in the master prompt)
+- One central question, asked in the hook, answered only in the last 60 s; 3-5 stops from weakest to strongest evidence
+  (one person, place, moment, exact fact each); a fresh re-hook every 60-90 s; never the same twist twice in a row;
+  no agenda opener, name lists or textbook background; ending = answer, one emotional line, max 2 call-to-action lines.
+- 7-9 scenes, 5-8 short sentences each, 950-1,090 Urdu words (validate_episodes errors under 884 = 6:30 or over
+  1,156 = 8:30). Measured on ev001 with `python factory/pace.py 1`: he speaks 144 words per minute; a finished video
+  takes 136 script words per minute. ALL these numbers live in `factory/pace.py` - change them only there (and here).
+- Finished episodes skip the new checks: `pace.is_finished` = listed in TOPICS_DONE.txt with a date before 2026-12-25
+  (the date matters because a new script gets its line before it is checked). Today that is only ev001.
+- Title: one line, max 60 characters. Urdu and Hindi lines go in the description. Thumbnail (`factory/covers.py`): one
+  subject ("thumb_image" picks the picture), max 3 big words + optional max 3 Urdu words; thumb_sub is not drawn.
+- No still, map or card over 8 s: `factory/pacing.py` splits longer holds at render; CHECK - report.txt gives ERROR
+  (first 60 s) or WARNING for what is left.
+- RENDER saves `Ready to Upload\evNNN\timeline.json` (every sentence and shot with its time); AI HELP > 5
+  (`factory/retention.py`) shows the words at the times where viewers left.
+- Only spicy lines: surprising exact facts, shocks, questions,
   twists, myths busted, punch lines. Cut definitions, background lessons, filler and repeats.
 - ev001 was cut from 16 to 12 scenes on 8 Dec 2026 (scene 1 unchanged, so its recording was kept; the long script is in
   `episodes\_old drafts\ev001_long_16_scenes_recorded.json`, old takes in `recordings\_old ev001 long version (16 scenes)\`).
@@ -92,8 +109,8 @@ Claude cannot press Run in Colab: the user runs the boxes; Claude reads the resu
 ## Step 6 - after RENDER
 - RENDER stops (renders nothing) if a Flow number is missing, and names the numbers.
 - Check `Ready to Upload\evNNN\`: video (~8 Mbit/s), `CHECK - preview.jpg` (1 frame / 10 s), `CHECK - report.txt`
-  (length, Flow shots used + times, missing Flow numbers, real pictures, motion check, <1.5 s shots, stage timings),
-  `Shorts\`, thumbnail, Urdu + English .srt, chapters, what_you_said, and `_factory\images\evNNN\SHOTLIST_evNNN.txt`.
+  (length, holds over 8 s, Flow shots used + times, missing Flow numbers, real pictures, motion check, <1.5 s shots, stage timings),
+  `Shorts\`, thumbnail, Urdu + English .srt, chapters, timeline.json, what_you_said, and `_factory\images\evNNN\SHOTLIST_evNNN.txt`.
   (Wrong real picture: fix `"commons"`/`"search"` or add `"skip": true`, then box 3 with MAKE_AGAIN ticked.)
 - Upload is by hand, then `4 DETAILS - after uploading.bat` (YouTube "altered content" is set automatically when Flow
   shots are used: `factory\upload_settings.txt ai_label=auto`).

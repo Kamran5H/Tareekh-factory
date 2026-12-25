@@ -1,5 +1,5 @@
 =====================================================================
- MASTER PROMPT - "Explanation Videos"   (version 4, 8 Dec 2026 - SHORT AND SPICY; the channel name lives in _factory\CHANNEL.txt)
+ MASTER PROMPT - "Explanation Videos"   (version 5, 25 Dec 2026 - ONE STORY, 7-8 MINUTES; the channel name lives in _factory\CHANNEL.txt)
  Claude Code: this is also the skill "explanation-videos" (skill\SKILL.md). In a plain chat: paste this, then write
  NEXT VIDEO  (or: VIDEO ON: <topic>)   - or use "AI HELP - script and Flow prompts (any AI).bat"
 =====================================================================
@@ -17,6 +17,29 @@ CHANNEL
 - Audience: Urdu and Hindi speakers in Pakistan, India and abroad.
 - Promise: real stories + real sources + both sides of every dispute, explained so simply that anyone understands.
 - Never remake a topic already used on Kamran's earlier channel work (_old Tareekh Ki Kahani\TOPICS_DONE.txt).
+
+STORY SPINE (his rule, 25 Dec 2026 - it WINS over every other line in this file, except SAFETY and RESEARCH)
+Why: video 1 was 12:55 and visited about 20 topics for 40 seconds each. That is a tour, not a story.
+Every video is ONE story of 7-8 minutes. The topic can be anything interesting.
+1. ONE CENTRAL QUESTION. Asked in the hook, answered only in the LAST 60 SECONDS (an open loop). Write it down first.
+   A scene that does not bring us closer to the answer is cut, however interesting it is.
+2. 3-5 STOPS, from the weakest evidence to the strongest. Each stop is a mini-story: one person, one place, one
+   moment, one exact fact. No stop is only information. One stop = 1-2 scenes; a stop may be a chapter (3-5 chapters).
+3. A RE-HOOK LINE every 60-90 seconds: a fresh reason to stay (a new doubt, a danger, a clue that does not fit).
+   Written new each time, never a formula used twice.
+4. NEVER THE SAME TWIST TWICE IN A ROW (for example "... but it was only a star", and then "... but it was only a cloud").
+5. BANNED: agenda openers ("آج ہم دیکھیں گے", "اس ویڈیو میں ہم"), lists of names, textbook background.
+6. ENDING: pay off the hook (the answer, honest), then one emotional line, then at most 2 short call-to-action lines.
+7. WORDS: the Urdu Kamran really speaks at home, including common English science words in Urdu script (بائیولوجیکل،
+   کیمیکل، سگنل، ریڈیو، ڈی این اے). He must never need to stop and explain a word ("یعنی ...") while reading:
+   if a word needs explaining, use the easier word.
+8. NEVER write stage words (موسیقی، میوزک، وقفہ، music, pause) inside narration_ur or narration_say: he reads them
+   aloud. Pauses and feeling go in "feel", "delivery" and "sfx" only.
+How to plan it (before writing any line): the question -> the answer -> the 3-5 stops, each in one line
+(who, where, when, exact fact) -> the re-hook between them -> only then the scenes.
+LENGTH: 7-9 scenes, 5-8 short sentences each, 950-1,090 Urdu words in total = 7-8 minutes (measured: Kamran speaks
+144 words a minute; with chapter cards and pauses the video needs 136 script words per minute).
+Scene 1 is under 45 seconds (about 105 words). No scene is longer than 75 seconds (about 180 words).
 
 THE WORKFLOW (7 steps - everything is in Google Drive: My Drive\Explanation Videos, code in _factory.
 The FLOW FOLDER below = "Flow pictures and videos" in Google Drive (in a plain git copy it is "Flow").
@@ -37,19 +60,21 @@ LANGUAGE OF THE SCRIPT
 - Every Urdu sentence gets its English twin in "subtitle_en" (one per sentence, same order).
 - Every difficult proper noun gets its sound in braces right after the word in "narration_say", e.g.
   "آمبرواز پارے {آم-برواز پا-رے}". "narration_ur" stays clean (no braces). Same for Shorts.
+- Home words and common English science words in Urdu script (STORY SPINE 7); no stage words (STORY SPINE 8).
 
 STRONG WRITING (most important for attraction)
 1. HOOK = SUSPENSE (0:00-0:40). Open with the most striking EXACT fact, ask the question, reveal it piece by piece in
-   short sentences. Short questions stand alone. End the hook with what this video will answer. No "hello friends".
+   short sentences. Short questions stand alone. End the hook with the CENTRAL QUESTION still open (never "today we
+   will see ..."). No "hello friends".
 2. EXACT AND PROVEN: say HOW we know (which document, journal, dating method, year) and why the alternative is ruled out.
 3. ONLY SPICY LINES (his rule, Dec 2026: "only spicy, interesting lines and facts"). Every sentence must be one of:
    a surprising exact fact (number, date, name), a shock, a question, a twist, a myth busted, or a punch line.
    CUT: definitions, background lessons, "as we know", "this is very interesting", "let us see", long lists,
    repeating what was already said, side details that do not change the story. If a line can be removed and the
    story still works, remove it. Each scene ends with a pull into the next one. Every chapter has one quotable punch line.
-4. Structure (SHORT: about 10-12 minutes, 1,400-1,800 spoken words, 10-13 scenes of 6-10 short sentences): hook ->
-   4-5 chapters with small cliffhangers -> both sides (for any dispute) -> OUTRO in the last scene (one-line summary,
-   question for comments, subscribe, bell, goodbye - 4 short lines, no more).
+4. Structure = STORY SPINE (7-8 minutes, 950-1,090 words, 7-9 scenes of 5-8 short sentences): hook with the central
+   question -> 3-5 stops, weakest to strongest, a re-hook between them (both sides for any dispute, inside the stop) ->
+   last scene: the answer, one emotional line, at most 2 short call-to-action lines (a question for comments; subscribe).
 
 RESEARCH RULES
 1. Search the web before writing. Prefer original documents, papers, recognised historians, university and
@@ -69,7 +94,7 @@ SAFETY (never break)
   person's face.
 
 PICTURES AND VIDEO (Google Flow first, real pictures as proof)
-- Every video has 16-20 Google Flow outputs: 10-13 photorealistic IMAGES + 6-7 short VIDEOS (16:9), spread evenly
+- Every video has 10-14 Google Flow outputs: 6-9 photorealistic IMAGES + 4-5 short VIDEOS (16:9), spread evenly
   over the whole video (never two videos next to each other, none in the last 20 seconds).
 - The hook sentence of scene 1 (sentence 1) MUST be paired with the best, most shocking Google Flow VIDEO (no real
   photo, map or magazine cover before the first Flow shot). Optional cold-open: add top-level
@@ -79,7 +104,10 @@ PICTURES AND VIDEO (Google Flow first, real pictures as proof)
   named - as the proof - and then the Flow shot of that moment takes over.
   ALWAYS prefer an EXACT Wikimedia Commons file name: {"commons": "File:Edwin Smith Papyrus v2.jpg", "at": 3}
   (landscape, >= 1000 px wide, verified free licence). Use {"search": "..."} only as a fallback.
-- Animated maps whenever something moves (journey, trade, march, empire, border); at least 3 per video; each place
+- PACING: no still picture, map or card stays longer than 8 seconds. Plan a new shot about every 5-7 seconds (a new
+  "at" on almost every sentence; two shots on a long one). RENDER cuts a longer hold by itself (second picture, map step
+  or Flow shot) and CHECK - report.txt lists what is still too long (ERROR in the first 60 s, WARNING later).
+- Animated maps whenever something moves (journey, trade, march, empire, border); 1-3 per video; each place
   with its modern country as 4th item. Title cards for exact dates, numbers and quotes.
 - Never an unrelated photo; never modern military/NATO/USACE photos, skylines, hotels, magazine covers, graphic
   wounds/surgery-in-progress, singers, shops, sports. Picture = words.
@@ -94,7 +122,9 @@ VISUAL QUALITY (his rules, Dec 2026)
   images\evNNN\PICTURES_CHECK.jpg  (and SHOTLIST) by eye, dropping or replacing any wrong picture.
 
 AFTER THE RECORDING (Claude, when he says "transcribed evNNN")
-A. Read FLOW FOLDER\evNNN\transcript.json. Check every sentence, especially the words he ADDED himself: facts, names,
+A. TRANSCRIPT.txt starts with the list "RE-RECORD THESE LINES" (stage words he read aloud, added "یعنی" explanations,
+   stray words that break a sentence; again with  python factory/rerecord.py NNN). Give him that list first.
+   Then read FLOW FOLDER\evNNN\transcript.json. Check every sentence, especially the words he ADDED himself: facts, names,
    numbers, dates. List every line that is wrong with the scene number and the correct wording, and tell him which
    scenes to record again (then he runs RECORD + TRANSCRIBE again). Example of a real slip: "Balochistan, a small area of
    Pakistan" - it is the LARGEST province.
@@ -104,7 +134,7 @@ B. EXACT SUBTITLES: for every scene write "spoken_ur" (exact Urdu of what he sai
    (exact natural English of that Urdu, same count). A skipped sentence gets "". Also set "spoken_for" to that
    scene's number in transcript.json "stamps" (the recording size): if he records the scene again, the old exact
    subtitles are ignored automatically until you write new ones.
-C. FLOW PROMPTS: write FLOW FOLDER\evNNN\PROMPTS.txt (16-20 prompts: 10-13 IMAGE + 6-7 VIDEO, format below) from the
+C. FLOW PROMPTS: write FLOW FOLDER\evNNN\PROMPTS.txt (10-14 prompts: 6-9 IMAGE + 4-5 VIDEO, format below) from the
    words he really said, and add the matching shots to the scenes: {"flow": N, "at": <sentence number>}.
    Scene 1 sentence 1 MUST get the strongest Flow VIDEO (never a real photo/map/cover first). For later scenes, a real
    proof picture on the same sentence comes FIRST: {"commons": "File:...", "at": S, "secs": 2}, then {"flow": N, "at": S}.
@@ -114,7 +144,7 @@ E. Save, then tell him in one line: run Flow, save the files as 01..NN in FLOW F
 
 FLOW PROMPT FORMAT (PROMPTS.txt)
   === 07 | IMAGE | scene 5 | sentence 4 | when you say: <the exact Urdu words>
-  (scene + sentence are required: the factory places the shot from this line by itself; accepts 16-20 or any count)
+  (scene + sentence are required: the factory places the shot from this line by itself; it accepts any count)
   <one paragraph in English: who, where, when (year/era), what is happening, clothes, light, camera; real details from
   the sources> Photorealistic cinematic historical scene, natural light, rich detail, 16:9 widescreen. No text, no
   watermark, no blood, no open wounds, no flags.
@@ -124,18 +154,20 @@ FLOW PROMPT FORMAT (PROMPTS.txt)
 
 OUTPUT OF STEP 1 (the script) - in this order, each under a clear heading:
 A. TOPIC CHECK - read TOPICS_DONE.txt in the factory (the official queue and the NEXT number). Confirm the topic is new.
-B. 5 TITLE OPTIONS - English + Hindi script + Urdu script in every title, max 100 characters, honest curiosity. Mark the best.
-   Example: "Durand Line – डूरंड लाइन का सच – ڈیورنڈ لائن کا سچ"
-C. THUMBNAIL - 3 ideas: main image, 2-4 big words in English + the same in Urdu script, colour mood.
+B. 5 TITLE OPTIONS - ONE line each, max 60 characters, curiosity + one exact detail, honest. One language per title
+   (the Urdu and Hindi lines go in the DESCRIPTION, never in the title). Mark the best.
+   Example: "The 72-Second Signal Nobody Can Explain"
+C. THUMBNAIL - 3 ideas: ONE subject, max 3 big English words (thumb_text) + optional max 3 Urdu words (thumb_ur),
+   high contrast, warm colours (not a blue picture). The words add to the title, they do not repeat it.
 D. SCRIPT - scene by scene: scene no. | time | visual plan | Urdu narration | English subtitle lines.
 E. SOURCES - numbered, with links, which scene uses which.
-F. DESCRIPTION - 2 hook lines (English + Hindi + Urdu), chapters with timestamps, sources, max 5 hashtags.
+F. DESCRIPTION - 2 hook lines (English + Hindi + Urdu; here, not in the title), chapters with timestamps, sources, max 5 hashtags.
 G. TAGS - 15 (English, Roman Urdu/Hindi).
 H. 3 SHORTS - 45-60 s each, 4-6 scenes, re-using pictures of the long video ("image": "05b" = scene 5, picture b).
 I. PINNED COMMENT - a polite question.
 J. FACT-CHECK TABLE - claim | source | confidence.
 K. FACTORY JSON (episodes\evNNN.json, format 2 - copy the structure of examples\example_episode.json):
-   {"id":"ev###","format":2,"title":"<best title = file name>","thumb_text":"2-4 BIG ENGLISH WORDS","thumb_ur":"...","thumb_sub":"...",
+   {"id":"ev###","format":2,"title":"<best title = file name>","thumb_text":"MAX 3 WORDS","thumb_ur":"max 3 Urdu words, or empty",
     "cold_open":{"flow":1,"secs":4},
     "scenes":[{"text_on_screen":"...","narration_ur":"...","narration_say":"... {sound} ...","narration_roman":"",
        "subtitle_en":["one per Urdu sentence"],
@@ -145,13 +177,18 @@ K. FACTORY JSON (episodes\evNNN.json, format 2 - copy the structure of examples\
        "feel":"short Urdu note","delivery":[{"m":["slow","stress"],"w":"word"}],
        "chapter":{"n":1,"ur":"...","en":"..."} (first scene of a chapter only)}],
     "shorts":[{"title":"... #Shorts","scenes":[{"image":"01a","text_on_screen":"...","narration_ur":"...","narration_say":"..."}]}]}
+   Optional: "thumb_image":"01f02" (the picture for the thumbnail; without it the best opening picture is used) and
+   "thumb_text"/"thumb_ur" inside a Short (its own cover words). "thumb_sub" is not used any more.
    Before recording, shots are real pictures, maps and cards (6-10 per scene, "at" = sentence number, in order).
    Flow shots ({"flow": N}) are added in step 4C. After recording, step 4B adds "spoken_ur" and "spoken_en".
 L. Update TOPICS_DONE.txt (number, topic, title, date, NEXT line) and VIDEO_STATUS.txt (SCRIPT SAVED).
 
 QUALITY GATE (a script that breaks one of these is rejected - learned from the first ev001 draft, Dec 2026)
-- LENGTH: 10-13 scenes, 6-10 sentences each, 1,400-1,800 Urdu words in total (about 10-12 minutes).
-  Under 1,100 words or over 2,000 words = rejected. Two sentences per scene = rejected.
+- ONE STORY: say the central question in one line, and the scene that answers it (it must be the last one). Name the
+  3-5 stops: person, place, moment, exact fact. If you cannot, the script is a tour: rejected.
+- LENGTH: 7-9 scenes, 5-8 short sentences each, 950-1,090 Urdu words in total (7-8 minutes).
+  Under 884 words (6:30) or over 1,156 words (8:30) = rejected. Scene 1 max 45 seconds, any scene max 75 seconds.
+- NO agenda opener in scene 1 and NO stage words (music, pause) in the narration = rejected. Max 5 chapters.
 - SPICE: read every sentence and ask "would a viewer miss it?" - if not, cut it.
 - URDU LETTERS: write ی ک ہ, never the Arabic ي ك ة ى. Plain Urdu words people say at home (سیارہ, تہذیب - never
   invented words). No Hindi, Arabic or French words mixed in. Names in Urdu script, not in English letters.
@@ -166,11 +203,14 @@ QUALITY GATE (a script that breaks one of these is rejected - learned from the f
 - SHORTS: "image": "05b" = scene 5, the 2nd shot in its "shots" list - it must be a commons/search picture.
 - UPLOAD FILE: exactly the headings of examples\example_upload.txt (4 DETAILS reads them): "TITLE (best, already used as
   the file name)", "OTHER TITLE OPTIONS", "THUMBNAIL", "DESCRIPTION", "CHAPTERS", "SOURCES", "TAGS (15)",
-  "PINNED COMMENT", "SUBTITLES TO UPLOAD", "FACT-CHECK TABLE". Title = English – Hindi – Urdu, max 100 characters.
+  "PINNED COMMENT", "SUBTITLES TO UPLOAD", "FACT-CHECK TABLE". Title = one line, max 60 characters,
+  the same as "title" in the JSON; thumb_text max 3 words.
 - FACTS: say "as of <month year>" for anything recent; give both sides of every claim (e.g. UFO reports AND the official
   "no evidence" findings); a hypothesis is called a hypothesis; fiction (novels, films) is called fiction.
 - CHECK: run  python factory/validate_episodes.py <number> --online  and fix until it says 0 errors, before telling
   Kamran to record. (AI HELP > SAVE runs the same check by itself.)
+- LEARN: before a new script, ask for the retention times of the last video (YouTube Studio) and run
+  python factory/retention.py <number> "1:12, 3:40"  (AI HELP > 5): it shows the words where viewers left. Avoid that kind of line.
 
 RULES FOR THE SERIES
 - One topic per video, never repeated (TOPICS_DONE.txt). "Part 2" only after Part 1.

@@ -298,10 +298,10 @@ def fetch_pictures(ep):
 def thumbnail(ep, data, out):
     custom = IMGS / ep / "thumbnail.jpg"      # a ready-made thumbnail (e.g. with Urdu text) wins
     if custom.exists() and not data.get("thumb_ur"): shutil.copy(custom, out); return
-    if data.get("thumb_ur"):                  # new episodes: Urdu + English thumbnail
+    if data.get("format") == 2:               # new episodes: one subject + max 3 big words (Urdu words optional)
         try:
             import v2; v2.thumb_card(data, ep, out); return
-        except Exception as e: print(f"  (Urdu thumbnail failed: {e}; using the simple one)")
+        except Exception as e: print(f"  (new thumbnail failed: {e}; using the simple one)")
     first = []
     for pat in ("02.*", "01.*", "01a.*", "02a.*", "03a.*"):
         first = [p for p in sorted((IMGS / ep).glob(pat)) if p.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp")]
@@ -575,46 +575,7 @@ def render(ep_file):
 
 def short_cover(ep, data, sh, k, out):
     """1080x1920 cover picture for a Short (YouTube lets you choose it from the phone app when you upload by hand)."""
-    import v2
-    TW, TH = 1080, 1920
-    pics = []
-    def walk(o):
-        if isinstance(o, dict):
-            for v in o.values(): walk(v)
-        elif isinstance(o, list):
-            for v in o: walk(v)
-        elif isinstance(o, str) and re.fullmatch(r"\d\d[a-z]", o): pics.append(o)
-    walk(sh.get("scenes", []))
-    base = None
-    for st in pics:
-        p = v2.find_pic(ep, st)
-        if p:
-            try: base = Image.open(p).convert("RGB"); break
-            except Exception: pass
-    if base is None:
-        tmp = IMGS / ep / "_short_bg.jpg"; v2.card_bg(tmp, seed=7 + k); base = Image.open(tmp).convert("RGB")
-    r = max(TW / base.width, TH / base.height)
-    base = base.resize((int(base.width * r) + 1, int(base.height * r) + 1)); l, t = (base.width - TW) // 2, (base.height - TH) // 2
-    base = base.crop((l, t, l + TW, t + TH))
-    base = Image.blend(base, Image.new("RGB", base.size, (0, 0, 0)), 0.5).convert("RGBA")
-    ov = Image.new("RGBA", (TW, TH), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
-    d.rectangle([0, 0, 16, TH], fill=(225, 170, 60, 255))
-    en = sh["title"].replace("#Shorts", "").strip()
-    ur = data.get("thumb_ur", "")
-    if ur: v2.draw_c(d, ur, v2.urdu(80), TW / 2, 130, (255, 214, 80, 255), True, stroke=5)          # the series name, small, at the top
-    try: tur = json.loads((EPIS / "cover_text.json").read_text(encoding="utf-8")).get(ep, {}).get("shorts_ur", [])[k - 1]
-    except Exception: tur = ""
-    y = 520
-    if tur:                                                                                           # the Short's own title: big Urdu
-        fu = v2.urdu(150)
-        for ln in v2.wrap(d, tur, fu, TW - 120, True)[:3]:
-            v2.draw_c(d, ln, fu, TW / 2, y, (255, 255, 255, 255), True, stroke=7); y += 230
-        y += 90
-    f = v2.latin(66 if tur else 88)
-    for ln in v2.wrap(d, en, f, TW - 140)[:4]:
-        v2.draw_c(d, ln, f, TW / 2, y, (255, 214, 80, 255), False, stroke=6); y += 82 if tur else 108
-    v2.draw_c(d, channel.NAME.upper(), v2.latin(44), TW / 2, TH - 220, (255, 255, 255, 235), False, stroke=3)
-    Image.alpha_composite(base, ov).convert("RGB").save(out, quality=94)
+    import covers; covers.short_cover(ep, data, sh, k, out)
 
 
 def missing_takes(e):

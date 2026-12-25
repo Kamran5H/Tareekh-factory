@@ -6,7 +6,8 @@ For every recorded scene of the long video:
   * the voice is cleaned exactly as RENDER does it (so the times match the finished video)
   * faster-whisper writes down every word (cached in recordings\\tkNNN\\_text, so RENDER does not listen again)
 Writes into  Flow\\tkNNN\\ :
-  TRANSCRIPT.txt   - for you and Claude: sentence by sentence, what you really said, the words you added
+  TRANSCRIPT.txt   - for you and Claude: first the RE-RECORD THESE LINES list (rerecord.py), then sentence by sentence
+                     what you really said and the words you added
   transcript.json  - the same for Claude (used to write spoken_ur / spoken_en and the Flow prompts)
 Nothing is rendered and no script is changed.
 """
@@ -84,12 +85,16 @@ def main():
                           "added": " ".join(added), "script": script_s[j] if j < len(script_s) else "",
                           "skipped": skipped})
         lines.append("")
+    import rerecord
+    again = rerecord.lines(items)
+    lines[1:1] = [""] + again                                       # the lines to read again come first
     if gone: lines.append("NOT RECORDED YET: scene " + ", ".join(f"{i:02d}" for i in gone))
     (out / "TRANSCRIPT.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
     (out / "transcript.json").write_text(json.dumps({"ep": ep, "missing_scenes": gone, "stamps": stamps, "sentences": items},
                                                     ensure_ascii=False, indent=1), encoding="utf-8")
     shutil.rmtree(work, ignore_errors=True)
     print(f"\n  DONE: {FLOW.name} / {ep} / TRANSCRIPT.txt")
+    print("\n" + "\n".join("  " + x for x in again))
     if gone: print("  Still not recorded: scene " + ", ".join(f"{i:02d}" for i in gone))
     if failed:
         print("  These scenes had a problem (see above): " + ", ".join(f"{i:02d}" for i in failed))

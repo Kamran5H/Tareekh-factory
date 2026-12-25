@@ -1,6 +1,6 @@
 """Reads FLOW FOLDER/evNNN/PROMPTS.txt and puts the Flow shots into episodes/evNNN.json.
 
-Accepts any count of prompts (e.g. 16-20 outputs, 6-7 VIDEO + 10-13 IMAGE).
+Accepts any count of prompts (the plan is 10-14 outputs: 6-9 IMAGE + 4-5 VIDEO; older videos have 20).
 Each prompt header must name the scene and the sentence:
     === 07 | IMAGE | scene 5 | sentence 4 | when you say: ...
 Optional cold-open header is also supported:

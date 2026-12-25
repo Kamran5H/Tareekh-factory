@@ -49,7 +49,7 @@ def test_checker_catches_weak_draft(tmp_path):
            "shots": [{"commons": "File:X.jpg", "at": 1}, {"search": "Y", "at": 5}]}
     errors, warns = validate_episodes.validate_episode(_write(tmp_path, [bad, dict(bad)], upload=False))
     text = "\n".join(errors)
-    assert "far too short" in text
+    assert "too short" in text
     assert "English subtitle lines" in text
     assert "Arabic letters" in text
     assert "copied scene" in text

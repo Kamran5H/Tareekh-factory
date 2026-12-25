@@ -1,7 +1,7 @@
 """AI HELP: do the "Claude steps" with ANY AI chat (ChatGPT, Gemini, Claude.ai ...).
 
     python factory/ai_help.py script            -> copies a full request for a NEW SCRIPT to the clipboard
-    python factory/ai_help.py prompts 16        -> copies a request for the FACT CHECK + 16-20 FLOW PROMPTS of ev016
+    python factory/ai_help.py prompts 16        -> copies a request for the FACT CHECK + 10-14 FLOW PROMPTS of ev016
     python factory/ai_help.py save 16           -> reads the AI's answer from the clipboard and saves it in the right place
 
 The answer may contain: the episode JSON (new script), the upload file, PROMPTS.txt, and/or exact subtitle fixes.
@@ -19,7 +19,9 @@ sys.path.insert(0, str(HERE))
 ROOT = HERE.parent
 import channel
 import flowprompts
+import pace
 import paths
+import rerecord
 
 EPIS = ROOT / "episodes"
 MASTER = next(ROOT.glob("PROMPT - *.txt"))
@@ -70,6 +72,12 @@ Follow EVERY rule of the MASTER PROMPT below exactly. Write the NEXT video (the 
 unless I name another topic here: ____________
 
 Research first and use only real, checkable facts with sources. Then give parts A to L of the master prompt.
+LENGTH: 7-8 minutes. {pace.MIN_SCENES}-{pace.MAX_SCENES} scenes, {pace.MIN_SENTENCES}-{pace.MAX_SENTENCES} short sentences each, {pace.AIM_WORDS} Urdu words in total
+(under {pace.MIN_WORDS:,} or over {pace.MAX_WORDS:,} words is rejected by my computer; I speak {pace.SPOKEN_WPM} words per minute).
+ONE STORY, not a tour: follow the STORY SPINE section (one question asked in the hook and answered only in the last
+60 seconds, 3-5 stops from the weakest to the strongest evidence, no "آج ہم دیکھیں گے" opener).
+Never write stage words (موسیقی، میوزک، وقفہ، music, pause) inside narration_ur or narration_say: I read them aloud.
+TITLE: one line, max {pace.TITLE_CHARS} characters. The Urdu and Hindi lines go in the description. thumb_text: max {pace.THUMB_WORDS} words.
 VERY IMPORTANT for my computer, at the end give exactly these two blocks and nothing after them:
 1) the factory JSON (part K) inside ONE ```json code block  (same structure as the EXAMPLE JSON below,
    "id" = the new number, subtitle_en has exactly one English line per Urdu sentence)
@@ -110,7 +118,7 @@ Follow the MASTER PROMPT rules (SAFETY, PICTURES AND VIDEO, VISUAL QUALITY, AFTE
 Give me, in this order:
 A) FACT CHECK: every wrong word, name, number, date or fact he said (scene.sentence, what he said, the correct
    wording, source) and which scenes he should record again.
-B) 16 to 20 Google Flow prompts (6-7 VIDEO + 10-13 IMAGE) inside ONE ```text code block. Each header line MUST be exactly:
+B) 10 to 14 Google Flow prompts (4-5 VIDEO + 6-9 IMAGE) inside ONE ```text code block. Each header line MUST be exactly:
    === 07 | IMAGE | scene 5 | sentence 4 | when you say: <his first Urdu words of that sentence>
    then one paragraph prompt. Spread them evenly over the whole video; the hook sentence of scene 1 (sentence 1)
    MUST be paired with the strongest, most shocking Flow VIDEO (so the first 30-45 seconds open with Flow first);
@@ -120,6 +128,8 @@ B) 16 to 20 Google Flow prompts (6-7 VIDEO + 10-13 IMAGE) inside ONE ```text cod
 C) Corrected subtitles ONLY for sentences where he said something WRONG (the subtitles must show the correct
    fact) inside ONE ```json code block like:  {{"spoken": {{"2.6": ["correct Urdu sentence", "correct English sentence"]}}}}
 
+===== FOUND BY THE COMPUTER (check these first; add your own in part A) =====
+{chr(10).join(rerecord.lines(rows))}
 ===== WHAT HE SAID =====
 {chr(10).join(lines)}
 

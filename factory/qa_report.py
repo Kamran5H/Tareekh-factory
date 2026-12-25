@@ -323,6 +323,15 @@ def write_check_report(out_txt, info):
         for s in shot_log:
             counts[s["motion"]] = counts.get(s["motion"], 0) + 1
         lines.append("  Motion breakdown                           : " + ", ".join(f"{k}={v}" for k, v in sorted(counts.items())))
+    import pacing
+    held = pacing.long_holds(shot_log)
+    if held:
+        lines.append(f"  One picture / map / card longer than {pacing.HOLD_MAX_S:.0f} s ({len(held)}):")
+        for s in held:
+            lines.append(f"    {s['level']:7s}: {_mmss(s['start_s'])}  scene {s['scene']}  [{s['stem']}]  {s['dur_s']:.1f} s ({s['motion']})"
+                         + ("  - in the first 60 s: add a Flow shot or picture here" if s["level"] == "ERROR" else "  - add a second picture"))
+    else:
+        lines.append(f"  One picture / map / card longer than {pacing.HOLD_MAX_S:.0f} s   : None")
     short_shots = [s for s in shot_log if s["dur_s"] < 1.5]
     if short_shots:
         lines.append(f"  Shots shown < 1.5 s ({len(short_shots)}):")

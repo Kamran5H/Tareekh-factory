@@ -9,6 +9,7 @@ import re
 from dataclasses import dataclass
 from pathlib import Path
 
+import pace
 from settings import get_settings
 
 
@@ -158,15 +159,11 @@ def validate_prompts_against_episode(
     video_count = sum(1 for p in prompts if p.type_ == "VIDEO")
     total = len(prompts)
 
-    if total < 16:
-        warnings.append(f"Only {total} prompts (recommended: 16-20)")
-    elif total > 22:
-        warnings.append(f"{total} prompts (recommended max: 20)")
-
-    if image_count < 10:
-        warnings.append(f"Only {image_count} IMAGE prompts (recommended: 10-13)")
-    if video_count < 6:
-        warnings.append(f"Only {video_count} VIDEO prompts (recommended: 6-7)")
+    if not pace.is_finished(episode_data.get("id", "")):       # any count works; these are only the recommended numbers
+        for n, (lo, hi), what in ((total, pace.FLOW_TOTAL, "prompts"), (image_count, pace.FLOW_IMAGES, "IMAGE prompts"),
+                                  (video_count, pace.FLOW_VIDEOS, "VIDEO prompts")):
+            if not lo <= n <= hi:
+                warnings.append(f"{n} {what} (recommended: {lo}-{hi})")
 
     # Check Scene 1 Sentence 1 has a VIDEO
     first_scene_first_sentence = False

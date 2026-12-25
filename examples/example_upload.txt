@@ -2,16 +2,17 @@ TK015 - UPLOAD DETAILS  (topic: special story - The beginning of surgery in the 
 ===========================================================
 
 TITLE (best, already used as the file name)
-The First Surgery in History – सर्जरी की शुरुआत – سرجری کی شروعات
+The Child Who Survived Surgery 31,000 Years Ago
 
 OTHER TITLE OPTIONS
-2. 31,000-Year-Old Surgery: How It All Began – ३१,००० साल पुरानी सर्जरी – اکتیس ہزار سال پرانی سرجری
-3. The World's First Dentists Were in Balochistan – दुनिया के पहले दाँतों के डॉक्टर – دنیا کے پہلے دانتوں کے ڈاکٹر
-4. From Stone Knife to Robot: History of Surgery – पत्थर से रोबोट तक – پتھر کے چاقو سے روبوٹ تک
-5. Sushruta and Al-Zahrawi: Fathers of Surgery – सुश्रुत और अल-ज़हरावी – سشروت اور الزہراوی
+2. Someone Cut Off This Leg. The Child Lived 6 More Years
+3. Who Did the First Surgery, 31,000 Years Ago?
+4. The Grave in Borneo That Rewrote Surgery
+5. 31,000 Years Old: The Cut That Was No Accident
+(One line each, max 60 characters: curiosity + one exact detail. The Urdu and Hindi lines go in the DESCRIPTION.)
 
 THUMBNAIL
-Made by RENDER.bat: big Urdu words سرجری کی شروعات + "THE FIRST SURGERY" + "۳۱ ہزار سال · مہر گڑھ · سشروت · الزہراوی".
+Made by RENDER: one subject (the Flow picture of the hook), max 3 big words "THE FIRST SURGERY" + max 3 Urdu words سرجری کی شروعات.
 (No blood or wound photos. Instruments, manuscripts, portraits, maps, places only.)
 
 DESCRIPTION  (paste; replace the CHAPTERS block with the file tk015_chapters.txt made by RENDER.bat)

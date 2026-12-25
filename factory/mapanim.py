@@ -4,6 +4,7 @@ In an episode:  {"map": {"places": [["Badakhshan", 36.7, 70.8], ["Egypt", 26.8, 
   places : [name, latitude, longitude]   (the first one is where the line starts)
   routes : optional [[0, 1], [1, 2]] = which place goes to which (default: from the first place to every other)
   title  : optional small heading
+  span   : optional: how many degrees wide the map is at least (default 16; RENDER uses 7 for a closer step)
 Land, sea, lakes, big rivers and today's borders are drawn; the country of every place (4th value) is filled lightly and outlined in gold.
 Map shapes: Natural Earth (public domain), factory/world_map.json.
 """
@@ -87,6 +88,19 @@ def _find_line(name):
     return None
 
 
+STEP_SPAN = 7.0                                             # degrees shown in a step: about twice as close as a normal map
+
+
+def step_spec(spec, n):
+    """Animation step n (1, 2 ...) of a map that would stay too long: the map moves in on one place, the last one
+    (where the story arrives) first. None = no closer step possible (then RENDER shows a picture instead)."""
+    places = spec.get("places") or []
+    if spec.get("tight") or spec.get("span") or not 1 <= n <= len(places): return None
+    out = {"places": [places[-n]], "routes": "none", "span": STEP_SPAN}
+    out.update({k: spec[k] for k in ("title", "highlight") if k in spec})
+    return out
+
+
 def _ease(t): t = max(0.0, min(1.0, t)); return t * t * (3 - 2 * t)
 
 
@@ -101,7 +115,8 @@ def map_frames(spec, frames, folder, W=1920, H=1080, fps=30):
     bline = _find_line(spec.get("line"))                    # "line": "durand" = the Pakistan-Afghanistan border drawn in gold, from the north-east to the south-west
     if bline: view += [["", la, lo] for lo, la in (bline[0], bline[-1], bline[len(bline) // 2])]
     tight = spec.get("tight")                              # small area (a treaty, a battlefield): zoom in
-    base, xy = _base(view, W, H, minx=3.0 if tight else 16.0, miny=1.8 if tight else 9.0)
+    span = spec.get("span") or (3.0 if tight else 16.0)     # smallest width of the map in degrees
+    base, xy = _base(view, W, H, minx=span, miny=1.8 if tight else span * 9 / 16)
     pts = [xy(p[1], p[2]) for p in places]
     rpoly = [[xy(la, lo) for la, lo in r["poly"]] for r in regions]
     # today's country of each place: filled lightly and outlined in gold when the place lights up ("highlight": false = off)

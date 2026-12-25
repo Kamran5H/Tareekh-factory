@@ -1675,38 +1675,8 @@ def write_wav(path, a):
 
 # ----------------------------------------------------------------------------- thumbnail
 def thumb_card(data, ep, out):
-    """1280x720 thumbnail: dark picture, big Urdu title + English title with outline. Uses data['thumb_ur'], data['thumb_text']."""
-    TW, TH = 1280, 720
-    base = None; fallback = None
-    for pat in ("01[a-f].*", "02[a-f].*", "03[a-f].*", "04[a-f].*"):         # first sharp, wide picture of the opening scenes
-        for p in sorted((IMGS / ep).glob(pat)):
-            if p.suffix.lower() not in (".jpg", ".jpeg", ".png", ".webp"): continue
-            try: im = Image.open(p).convert("RGB")
-            except Exception: continue
-            fallback = fallback or im
-            if im.width >= 1600 and 1.3 <= im.width / im.height <= 2.1: base = im; break
-        if base: break
-    base = base or fallback
-    if base is None:
-        tmp = IMGS / ep / "_thumb_bg.jpg"; card_bg(tmp, seed=11); base = Image.open(tmp).convert("RGB").resize((TW, TH))
-    r = max(TW / base.width, TH / base.height)
-    base = base.resize((int(base.width * r) + 1, int(base.height * r) + 1)); l, t = (base.width - TW) // 2, (base.height - TH) // 2
-    base = base.crop((l, t, l + TW, t + TH))
-    base = Image.blend(base, Image.new("RGB", base.size, (0, 0, 0)), 0.55).convert("RGBA")
-    ov = Image.new("RGBA", (TW, TH), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
-    d.rectangle([0, 0, 18, TH], fill=(225, 170, 60, 255))
-    ur, en = data.get("thumb_ur", ""), (data.get("thumb_text") or "").upper()
-    if ur:
-        usz = 210
-        while usz > 90 and tlen(d, ur, urdu(usz), True) > TW - 150: usz -= 10      # long Urdu titles shrink to fit
-        draw_c(d, ur, urdu(usz), TW / 2, 110 + (210 - usz) // 3, (255, 255, 255, 255), True, stroke=6)
-    if en:
-        f = latin(92); lines = wrap(d, en, f, TW - 160)[:2]; y = 430 if ur else 250
-        for ln in lines:
-            draw_c(d, ln, f, TW / 2, y, (255, 214, 80, 255), False, stroke=7); y += 110
-    sub = data.get("thumb_sub", "")
-    if sub: draw_c(d, sub, latin(44), TW / 2, TH - 90, (255, 255, 255, 235), False, stroke=3)
-    Image.alpha_composite(base, ov).convert("RGB").save(out, quality=94)
+    """1280x720 thumbnail (the design lives in covers.py)."""
+    import covers; covers.thumbnail(data, ep, out)
 
 
 # ----------------------------------------------------------------------------- the episode
@@ -1751,6 +1721,29 @@ def _pick_card_media(ep, scenes, si, shots, k=None):
                 m = _media_of(s)
                 if m: return m
     return None
+
+
+def _spare_pictures(ep, scenes, si):
+    """Pictures of the scenes around scene si (earlier ones first), for a shot that would stay longer than 8 s (pacing.py).
+    Flow shots first. A real photo proves something in ITS scene, so it is only a last choice ("_proof") and never a portrait:
+    the face of one person must not stand there while another one is named."""
+    import overlays
+    flow, real = [], []
+    for adj in (si - 1, si - 2, si + 1, si + 2, si - 3, si + 3):
+        if not 1 <= adj <= len(scenes): continue
+        seq = [s for s in norm_shots(adj, scenes[adj - 1]) if not s.get("map") and not s.get("card")]
+        for s in (reversed(seq) if adj < si else seq):
+            pic = find_pic(ep, s["stem"])
+            if not pic and not find_vid(ep, s["stem"]): continue
+            if s.get("flow") is not None: flow.append(s); continue
+            if s.get("search") and overlays.person_for(s["search"]): continue
+            if pic:
+                try:
+                    with Image.open(pic) as im: wide = im.width >= im.height * 1.2
+                except Exception: continue
+                if not wide: continue
+            real.append(dict(s, _proof=True))
+    return flow + real
 
 
 def _protect_opening_shots(ep, shots, cold_open_flow=None, log=print):
@@ -1807,8 +1800,11 @@ def _protect_opening_shots(ep, shots, cold_open_flow=None, log=print):
 
 def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, log=print):
     """Builds the finished video. only=[scene numbers] makes a short sample. Returns a detailed report dict."""
+    import mapanim
+    import pacing
     import parallax
     import qa_report
+    import retention
     from music_synth import ensure_music
 
     t_all = time.time()
@@ -1886,6 +1882,8 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
     t_scenes = time.time()
     segs, timeline, voice_items, hit_items, riser_items = [], [], [], [], []
     cues_ur_all, cues_en_all = [], []
+    clip_secs = {}                                                    # stem -> length of its video (None = a picture)
+    said_rows = []                                                    # every sentence with its time in the final video -> timeline.json
     marks = [(0.0, "Intro")]
     hit = load_music("hit"); riser = load_music("riser")
     if MUSIC_PRE[0]:                                                  # big hit / roll = new (mid-range) + first (deep boom)
@@ -1917,6 +1915,7 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
         co_vid = find_vid(ep, "00_cold")
         co_pic = find_pic(ep, "00_cold")
         if co_vid or co_pic:
+            if not co_vid and co_secs > pacing.HOLD_MAX_S: co_secs = pacing.HOLD_MAX_S; co_fr = int(round(co_secs * FPS))
             log(f"  cold-open: Flow {co_flow:02d} ({'VIDEO' if co_vid else 'IMAGE'}, {co_secs:.1f}s) before narration ...")
             cdir = work / "s00_cold"; cdir.mkdir(exist_ok=True)
             co_raw = cdir / "raw.mp4"; co_out = cdir / "cold.mp4"
@@ -2022,6 +2021,18 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
             vis = np.maximum(vis, 2 * XF); vis[-1] += body_fr - vis.sum()
             if vis[-1] < 2 * XF:                                        # sentences too close together: share the time equally instead
                 vis = np.maximum(np.round(np.ones(len(shots)) / len(shots) * body_fr).astype(int), 2 * XF); vis[-1] += body_fr - vis.sum()
+        else:
+            if len(shots) < ns:                                         # not enough shots listed: repeat the last picture with another move
+                while len(shots) < ns: shots.append(dict(shots[-1], stem=shots[-1]["stem"], w=1.0))
+            ws = np.array([s.get("w", 1.0) for s in shots], float)
+            vis = np.maximum(np.round(ws / ws.sum() * body_fr).astype(int), 2 * XF); vis[-1] += body_fr - vis.sum()
+        # nothing stands longer than 8 s: a longer hold gets a second picture, a map step or a Flow shot
+        def _clip_s(stem):
+            if stem not in clip_secs: fv = find_vid(ep, stem); clip_secs[stem] = vid_seconds(fv) if fv else None
+            return clip_secs[stem]
+        shots, vis = pacing.split_holds(shots, vis, _spare_pictures(ep, scenes, i), FPS, XF, _clip_s, mapanim.step_spec,
+                                         ready=lambda st: bool(find_pic(ep, st) or find_vid(ep, st)))
+        if anchored:
             if SPLIT_S > 0:                                             # a picture longer than SPLIT_S seconds gets a second, different move
                 s2, v2_ = [], []
                 for s_, v_ in zip(shots, vis):
@@ -2030,12 +2041,8 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
                     parts = int(math.ceil(v_ / (SPLIT_S * FPS))); base_ = int(v_ // parts)
                     for q in range(parts):
                         s2.append(s_ if q == 0 else dict(s_, _again=True)); v2_.append(int(base_ if q < parts - 1 else v_ - base_ * (parts - 1)))
-                shots, vis = s2, np.array(v2_, int)
-        else:
-            if len(shots) < ns:                                         # not enough shots listed: repeat the last picture with another move
-                while len(shots) < ns: shots.append(dict(shots[-1], stem=shots[-1]["stem"], w=1.0))
-            ws = np.array([s.get("w", 1.0) for s in shots], float)
-            vis = np.maximum(np.round(ws / ws.sum() * body_fr).astype(int), 2 * XF); vis[-1] += body_fr - vis.sum()
+                shots, vis = s2, v2_
+        vis = np.array(vis, int)
 
         clips = []
         scene_body_start_s = (tot_frames + card_fr) / FPS
@@ -2070,7 +2077,6 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
                 continue
             if s.get("map"):                                            # animated map: places light up, a line travels between them
                 try:
-                    import mapanim
                     clip = sdir / f"shot{k}.mp4"; mapanim.map_clip(s["map"], fr, clip, sdir / f"map{k}"); clips.append(clip)
                     shot_log.append(dict(scene=i, stem=s["stem"], start_s=abs_start, dur_s=dur_s, motion="map"))
                     continue
@@ -2110,6 +2116,10 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
                 clip = sdir / f"shot{k}.mp4"
                 animated_card_clip(bgp, tp if lines else None, fr, clip); clips.append(clip)
                 shot_log.append(dict(scene=i, stem=s["stem"], start_s=abs_start, dur_s=dur_s, motion="card_anim"))
+
+        for e_, s_ in zip(shot_log[-len(shots):], shots):              # for the pacing check: what counts as one hold
+            e_["hold"] = s_.get("_hold") or s_["stem"]
+            if e_["motion"] in ("flow_video", "video"): e_["still_s"] = pacing.frozen_s(e_["dur_s"], _clip_s(s_["stem"]))
 
         # subtitles + key panel
         mask = voiced_mask(a)
@@ -2170,6 +2180,10 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
                     hit_items.append((int(round((voice_start + len(a) / SR - 0.15) * SR)), fills[fk] * 0.5))
         tot_frames += card_fr + body_fr
         timeline.append((int(round(start_s * SR)), int(round(tot_frames / FPS * SR)), mood))
+        try:
+            st_ = transcribe.sentence_starts(texts[i], len(a) / SR) if texts.get(i) else sentence_starts(sc, mask)
+            said_rows += retention.scene_rows(i, sc, texts.get(i), st_, voice_start, len(a) / SR)
+        except Exception as e: log(f"    (no sentence times for scene {i}: {e})")
         for (a1, b1, u, _) in cues_ur: cues_ur_all.append((voice_start + a1, voice_start + b1, u))
         for (a1, b1, _, e) in cues_en: cues_en_all.append((voice_start + a1, voice_start + b1, e))
     timings["Scenes & compose"] = time.time() - t_scenes
@@ -2197,6 +2211,9 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
         (out_dir / f"{ep}_picture_credits.txt").write_text(
             "Picture credits (Wikimedia Commons) - paste into the video description:\n\n" + cr.read_text(encoding="utf-8"), encoding="utf-8")
     timings["Join & audio mix"] = time.time() - t0
+
+    try: retention.save(out_dir, ep, tot_frames / FPS, said_rows, shot_log)       # AI HELP > 5 reads it (retention graph)
+    except Exception as e: log(f"  (timeline.json not saved: {e})")
 
     # 5. Fix 6: Automatic CHECK - preview.jpg & CHECK - report.txt
     t0 = time.time()
